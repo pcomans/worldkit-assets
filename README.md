@@ -30,11 +30,11 @@ Use the full commit ID to reproduce an asset revision.
 
 ## Licence
 
-Unless an asset's folder says otherwise, every asset here is © The WorldKit
-authors and licensed under Creative Commons Attribution 4.0 International
-(CC BY 4.0): see [LICENSE](LICENSE) and
-<https://creativecommons.org/licenses/by/4.0/>. Credit it as "WorldKit
-authors, CC BY 4.0", with a link to the licence and a note of any changes.
+Unless an asset's folder says otherwise, every asset here is © 2026
+Philipp Comans and licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0): see [LICENSE](LICENSE) and
+<https://creativecommons.org/licenses/by/4.0/>. Credit it as "Philipp
+Comans, CC BY 4.0", with a link to the licence and a note of any changes.
 
 An asset made with a generative tool says so in its provenance, and is
 licensed only to the extent we hold rights in it. Names, logos and sign
