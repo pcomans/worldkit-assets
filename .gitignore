@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+*.blend[0-9]*
+*.blend@
+.godot/
+.env
+.env.*
