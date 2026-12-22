@@ -1,9 +1,15 @@
 # WorldKit assets
 
 Public library of authored WorldKit models, textures and editable sources.
-Keep related files together, for example in `vegetation/trees/<asset-id>/`
-or `architecture/<asset-id>/`. Include authorship, provenance and redistribution
-terms with each asset. Use lowercase file extensions.
+
+| Folder | What it holds |
+| --- | --- |
+| `trees/<variant>/<n>.glb` | 31 street-tree models in 11 variants, made by our own generators. `models.json` lists each model's size and SHA-256 and `far.json` how it looks from a distance. |
+| `textures/swatches/<swatch>/` | 188 building and roof materials: base colour, normal and roughness. `texture.json` records the source, fal's PATINA model, and `dial.json` how we adjusted its colour and roughness. |
+
+The WorldKit build reads these paths, so keep the layout. Include
+authorship, provenance and redistribution terms with each new asset. Use
+lowercase file extensions.
 
 World placements and building configurations belong in the world data.
 Keep reference photos, screenshots, survey downloads, caches and built tiles
@@ -18,7 +24,7 @@ the example path with the directory you want.
 ```sh
 GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/pcomans/worldkit-assets.git
 cd worldkit-assets
-git lfs pull --include="vegetation/trees/**"
+git lfs pull --include="trees/**"
 ```
 
 Before committing, stage the asset and run `git lfs status`. Check that
