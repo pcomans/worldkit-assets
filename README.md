@@ -5,6 +5,8 @@ Public library of authored WorldKit models, textures and editable sources.
 | Folder | What it holds |
 | --- | --- |
 | `trees/<variant>/<n>.glb` | 31 street-tree models in 11 variants, made by our own generators. `models.json` lists each model's size and SHA-256 and `far.json` how it looks from a distance. |
+| `trees/monterey_cypress/` | 3 Monterey cypress models, not in `trees/models.json` and `far.json` yet: the harness does not know the species. The folder has its own two lists, in the same formats. |
+| `studies/monterey-cypress/` | The Blender generator that grows those cypresses, with its reference list and review renders. Its code is under the MIT licence. |
 | `textures/swatches/<swatch>/` | 188 building and roof materials: base colour, normal and roughness. `texture.json` records the source, fal's PATINA model, and `dial.json` how we adjusted its colour and roughness. |
 
 The WorldKit build reads these paths, so keep the layout. Include
