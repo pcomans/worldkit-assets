@@ -1,0 +1,44 @@
+{
+ "format": "world-harness/tree-models",
+ "version": 1,
+ "variants": {
+  "monterey_cypress": [
+   {
+    "file": "monterey_cypress/0.glb",
+    "bytes": 3653740,
+    "sha256": "08781b4cf8b87cf7b8e046781243d6ad06ba870102fcc6c7e2c3c7d670b0d593",
+    "seed": 1,
+    "dbh_cm": 17.8,
+    "height_m": 6.56,
+    "crown_radius_m": 1.95,
+    "trunk_radius_m": 0.089,
+    "bark_triangles": 39988,
+    "cards": 1677
+   },
+   {
+    "file": "monterey_cypress/1.glb",
+    "bytes": 8499968,
+    "sha256": "f61b53ecd9ec6e97a6be338d5367974a59cbf6c948bd13aacb5a288e161c2004",
+    "seed": 2,
+    "dbh_cm": 69.4,
+    "height_m": 13.38,
+    "crown_radius_m": 10.22,
+    "trunk_radius_m": 0.347,
+    "bark_triangles": 39986,
+    "cards": 20111
+   },
+   {
+    "file": "monterey_cypress/2.glb",
+    "bytes": 8374728,
+    "sha256": "ca3d963cd1e7b20b84cf25ea67710f88423e96d4c7d6c721e3458c5a0fd8392a",
+    "seed": 3,
+    "dbh_cm": 122.9,
+    "height_m": 18.47,
+    "crown_radius_m": 11.14,
+    "trunk_radius_m": 0.615,
+    "bark_triangles": 40325,
+    "cards": 22249
+   }
+  ]
+ }
+}

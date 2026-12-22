@@ -1,35 +1,70 @@
 # WorldKit assets
 
-Public library of authored WorldKit models, textures and editable sources.
+Trees and building materials for 3D worlds. Use them in any project,
+including commercial ones, if you give credit. You don't need WorldKit.
 
-| Folder | What it holds |
+![Ten London plane trees of different sizes in a row, with a person beside each for scale](https://raw.githubusercontent.com/pcomans/worldkit-harness/main/studies/london-plane/lineup.jpg)
+
+*London planes from our tree generator. The library has three trees of each
+species.*
+
+## What's here
+
+| Folder | What you get |
 | --- | --- |
-| `trees/<variant>/<n>.glb` | 31 street-tree models in 11 variants, made by our own generators. `models.json` lists each model's size and SHA-256 and `far.json` how it looks from a distance. |
-| `textures/swatches/<swatch>/` | 188 building and roof materials: base colour, normal and roughness. `texture.json` records the source, fal's PATINA model, and `dial.json` how we adjusted its colour and roughness. The `.import` files are Godot's import settings. |
+| [`trees/`](trees) | 33 trees in eleven species, as GLB files in metres. [`models.json`](trees/models.json) lists each tree's height, crown and size. The Monterey cypresses have [their own list](trees/monterey_cypress/models.json), because the harness doesn't know the species yet. `unknown/` is a stand-in for trees of no known species. |
+| [`studies/`](studies) | The Blender generator that grows the Monterey cypresses, with its references and review renders. Its code is under the MIT licence. |
+| [`textures/swatches/`](textures/swatches) | 188 building and roof materials, each with base colour, normal and roughness maps. The `.import` files are Godot's import settings; other tools can ignore them. |
 
-The WorldKit build reads these paths, so keep the layout. Include
-authorship, provenance and redistribution terms with each new asset. Use
-lowercase file extensions.
+We made the trees with our own generators. The material textures were made
+with an AI model, fal's PATINA. Each `texture.json` records that, and
+`dial.json` says how we adjusted the colour and roughness.
 
-World placements and building configurations belong in the world data.
-Keep reference photos, screenshots, survey downloads, caches and built tiles
-out of this repository. Only commit files cleared for public redistribution.
+## Download only what you need
 
-## Get the files
-
-Clone the repository. A checkout is about 750 MB and needs no Git LFS.
+A full clone is about 750 MB. To fetch only the species and materials you
+want, name their folders:
 
 ```sh
-git clone --depth 1 https://github.com/pcomans/worldkit-assets.git
+git clone --filter=blob:none --sparse https://github.com/pcomans/worldkit-assets.git
+cd worldkit-assets
+git sparse-checkout set trees/london_plane textures/swatches/brick.0
 ```
 
-The harness pins one full commit ID and a SHA-256 for every file under
-`trees/` and `textures/`, and copies those files into its game project. See
-[Assets](https://github.com/pcomans/worldkit-harness/blob/main/docs/WORLD_STORAGE.md#assets).
+The trees are ordinary GLB files with their textures inside, so any tool that
+reads glTF should open them.
 
-Keep each file under 50 MB, because GitHub warns above that size. For a new
-binary format, add its pattern to `.gitattributes` before staging the files.
-Commits before 21 December 2026 used Git LFS.
+## Give credit
+
+> Philipp Comans, CC BY 4.0
+
+Link to the [licence](https://creativecommons.org/licenses/by/4.0/) and say
+what you changed.
+
+## The other repositories
+
+- [worldkit-harness](https://github.com/pcomans/worldkit-harness): the tools
+  that turn map and survey data into a playable Godot world.
+- [worldkit-places](https://github.com/pcomans/worldkit-places): the data
+  behind the shared world.
+
+## Adding or changing an asset
+
+The WorldKit build reads the paths above, so keep the layout. Include
+authorship, provenance and redistribution terms with each new asset. Use
+lowercase file extensions. Only commit files cleared for public
+redistribution.
+
+World placements and building configurations belong in
+[worldkit-places](https://github.com/pcomans/worldkit-places). Keep reference
+photos, screenshots, survey downloads, caches and built tiles out of this
+repository.
+
+The files are in plain Git, not Git LFS. Keep each one under 50 MB. For a
+new binary format, add its pattern to `.gitattributes` before staging the
+files. Keep JSON and other small descriptions readable in Git.
+
+Use the full commit ID to reproduce an asset revision.
 
 ## Licence
 
