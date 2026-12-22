@@ -5,7 +5,7 @@ Public library of authored WorldKit models, textures and editable sources.
 | Folder | What it holds |
 | --- | --- |
 | `trees/<variant>/<n>.glb` | 31 street-tree models in 11 variants, made by our own generators. `models.json` lists each model's size and SHA-256 and `far.json` how it looks from a distance. |
-| `textures/swatches/<swatch>/` | 188 building and roof materials: base colour, normal and roughness. `texture.json` records the source, fal's PATINA model, and `dial.json` how we adjusted its colour and roughness. |
+| `textures/swatches/<swatch>/` | 188 building and roof materials: base colour, normal and roughness. `texture.json` records the source, fal's PATINA model, and `dial.json` how we adjusted its colour and roughness. The `.import` files are Godot's import settings. |
 
 The WorldKit build reads these paths, so keep the layout. Include
 authorship, provenance and redistribution terms with each new asset. Use
@@ -15,24 +15,21 @@ World placements and building configurations belong in the world data.
 Keep reference photos, screenshots, survey downloads, caches and built tiles
 out of this repository. Only commit files cleared for public redistribution.
 
-## Working with Git LFS
+## Get the files
 
-Install Git LFS and run `git lfs install` before cloning. For a lightweight
-checkout with only the assets you need, run the following commands, replacing
-the example path with the directory you want.
+Clone the repository. A checkout is about 750 MB and needs no Git LFS.
 
 ```sh
-GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/pcomans/worldkit-assets.git
-cd worldkit-assets
-git lfs pull --include="trees/**"
+git clone --depth 1 https://github.com/pcomans/worldkit-assets.git
 ```
 
-Before committing, stage the asset and run `git lfs status`. Check that
-binary files appear as LFS objects. For a new binary format, add its pattern
-to `.gitattributes` before staging the files. Keep JSON and other small
-descriptions readable in Git.
+The harness pins one full commit ID and a SHA-256 for every file under
+`trees/` and `textures/`, and copies those files into its game project. See
+[Assets](https://github.com/pcomans/worldkit-harness/blob/main/docs/WORLD_STORAGE.md#assets).
 
-Use the full commit ID to reproduce an asset revision.
+Keep each file under 50 MB, because GitHub warns above that size. For a new
+binary format, add its pattern to `.gitattributes` before staging the files.
+Commits before 21 December 2026 used Git LFS.
 
 ## Licence
 
