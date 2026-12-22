@@ -14,7 +14,7 @@ species.*
 | --- | --- |
 | [`trees/`](trees) | 33 trees in eleven species, as GLB files in metres. [`models.json`](trees/models.json) lists each tree's height, crown and size. The Monterey cypresses have [their own list](trees/monterey_cypress/models.json), because the harness doesn't know the species yet. `unknown/` is a stand-in for trees of no known species. |
 | [`studies/`](studies) | The Blender generator that grows the Monterey cypresses, with its references and review renders. Its code is under the MIT licence. |
-| [`textures/swatches/`](textures/swatches) | 188 building and roof materials, each with base colour, normal and roughness maps. |
+| [`textures/swatches/`](textures/swatches) | 188 building and roof materials, each with base colour, normal and roughness maps. The `.import` files are Godot's import settings; other tools can ignore them. |
 
 We made the trees with our own generators. The material textures were made
 with an AI model, fal's PATINA. Each `texture.json` records that, and
@@ -22,15 +22,13 @@ with an AI model, fal's PATINA. Each `texture.json` records that, and
 
 ## Download only what you need
 
-The files are stored with [Git LFS](https://git-lfs.com). Install it first,
-then fetch one species or one kind of material:
+A full clone is about 750 MB. To fetch only the species and materials you
+want, name their folders:
 
 ```sh
-git lfs install
-GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/pcomans/worldkit-assets.git
+git clone --filter=blob:none --sparse https://github.com/pcomans/worldkit-assets.git
 cd worldkit-assets
-git lfs pull --include="trees/london_plane/**"
-git lfs pull --include="textures/swatches/brick.*/**"
+git sparse-checkout set trees/london_plane textures/swatches/brick.0
 ```
 
 The trees are ordinary GLB files with their textures inside, so any tool that
@@ -62,10 +60,9 @@ World placements and building configurations belong in
 photos, screenshots, survey downloads, caches and built tiles out of this
 repository.
 
-Before committing, stage the asset and run `git lfs status`. Check that
-binary files appear as LFS objects. For a new binary format, add its pattern
-to `.gitattributes` before staging the files. Keep JSON and other small
-descriptions readable in Git.
+The files are in plain Git, not Git LFS. Keep each one under 50 MB. For a
+new binary format, add its pattern to `.gitattributes` before staging the
+files. Keep JSON and other small descriptions readable in Git.
 
 Use the full commit ID to reproduce an asset revision.
 
