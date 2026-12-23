@@ -14,8 +14,8 @@ species.*
 | --- | --- |
 | [`trees/`](trees) | 33 trees in eleven species, as GLB files in metres. [`models.json`](trees/models.json) lists each tree's height, crown and size. The Monterey cypresses have [their own list](trees/monterey_cypress/models.json), because the harness doesn't know the species yet. `unknown/` is a stand-in for trees of no known species. |
 | [`studies/`](studies) | The Blender generator that grows the Monterey cypresses, with its references and review renders. Its code is under the MIT licence. |
-| [`textures/swatches/`](textures/swatches) | 188 building and roof materials, each with base colour, normal and roughness maps. The `.import` files are settings WorldKit uses to compress the maps for publishing; other tools can ignore them. |
-| [`streets/`](streets) | Ground textures, parked cars, street furniture and boulders for the Bevy player, with street maps for two parts of San Francisco. The maps are under the ODbL: see [its README](streets/README.md). |
+| [`textures/swatches/`](textures/swatches) | 188 building and roof materials, each with base colour, normal and roughness maps. WorldKit compresses them for the graphics card when it publishes a world. |
+| [`streets/`](streets) | Ground textures, parked cars, street furniture and boulders for the player, with street maps for two parts of San Francisco. The maps are under the ODbL: see [its README](streets/README.md). |
 
 We made the trees with our own generators. The material textures were made
 with an AI model, fal's PATINA. Each `texture.json` records that, and
