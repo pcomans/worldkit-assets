@@ -1,0 +1,127 @@
+{
+  "dimensions": "width, depth, height in millimetres",
+  "up": "+Y",
+  "front": "+Z",
+  "products": [
+    {
+      "name": "olive-oil",
+      "file": "olive-oil.glb",
+      "size_mm": [
+        80,
+        85,
+        281
+      ],
+      "triangles": 596
+    },
+    {
+      "name": "wine",
+      "file": "wine.glb",
+      "size_mm": [
+        88,
+        93,
+        313
+      ],
+      "triangles": 596
+    },
+    {
+      "name": "tea-caddy",
+      "file": "tea-caddy.glb",
+      "size_mm": [
+        124,
+        128,
+        183
+      ],
+      "triangles": 584
+    },
+    {
+      "name": "latte",
+      "file": "latte.glb",
+      "size_mm": [
+        174,
+        174,
+        81
+      ],
+      "triangles": 712
+    },
+    {
+      "name": "chocolate",
+      "file": "chocolate.glb",
+      "size_mm": [
+        125,
+        216,
+        37
+      ],
+      "triangles": 288
+    },
+    {
+      "name": "sourdough",
+      "file": "sourdough.glb",
+      "size_mm": [
+        284,
+        224,
+        120
+      ],
+      "triangles": 416
+    },
+    {
+      "name": "baguette",
+      "file": "baguette.glb",
+      "size_mm": [
+        488,
+        86,
+        79
+      ],
+      "triangles": 384
+    },
+    {
+      "name": "croissant",
+      "file": "croissant.glb",
+      "size_mm": [
+        198,
+        123,
+        83
+      ],
+      "triangles": 568
+    },
+    {
+      "name": "salami",
+      "file": "salami.glb",
+      "size_mm": [
+        290,
+        98,
+        96
+      ],
+      "triangles": 544
+    },
+    {
+      "name": "mushrooms",
+      "file": "mushrooms.glb",
+      "size_mm": [
+        184,
+        152,
+        120
+      ],
+      "triangles": 744
+    },
+    {
+      "name": "fish",
+      "file": "fish.glb",
+      "size_mm": [
+        440,
+        186,
+        87
+      ],
+      "triangles": 352
+    },
+    {
+      "name": "oyster",
+      "file": "oyster.glb",
+      "size_mm": [
+        170,
+        119,
+        56
+      ],
+      "triangles": 440
+    }
+  ]
+}
