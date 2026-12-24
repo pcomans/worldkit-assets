@@ -17,6 +17,7 @@ species.*
 | [`studies/`](studies) | The Blender generator that grows the Monterey cypresses, with its references and review renders. Its code is under the MIT licence. |
 | [`textures/swatches/`](textures/swatches) | 188 building and roof materials, each with base colour, normal and roughness maps. WorldKit compresses them for the graphics card when it publishes a world. |
 | [`streets/`](streets) | Ground textures, parked cars, street furniture and boulders for the Bevy player, with street maps for downtown San Francisco, Telegraph Hill, North Beach and Treasure Island. The maps are under the ODbL: see [its README](streets/README.md). |
+| `opening.jpg` | What the player shows while the San Francisco world loads: the game's own aerial of Washington Square and Telegraph Hill. Map data © OpenStreetMap contributors. |
 
 We made the trees with our own generators. The material textures were made
 with an AI model, fal's PATINA. Each `texture.json` records that, and
