@@ -382,11 +382,1607 @@
     "cards": 18832
    }
   ],
+  "monterey_cypress": [
+   {
+    "file": "monterey_cypress/0.glb",
+    "bytes": 3653740,
+    "sha256": "08781b4cf8b87cf7b8e046781243d6ad06ba870102fcc6c7e2c3c7d670b0d593",
+    "seed": 1,
+    "dbh_cm": 17.8,
+    "height_m": 6.56,
+    "crown_radius_m": 1.95,
+    "trunk_radius_m": 0.089,
+    "bark_triangles": 39988,
+    "cards": 1677
+   },
+   {
+    "file": "monterey_cypress/1.glb",
+    "bytes": 8499968,
+    "sha256": "f61b53ecd9ec6e97a6be338d5367974a59cbf6c948bd13aacb5a288e161c2004",
+    "seed": 2,
+    "dbh_cm": 69.4,
+    "height_m": 13.38,
+    "crown_radius_m": 10.22,
+    "trunk_radius_m": 0.347,
+    "bark_triangles": 39986,
+    "cards": 20111
+   },
+   {
+    "file": "monterey_cypress/2.glb",
+    "bytes": 8374728,
+    "sha256": "ca3d963cd1e7b20b84cf25ea67710f88423e96d4c7d6c721e3458c5a0fd8392a",
+    "seed": 3,
+    "dbh_cm": 122.9,
+    "height_m": 18.47,
+    "crown_radius_m": 11.14,
+    "trunk_radius_m": 0.615,
+    "bark_triangles": 40325,
+    "cards": 22249
+   }
+  ],
+  "cherry_plum": [
+   {
+    "file": "cherry_plum/0.glb",
+    "bytes": 3016636,
+    "sha256": "0b28ef6f502b3f2f8ba641d18616a2346518bded28adbaecffb4cf93e2c5aeb6",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.3,
+    "crown_radius_m": 1.27,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39993,
+    "cards": 488
+   },
+   {
+    "file": "cherry_plum/1.glb",
+    "bytes": 3439680,
+    "sha256": "09ced8ce4685bfe0f3c77a5bb6590051adda1528d0a29a3a6eec818bc0d41f82",
+    "seed": 2,
+    "dbh_cm": 12.7,
+    "height_m": 5.1,
+    "crown_radius_m": 2.02,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39983,
+    "cards": 1684
+   },
+   {
+    "file": "cherry_plum/2.glb",
+    "bytes": 4163036,
+    "sha256": "ce1564cd551dec6892ae59436342b34cf9b76e8076866006ff5e730560d3b935",
+    "seed": 3,
+    "dbh_cm": 25.4,
+    "height_m": 6.73,
+    "crown_radius_m": 3.69,
+    "trunk_radius_m": 0.127,
+    "bark_triangles": 39987,
+    "cards": 4094
+   }
+  ],
+  "japanese_flowering_cherry": [
+   {
+    "file": "japanese_flowering_cherry/0.glb",
+    "bytes": 3166564,
+    "sha256": "1b3abef1ee2adfe7229ba83e963500c09809fcab291f86af81b02c9b7f631cbb",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.51,
+    "crown_radius_m": 1.7,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39992,
+    "cards": 1539
+   },
+   {
+    "file": "japanese_flowering_cherry/1.glb",
+    "bytes": 3015948,
+    "sha256": "8504472e7cec1d3e714f3c6f00df4826cd6f1abac841d59c25e4ee3de70adb24",
+    "seed": 2,
+    "dbh_cm": 10.2,
+    "height_m": 4.98,
+    "crown_radius_m": 2.01,
+    "trunk_radius_m": 0.051,
+    "bark_triangles": 39988,
+    "cards": 860
+   },
+   {
+    "file": "japanese_flowering_cherry/2.glb",
+    "bytes": 4753352,
+    "sha256": "b615955de6ff5a6a316f5f0dce224fb96b7a8a5a9d0e536ea4a5cc0de23d4810",
+    "seed": 3,
+    "dbh_cm": 27.9,
+    "height_m": 7.92,
+    "crown_radius_m": 5.11,
+    "trunk_radius_m": 0.139,
+    "bark_triangles": 39991,
+    "cards": 7176
+   }
+  ],
+  "marina_strawberry_tree": [
+   {
+    "file": "marina_strawberry_tree/0.glb",
+    "bytes": 3049388,
+    "sha256": "bacfd635624ab16613bf3661ab357b5b86a45c56cb7f402591b5f8907a9ac8ee",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.55,
+    "crown_radius_m": 1.33,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39983,
+    "cards": 753
+   },
+   {
+    "file": "marina_strawberry_tree/1.glb",
+    "bytes": 3217420,
+    "sha256": "6787c3537438b36479f427ba51633ee66a453fb798639ac3c9c56daca5f942dd",
+    "seed": 2,
+    "dbh_cm": 10.2,
+    "height_m": 5.25,
+    "crown_radius_m": 1.99,
+    "trunk_radius_m": 0.051,
+    "bark_triangles": 39994,
+    "cards": 1076
+   },
+   {
+    "file": "marina_strawberry_tree/2.glb",
+    "bytes": 4435840,
+    "sha256": "94bbf8695576763a7835fe50f7df3aca2e7357934108a86600720d3f8e5ea1a4",
+    "seed": 3,
+    "dbh_cm": 27.9,
+    "height_m": 8.09,
+    "crown_radius_m": 4.31,
+    "trunk_radius_m": 0.139,
+    "bark_triangles": 39993,
+    "cards": 5491
+   }
+  ],
+  "olive": [
+   {
+    "file": "olive/0.glb",
+    "bytes": 2821040,
+    "sha256": "8878a507bfd7e5de748943eb9d3f1b946f6c6c83f2c9f88d0b511c9fd12e4dc0",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 3.96,
+    "crown_radius_m": 1.55,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39988,
+    "cards": 1293
+   },
+   {
+    "file": "olive/1.glb",
+    "bytes": 3027376,
+    "sha256": "dfa6d7e174db1563d1dc42c8b60ec992923b292fd431ca136d5fb0ef047c53d4",
+    "seed": 2,
+    "dbh_cm": 12.7,
+    "height_m": 4.69,
+    "crown_radius_m": 2.26,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39991,
+    "cards": 1436
+   },
+   {
+    "file": "olive/2.glb",
+    "bytes": 4451100,
+    "sha256": "5d7aa68d9807ddde16c0e38b0602552ff6e09862cc0046335b3de5de6c8e7ccf",
+    "seed": 3,
+    "dbh_cm": 33,
+    "height_m": 6.75,
+    "crown_radius_m": 4.36,
+    "trunk_radius_m": 0.165,
+    "bark_triangles": 39994,
+    "cards": 5797
+   }
+  ],
+  "callery_pear": [
+   {
+    "file": "callery_pear/0.glb",
+    "bytes": 2579884,
+    "sha256": "ce653a69823f120d52798ce307c0d8c42d07edbd20af676bc084431c9a76ec42",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 5.58,
+    "crown_radius_m": 1.08,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39994,
+    "cards": 203
+   },
+   {
+    "file": "callery_pear/1.glb",
+    "bytes": 3052396,
+    "sha256": "533e1129faeb1d9a855fe7d9996a1d3e667f1c20637d9405d5b2b0eb93e248c2",
+    "seed": 2,
+    "dbh_cm": 12.7,
+    "height_m": 6.95,
+    "crown_radius_m": 1.75,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39989,
+    "cards": 1621
+   },
+   {
+    "file": "callery_pear/2.glb",
+    "bytes": 4042716,
+    "sha256": "13174ece220951380615113ed0e36e9bbbad2d75bf4de5828d97ab748f06ac51",
+    "seed": 3,
+    "dbh_cm": 30.5,
+    "height_m": 10.53,
+    "crown_radius_m": 4,
+    "trunk_radius_m": 0.153,
+    "bark_triangles": 39989,
+    "cards": 4087
+   }
+  ],
+  "mayten": [
+   {
+    "file": "mayten/0.glb",
+    "bytes": 3005092,
+    "sha256": "3ba9836003d575579786cbf900ea08e1922d4778e6f958210709eebd126d694e",
+    "seed": 1,
+    "dbh_cm": 10.2,
+    "height_m": 5.71,
+    "crown_radius_m": 2.14,
+    "trunk_radius_m": 0.051,
+    "bark_triangles": 39993,
+    "cards": 1179
+   },
+   {
+    "file": "mayten/1.glb",
+    "bytes": 3750468,
+    "sha256": "58951636dd657b2286d0cc5d8f478d8e0f082fe66cb8cb08c0f456ff0330bf26",
+    "seed": 2,
+    "dbh_cm": 17.8,
+    "height_m": 6.98,
+    "crown_radius_m": 3.1,
+    "trunk_radius_m": 0.089,
+    "bark_triangles": 39993,
+    "cards": 3541
+   },
+   {
+    "file": "mayten/2.glb",
+    "bytes": 5311348,
+    "sha256": "ebc7107522a6f6a812b5d40eb42a4e2c6f0c36056f8916b29b255a0b403a7972",
+    "seed": 3,
+    "dbh_cm": 35.6,
+    "height_m": 9.95,
+    "crown_radius_m": 5.35,
+    "trunk_radius_m": 0.178,
+    "bark_triangles": 39989,
+    "cards": 9122
+   }
+  ],
+  "lemon_bottlebrush": [
+   {
+    "file": "lemon_bottlebrush/0.glb",
+    "bytes": 3104672,
+    "sha256": "dfb525db2e62cbe7941aea08a186d648dd565dbc77aff3350f26badc17a14eda",
+    "seed": 1,
+    "dbh_cm": 12.7,
+    "height_m": 4.43,
+    "crown_radius_m": 1.63,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39992,
+    "cards": 1307
+   },
+   {
+    "file": "lemon_bottlebrush/1.glb",
+    "bytes": 3598800,
+    "sha256": "73c33acb9c2bb9c962795e10738660003f23d5aa808f2e52417d135d9fb851bd",
+    "seed": 2,
+    "dbh_cm": 20.3,
+    "height_m": 5.15,
+    "crown_radius_m": 2.27,
+    "trunk_radius_m": 0.102,
+    "bark_triangles": 39992,
+    "cards": 3087
+   },
+   {
+    "file": "lemon_bottlebrush/2.glb",
+    "bytes": 4238648,
+    "sha256": "4ea3dfa680b00e70ab9142a0dc0a710168ee1aa935845155bf0676bf8cbb546a",
+    "seed": 3,
+    "dbh_cm": 33,
+    "height_m": 6.39,
+    "crown_radius_m": 3.9,
+    "trunk_radius_m": 0.165,
+    "bark_triangles": 39987,
+    "cards": 5187
+   }
+  ],
+  "ginkgo": [
+   {
+    "file": "ginkgo/0.glb",
+    "bytes": 2405116,
+    "sha256": "1e3e0e9f295844efd48edc6b058267203084629ff5296dc3f01b5c25c8e55fd4",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 6.01,
+    "crown_radius_m": 1.2,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39996,
+    "cards": 717
+   },
+   {
+    "file": "ginkgo/1.glb",
+    "bytes": 2803072,
+    "sha256": "84c126cb1660beb1a2a5ddf18b9f719b6a564a0e277366e5175c99a6f8547596",
+    "seed": 2,
+    "dbh_cm": 13.2,
+    "height_m": 7.76,
+    "crown_radius_m": 1.73,
+    "trunk_radius_m": 0.066,
+    "bark_triangles": 39998,
+    "cards": 1328
+   },
+   {
+    "file": "ginkgo/2.glb",
+    "bytes": 3408112,
+    "sha256": "e476886e14c135442a59ea3b919d0d8558bd370c6bcd0c5273bf431671884e25",
+    "seed": 3,
+    "dbh_cm": 22.9,
+    "height_m": 10.1,
+    "crown_radius_m": 3.07,
+    "trunk_radius_m": 0.114,
+    "bark_triangles": 39994,
+    "cards": 2631
+   }
+  ],
+  "chinese_elm": [
+   {
+    "file": "chinese_elm/0.glb",
+    "bytes": 3711632,
+    "sha256": "950fab610646dfd9f80c7505a0057de33b7287ca571d7b1a72c551aee4633de5",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 5.11,
+    "crown_radius_m": 1.99,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39991,
+    "cards": 2365
+   },
+   {
+    "file": "chinese_elm/1.glb",
+    "bytes": 4533820,
+    "sha256": "d33a8322ddad8b2ae552a385701f73a960dec56682ea84c9ae4c83dd44c049af",
+    "seed": 2,
+    "dbh_cm": 20.3,
+    "height_m": 7.93,
+    "crown_radius_m": 3.81,
+    "trunk_radius_m": 0.102,
+    "bark_triangles": 39992,
+    "cards": 4880
+   },
+   {
+    "file": "chinese_elm/2.glb",
+    "bytes": 7739524,
+    "sha256": "8e44dc845811f809a666b0ecba6258b8af9033d7ef65b0cc453e6a2b6621e27b",
+    "seed": 3,
+    "dbh_cm": 48.3,
+    "height_m": 12.52,
+    "crown_radius_m": 7.6,
+    "trunk_radius_m": 0.242,
+    "bark_triangles": 39994,
+    "cards": 17653
+   }
+  ],
+  "bronze_loquat": [
+   {
+    "file": "bronze_loquat/0.glb",
+    "bytes": 2557840,
+    "sha256": "a088043c885452c1ea3d3ccb1491b6d6ed3f4fba7e9bd823dcd3e1bf0d87238f",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.27,
+    "crown_radius_m": 1.35,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39990,
+    "cards": 638
+   },
+   {
+    "file": "bronze_loquat/1.glb",
+    "bytes": 2574492,
+    "sha256": "36eea3ea3310ee44c1c3800511b76968572baa0f7b58422650764c640da1ea36",
+    "seed": 2,
+    "dbh_cm": 10.2,
+    "height_m": 4.64,
+    "crown_radius_m": 1.56,
+    "trunk_radius_m": 0.051,
+    "bark_triangles": 39988,
+    "cards": 644
+   },
+   {
+    "file": "bronze_loquat/2.glb",
+    "bytes": 4166552,
+    "sha256": "7dcba2f4d97683576d74cd345aa0ad7db52daf1e5d12dc8ee97ed8fd44de6228",
+    "seed": 3,
+    "dbh_cm": 30.5,
+    "height_m": 6.88,
+    "crown_radius_m": 3.42,
+    "trunk_radius_m": 0.153,
+    "bark_triangles": 39987,
+    "cards": 5996
+   }
+  ],
+  "glossy_privet": [
+   {
+    "file": "glossy_privet/0.glb",
+    "bytes": 3012032,
+    "sha256": "4121acfe55c9210ec7c712fbcaf78eaec1743ff225b4c9a54a41ce6d61de0ee5",
+    "seed": 1,
+    "dbh_cm": 12.7,
+    "height_m": 5.3,
+    "crown_radius_m": 1.8,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39994,
+    "cards": 1629
+   },
+   {
+    "file": "glossy_privet/1.glb",
+    "bytes": 3403840,
+    "sha256": "e2e768c627c614f2287220005756fe917d4e7b0f3b4eaeece1f2a019f3257b21",
+    "seed": 2,
+    "dbh_cm": 22.9,
+    "height_m": 7.06,
+    "crown_radius_m": 2.8,
+    "trunk_radius_m": 0.114,
+    "bark_triangles": 39990,
+    "cards": 2370
+   },
+   {
+    "file": "glossy_privet/2.glb",
+    "bytes": 4398768,
+    "sha256": "fb27fe037ffa2aec1994db45c7feba361b536f6cb3ee7ed51a3328ad1ce1c859",
+    "seed": 3,
+    "dbh_cm": 40.6,
+    "height_m": 9.25,
+    "crown_radius_m": 4.6,
+    "trunk_radius_m": 0.203,
+    "bark_triangles": 39994,
+    "cards": 5736
+   }
+  ],
+  "cabbage_tree": [
+   {
+    "file": "cabbage_tree/0.glb",
+    "bytes": 1165120,
+    "sha256": "6b61fb0dc8fbe0966d43694067a514a63dfbdee794ec6b74487a5c55287bf17c",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 3.86,
+    "crown_radius_m": 0.27,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 27150,
+    "cards": 54
+   },
+   {
+    "file": "cabbage_tree/1.glb",
+    "bytes": 1981292,
+    "sha256": "40a927da4349eb6b42c6908be151a3ae9fbff4a6947f59ff6ed2eeec096d406d",
+    "seed": 2,
+    "dbh_cm": 15.2,
+    "height_m": 4.06,
+    "crown_radius_m": 1.18,
+    "trunk_radius_m": 0.076,
+    "bark_triangles": 39995,
+    "cards": 162
+   },
+   {
+    "file": "cabbage_tree/2.glb",
+    "bytes": 2416824,
+    "sha256": "4b1db7eea4cd61ecf64fe1c6ab750bfe3fcc04504a215c79354efb5cc6953a63",
+    "seed": 3,
+    "dbh_cm": 45.7,
+    "height_m": 7.07,
+    "crown_radius_m": 1.19,
+    "trunk_radius_m": 0.229,
+    "bark_triangles": 39991,
+    "cards": 324
+   }
+  ],
+  "chinese_juniper": [
+   {
+    "file": "chinese_juniper/0.glb",
+    "bytes": 2429220,
+    "sha256": "ff3ba503773e6827298758fd236fb21737d15fb8618b45aa3f28948286f37956",
+    "seed": 1,
+    "dbh_cm": 12.7,
+    "height_m": 5.18,
+    "crown_radius_m": 0.84,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39993,
+    "cards": 207
+   },
+   {
+    "file": "chinese_juniper/1.glb",
+    "bytes": 2862552,
+    "sha256": "9c8c4328eda341368e1a135f3fe31a1c00735ae7fc8dafe9115099d81a5a938f",
+    "seed": 2,
+    "dbh_cm": 20.3,
+    "height_m": 6.24,
+    "crown_radius_m": 1.44,
+    "trunk_radius_m": 0.102,
+    "bark_triangles": 39991,
+    "cards": 708
+   },
+   {
+    "file": "chinese_juniper/2.glb",
+    "bytes": 3698784,
+    "sha256": "466aa25b7b3f00eed04890f5302ffef59026f6192a5582b0d41c0c9658ed5e30",
+    "seed": 3,
+    "dbh_cm": 40.6,
+    "height_m": 8.88,
+    "crown_radius_m": 3.32,
+    "trunk_radius_m": 0.203,
+    "bark_triangles": 39992,
+    "cards": 3058
+   }
+  ],
+  "karo": [
+   {
+    "file": "karo/0.glb",
+    "bytes": 2576972,
+    "sha256": "00d6c773224856ce0534badeffcf94a1f6505d2e8db7bac909495d704ca5d23f",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 3.98,
+    "crown_radius_m": 1.15,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39989,
+    "cards": 82
+   },
+   {
+    "file": "karo/1.glb",
+    "bytes": 2706860,
+    "sha256": "87ca6ff50fa9cb6e71a6afa69230f7ae884ffca1c29dfa0e647ac9cd707dd917",
+    "seed": 2,
+    "dbh_cm": 12.7,
+    "height_m": 4.64,
+    "crown_radius_m": 1.3,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39991,
+    "cards": 387
+   },
+   {
+    "file": "karo/2.glb",
+    "bytes": 3644240,
+    "sha256": "fc28d8e4fd0e0ba71e263a94e1851b533a62b40143cd94c79fe5c2369d2c81a7",
+    "seed": 3,
+    "dbh_cm": 33,
+    "height_m": 6.62,
+    "crown_radius_m": 3.61,
+    "trunk_radius_m": 0.165,
+    "bark_triangles": 39989,
+    "cards": 3435
+   }
+  ],
+  "evergreen_pear": [
+   {
+    "file": "evergreen_pear/0.glb",
+    "bytes": 2740632,
+    "sha256": "354c57c3cc884efc703f58bef1dd03baed1b3c4b448dadd34260c5a702176ad8",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.6,
+    "crown_radius_m": 1.64,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39988,
+    "cards": 340
+   },
+   {
+    "file": "evergreen_pear/1.glb",
+    "bytes": 3282156,
+    "sha256": "2bd6261613edd5968084e70a629c8fca85472aef029abe18ce27c67e1994075b",
+    "seed": 2,
+    "dbh_cm": 15.2,
+    "height_m": 5.83,
+    "crown_radius_m": 2.8,
+    "trunk_radius_m": 0.076,
+    "bark_triangles": 39990,
+    "cards": 2064
+   },
+   {
+    "file": "evergreen_pear/2.glb",
+    "bytes": 4866216,
+    "sha256": "ccea5007db49343b825350bc8682bc41c70e9e4d082ac4a7537fe424459addf3",
+    "seed": 3,
+    "dbh_cm": 30.5,
+    "height_m": 8.01,
+    "crown_radius_m": 4.3,
+    "trunk_radius_m": 0.153,
+    "bark_triangles": 39989,
+    "cards": 7854
+   }
+  ],
+  "sweetgum": [
+   {
+    "file": "sweetgum/0.glb",
+    "bytes": 2713816,
+    "sha256": "8672a26eae665db0f5fada7f266203fcf78b15f1be66f3c959c6419e3372e93c",
+    "seed": 1,
+    "dbh_cm": 10.2,
+    "height_m": 6.81,
+    "crown_radius_m": 1.89,
+    "trunk_radius_m": 0.051,
+    "bark_triangles": 39998,
+    "cards": 797
+   },
+   {
+    "file": "sweetgum/1.glb",
+    "bytes": 3407356,
+    "sha256": "7104ed802af021c1bfb8f442ed081120618501e30459111b4f28f152eff0effe",
+    "seed": 2,
+    "dbh_cm": 20.3,
+    "height_m": 9.47,
+    "crown_radius_m": 2.84,
+    "trunk_radius_m": 0.102,
+    "bark_triangles": 39997,
+    "cards": 2893
+   },
+   {
+    "file": "sweetgum/2.glb",
+    "bytes": 4385668,
+    "sha256": "739cad053e2e894afd5ecca0ea2e950d4500387367fdd87085a5b19a11db8194",
+    "seed": 3,
+    "dbh_cm": 40.6,
+    "height_m": 14.11,
+    "crown_radius_m": 4.78,
+    "trunk_radius_m": 0.203,
+    "bark_triangles": 39994,
+    "cards": 5769
+   }
+  ],
+  "broad_leaved_paperbark": [
+   {
+    "file": "broad_leaved_paperbark/0.glb",
+    "bytes": 2923896,
+    "sha256": "ea0f9eeb7843f83c57b39e01ac8b1bec7c22c6d1b7ae564375e5add28d5245ff",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 5.47,
+    "crown_radius_m": 1.31,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39991,
+    "cards": 752
+   },
+   {
+    "file": "broad_leaved_paperbark/1.glb",
+    "bytes": 3485076,
+    "sha256": "0cb3b01eb84a03198c5db46c8a5bc843b01b8026ea976066962bf766de87109f",
+    "seed": 2,
+    "dbh_cm": 17.8,
+    "height_m": 7.52,
+    "crown_radius_m": 2.36,
+    "trunk_radius_m": 0.089,
+    "bark_triangles": 39996,
+    "cards": 2043
+   },
+   {
+    "file": "broad_leaved_paperbark/2.glb",
+    "bytes": 4552256,
+    "sha256": "e5d338c3b64e671202d0d1c13e6856212a9c8bf40ce9b583d60e57623c4973ca",
+    "seed": 3,
+    "dbh_cm": 33,
+    "height_m": 10.57,
+    "crown_radius_m": 4.33,
+    "trunk_radius_m": 0.165,
+    "bark_triangles": 39986,
+    "cards": 5836
+   }
+  ],
+  "primrose_tree": [
+   {
+    "file": "primrose_tree/0.glb",
+    "bytes": 2535888,
+    "sha256": "798f934e313fd246037e20d1b9ef7871f593ea319e0de680de902f54e6e847de",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 5.17,
+    "crown_radius_m": 1.18,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39998,
+    "cards": 553
+   },
+   {
+    "file": "primrose_tree/1.glb",
+    "bytes": 2955808,
+    "sha256": "451061d01f2748231a23675eac9dd25bb435c967efdfc58500424273432bd566",
+    "seed": 2,
+    "dbh_cm": 11.6,
+    "height_m": 6.08,
+    "crown_radius_m": 1.69,
+    "trunk_radius_m": 0.058,
+    "bark_triangles": 39995,
+    "cards": 1502
+   },
+   {
+    "file": "primrose_tree/2.glb",
+    "bytes": 3049256,
+    "sha256": "ba5673566e3773524d05d4c8db4c2d62a2ee93c98c5fb8bb0ab15982a30f142f",
+    "seed": 3,
+    "dbh_cm": 17.8,
+    "height_m": 7.5,
+    "crown_radius_m": 2.89,
+    "trunk_radius_m": 0.089,
+    "bark_triangles": 39992,
+    "cards": 1353
+   }
+  ],
+  "peppermint_willow": [
+   {
+    "file": "peppermint_willow/0.glb",
+    "bytes": 2754752,
+    "sha256": "46a2e5b54a988505128baeda98e4b2f99e43fecad8df7671bc062539df427699",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.79,
+    "crown_radius_m": 1.57,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39986,
+    "cards": 795
+   },
+   {
+    "file": "peppermint_willow/1.glb",
+    "bytes": 3794892,
+    "sha256": "7c87e84f1c61ac6ac6d0a5fd153630beacd06f96eac12d0450140a7101ec7eba",
+    "seed": 2,
+    "dbh_cm": 19.2,
+    "height_m": 6.94,
+    "crown_radius_m": 3.4,
+    "trunk_radius_m": 0.096,
+    "bark_triangles": 39990,
+    "cards": 3884
+   },
+   {
+    "file": "peppermint_willow/2.glb",
+    "bytes": 5810872,
+    "sha256": "8a4144a751df65eea76b2babb7cda550994215daa7f6e6b6945864e8b0270208",
+    "seed": 3,
+    "dbh_cm": 48.3,
+    "height_m": 11,
+    "crown_radius_m": 6.26,
+    "trunk_radius_m": 0.242,
+    "bark_triangles": 39986,
+    "cards": 11638
+   }
+  ],
+  "myoporum": [
+   {
+    "file": "myoporum/0.glb",
+    "bytes": 3271004,
+    "sha256": "ae90480733b5e63e4d68ad9ff84ec91847f83d66646a67dc877b87e266953fd4",
+    "seed": 1,
+    "dbh_cm": 15.2,
+    "height_m": 4.83,
+    "crown_radius_m": 2.22,
+    "trunk_radius_m": 0.076,
+    "bark_triangles": 39995,
+    "cards": 2520
+   },
+   {
+    "file": "myoporum/1.glb",
+    "bytes": 4052508,
+    "sha256": "8f08a1ea7f6750fdc0cf2a9b93cf71ec47eba53079d6f91e375ab78737fa0c6d",
+    "seed": 2,
+    "dbh_cm": 33,
+    "height_m": 6.46,
+    "crown_radius_m": 4.38,
+    "trunk_radius_m": 0.165,
+    "bark_triangles": 39990,
+    "cards": 4474
+   },
+   {
+    "file": "myoporum/2.glb",
+    "bytes": 5323532,
+    "sha256": "57e256c8270cd00232be66eeff6324cb9fc1fbf0af1a69bcfbb65a0f291792cd",
+    "seed": 3,
+    "dbh_cm": 58.4,
+    "height_m": 9.31,
+    "crown_radius_m": 5.52,
+    "trunk_radius_m": 0.292,
+    "bark_triangles": 39988,
+    "cards": 9298
+   }
+  ],
+  "jacaranda": [
+   {
+    "file": "jacaranda/0.glb",
+    "bytes": 2663636,
+    "sha256": "0e72b90b2dde0e1c64bb5c32bd162e05b754d0808e840aced4efe7ea3c53cf5b",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 5.15,
+    "crown_radius_m": 2.37,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39988,
+    "cards": 1823
+   },
+   {
+    "file": "jacaranda/1.glb",
+    "bytes": 3525056,
+    "sha256": "5cb3f8c1a48b185b52a5a402bfc8a6de801a0f96009c81cec61dd81dd9d8ad02",
+    "seed": 2,
+    "dbh_cm": 12.7,
+    "height_m": 6.41,
+    "crown_radius_m": 3.56,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39995,
+    "cards": 4429
+   },
+   {
+    "file": "jacaranda/2.glb",
+    "bytes": 5058640,
+    "sha256": "ed8289206879ee8208bc5bfb52d71f012690ea5a5ef7572876c2976fd888b750",
+    "seed": 3,
+    "dbh_cm": 25.4,
+    "height_m": 9.3,
+    "crown_radius_m": 6.13,
+    "trunk_radius_m": 0.127,
+    "bark_triangles": 39996,
+    "cards": 10028
+   }
+  ],
+  "bay_laurel": [
+   {
+    "file": "bay_laurel/0.glb",
+    "bytes": 2598444,
+    "sha256": "5c11baaacd3bc0d6c1387356f7879c0a19b4e82902727a255cf308fca93b0fe1",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.73,
+    "crown_radius_m": 1.13,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39993,
+    "cards": 444
+   },
+   {
+    "file": "bay_laurel/1.glb",
+    "bytes": 2973244,
+    "sha256": "3a12080cad5206319764c61b9688af4dc416aaf42a517de251f94c97780d69f7",
+    "seed": 2,
+    "dbh_cm": 13.9,
+    "height_m": 5.77,
+    "crown_radius_m": 2.07,
+    "trunk_radius_m": 0.07,
+    "bark_triangles": 39987,
+    "cards": 1305
+   },
+   {
+    "file": "bay_laurel/2.glb",
+    "bytes": 3941012,
+    "sha256": "819e2e17b914f744e2ffef09dbe5ad02ad04e82fed47d1d205a89467c48d2274",
+    "seed": 3,
+    "dbh_cm": 25.4,
+    "height_m": 7.59,
+    "crown_radius_m": 2.76,
+    "trunk_radius_m": 0.127,
+    "bark_triangles": 39991,
+    "cards": 4231
+   }
+  ],
+  "red_maple": [
+   {
+    "file": "red_maple/0.glb",
+    "bytes": 2797784,
+    "sha256": "9a9ae643af57e68414d470fc5f6216097f17b68eb6170b7565ed11b9e2475b89",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 5.78,
+    "crown_radius_m": 1.53,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39988,
+    "cards": 1400
+   },
+   {
+    "file": "red_maple/1.glb",
+    "bytes": 3027688,
+    "sha256": "72b81c444a9d8affd2d040459e75ab4831e3c4dd3208b7eeb64c07d0748d1212",
+    "seed": 2,
+    "dbh_cm": 10.7,
+    "height_m": 6.35,
+    "crown_radius_m": 1.98,
+    "trunk_radius_m": 0.054,
+    "bark_triangles": 39993,
+    "cards": 1718
+   },
+   {
+    "file": "red_maple/2.glb",
+    "bytes": 3118452,
+    "sha256": "a143e59780daa26e345da2f40fd7b4fe4ac4953901b1d621edacea5c47dbb789",
+    "seed": 3,
+    "dbh_cm": 15.2,
+    "height_m": 7.83,
+    "crown_radius_m": 2.79,
+    "trunk_radius_m": 0.076,
+    "bark_triangles": 39990,
+    "cards": 1507
+   }
+  ],
+  "mexican_fan_palm": [
+   {
+    "file": "mexican_fan_palm/0.glb",
+    "bytes": 2108688,
+    "sha256": "34495ee58ae6b79df7ea4158c939652fd18df5af6f55d0de695a1d1680ac6424",
+    "seed": 1,
+    "dbh_cm": 25.4,
+    "height_m": 11.16,
+    "crown_radius_m": 1.1,
+    "trunk_radius_m": 0.127,
+    "bark_triangles": 39998,
+    "cards": 220
+   },
+   {
+    "file": "mexican_fan_palm/1.glb",
+    "bytes": 2157240,
+    "sha256": "0fddf484bf2f1dd34a2a11b8fce205c7274eac22519b170f91593b82fcccd62b",
+    "seed": 2,
+    "dbh_cm": 38.1,
+    "height_m": 14.31,
+    "crown_radius_m": 1.22,
+    "trunk_radius_m": 0.191,
+    "bark_triangles": 39998,
+    "cards": 220
+   },
+   {
+    "file": "mexican_fan_palm/2.glb",
+    "bytes": 2206544,
+    "sha256": "b189441309568d0880c639afd7a70d08f2c0941bd8919076c4bccc3bf2c3eb9a",
+    "seed": 3,
+    "dbh_cm": 53.3,
+    "height_m": 16.7,
+    "crown_radius_m": 1.69,
+    "trunk_radius_m": 0.266,
+    "bark_triangles": 39998,
+    "cards": 220
+   }
+  ],
+  "queen_palm": [
+   {
+    "file": "queen_palm/0.glb",
+    "bytes": 2624936,
+    "sha256": "deeff7553d89537f6120e72f5a5fdc1e25e1a59c3b94f6654da6178b0b96daf5",
+    "seed": 1,
+    "dbh_cm": 15.2,
+    "height_m": 7.71,
+    "crown_radius_m": 2.14,
+    "trunk_radius_m": 0.076,
+    "bark_triangles": 39978,
+    "cards": 484
+   },
+   {
+    "file": "queen_palm/1.glb",
+    "bytes": 2641212,
+    "sha256": "dc379921688d76a05e95378c2d513e47ebade1e9f87514403a2ce33f2cd7fcca",
+    "seed": 2,
+    "dbh_cm": 27.9,
+    "height_m": 10.27,
+    "crown_radius_m": 3.06,
+    "trunk_radius_m": 0.139,
+    "bark_triangles": 39977,
+    "cards": 660
+   },
+   {
+    "file": "queen_palm/2.glb",
+    "bytes": 2688476,
+    "sha256": "60d67e0ae2e586e3e2bc9fec140db84c2bae2f1e9caabcad6a3d681b1c9f0d47",
+    "seed": 3,
+    "dbh_cm": 38.1,
+    "height_m": 11.97,
+    "crown_radius_m": 3.34,
+    "trunk_radius_m": 0.191,
+    "bark_triangles": 39980,
+    "cards": 748
+   }
+  ],
+  "silver_dollar_gum": [
+   {
+    "file": "silver_dollar_gum/0.glb",
+    "bytes": 3858704,
+    "sha256": "734c4c916d05d921c069b3a9f2b4cf67ac1407d306570899eb62fc50a9e0e24c",
+    "seed": 1,
+    "dbh_cm": 27.9,
+    "height_m": 9.86,
+    "crown_radius_m": 3.64,
+    "trunk_radius_m": 0.139,
+    "bark_triangles": 39994,
+    "cards": 2430
+   },
+   {
+    "file": "silver_dollar_gum/1.glb",
+    "bytes": 4776532,
+    "sha256": "1d74427ecd2101a4b57c3af8079231d4040ab2077626201796ceeb1534e281d0",
+    "seed": 2,
+    "dbh_cm": 43.2,
+    "height_m": 12.93,
+    "crown_radius_m": 6.07,
+    "trunk_radius_m": 0.216,
+    "bark_triangles": 39993,
+    "cards": 6097
+   },
+   {
+    "file": "silver_dollar_gum/2.glb",
+    "bytes": 5335692,
+    "sha256": "4e778eb6374451c955cb69242ae3c30c24bd8ca3c9ceaa2fefd28bf34e64a97c",
+    "seed": 3,
+    "dbh_cm": 66,
+    "height_m": 15.93,
+    "crown_radius_m": 7.38,
+    "trunk_radius_m": 0.33,
+    "bark_triangles": 39990,
+    "cards": 8419
+   }
+  ],
+  "brazilian_pepper": [
+   {
+    "file": "brazilian_pepper/0.glb",
+    "bytes": 3710280,
+    "sha256": "b9d28335ad5329e7c6ba3a02b7cb73fb559aa601f563cf4e95e1352464f70430",
+    "seed": 1,
+    "dbh_cm": 20.3,
+    "height_m": 5.75,
+    "crown_radius_m": 3.04,
+    "trunk_radius_m": 0.102,
+    "bark_triangles": 39992,
+    "cards": 3986
+   },
+   {
+    "file": "brazilian_pepper/1.glb",
+    "bytes": 4322956,
+    "sha256": "be5c56cd70fc9f64bdd7c2aca89bebf5af479e2520a0cec72d0ef01c78b7fab5",
+    "seed": 2,
+    "dbh_cm": 30.5,
+    "height_m": 6.7,
+    "crown_radius_m": 3.94,
+    "trunk_radius_m": 0.153,
+    "bark_triangles": 39991,
+    "cards": 5988
+   },
+   {
+    "file": "brazilian_pepper/2.glb",
+    "bytes": 5662656,
+    "sha256": "1e4100d061b66c105234705d480a0e332391e0110238df668a8e89cfb6ad507c",
+    "seed": 3,
+    "dbh_cm": 53.3,
+    "height_m": 8.79,
+    "crown_radius_m": 5.82,
+    "trunk_radius_m": 0.266,
+    "bark_triangles": 39989,
+    "cards": 11582
+   }
+  ],
+  "weeping_bottlebrush": [
+   {
+    "file": "weeping_bottlebrush/0.glb",
+    "bytes": 2875104,
+    "sha256": "ddfbb9586ee3751692830b88168b1c26daf905c97d213cd923726ab082ca6967",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.41,
+    "crown_radius_m": 1.37,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39990,
+    "cards": 1093
+   },
+   {
+    "file": "weeping_bottlebrush/1.glb",
+    "bytes": 3223352,
+    "sha256": "59e4eda213f026b71480dc3acb80736e3a2854e470885824dd69b36d394ade1d",
+    "seed": 2,
+    "dbh_cm": 15.2,
+    "height_m": 5.68,
+    "crown_radius_m": 2.34,
+    "trunk_radius_m": 0.076,
+    "bark_triangles": 39994,
+    "cards": 1445
+   },
+   {
+    "file": "weeping_bottlebrush/2.glb",
+    "bytes": 5329944,
+    "sha256": "67d5ef2923f4d8adfe09e995794106f86038306f7ff8400c07d32d42a6c41af8",
+    "seed": 3,
+    "dbh_cm": 33,
+    "height_m": 7.86,
+    "crown_radius_m": 5.05,
+    "trunk_radius_m": 0.165,
+    "bark_triangles": 39988,
+    "cards": 9668
+   }
+  ],
+  "canary_island_date_palm": [
+   {
+    "file": "canary_island_date_palm/0.glb",
+    "bytes": 3281764,
+    "sha256": "d6dbf190634e1f5d6015de9e2ce917b03702db49d76907cd09775d0d3cdf6b85",
+    "seed": 1,
+    "dbh_cm": 53.3,
+    "height_m": 9.9,
+    "crown_radius_m": 3.41,
+    "trunk_radius_m": 0.266,
+    "bark_triangles": 39999,
+    "cards": 2432
+   },
+   {
+    "file": "canary_island_date_palm/1.glb",
+    "bytes": 3418568,
+    "sha256": "e8d319889c32049aa1991e5086ad21d81f56395b6aed0b47ec805a11444d27cd",
+    "seed": 2,
+    "dbh_cm": 76.2,
+    "height_m": 12.21,
+    "crown_radius_m": 4.24,
+    "trunk_radius_m": 0.381,
+    "bark_triangles": 39998,
+    "cards": 3192
+   },
+   {
+    "file": "canary_island_date_palm/2.glb",
+    "bytes": 3511100,
+    "sha256": "88b062fda98266cd70666cb39335dda5b2ce43ef3846982ac89135db04c3b396",
+    "seed": 3,
+    "dbh_cm": 101.6,
+    "height_m": 14.21,
+    "crown_radius_m": 5.19,
+    "trunk_radius_m": 0.508,
+    "bark_triangles": 39997,
+    "cards": 3648
+   }
+  ],
+  "trident_maple": [
+   {
+    "file": "trident_maple/0.glb",
+    "bytes": 3180592,
+    "sha256": "577455f1f41f26d687109dea34722ae54589ebbb38ee4d94307dc8d6e77f88fc",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.93,
+    "crown_radius_m": 1.51,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39987,
+    "cards": 1345
+   },
+   {
+    "file": "trident_maple/1.glb",
+    "bytes": 3269428,
+    "sha256": "b3d813a1ffb1d6889828535228a2a772b0ef0dbe24b7e8ffebc0a821391fa46d",
+    "seed": 2,
+    "dbh_cm": 9.8,
+    "height_m": 5.3,
+    "crown_radius_m": 1.67,
+    "trunk_radius_m": 0.049,
+    "bark_triangles": 39990,
+    "cards": 940
+   },
+   {
+    "file": "trident_maple/2.glb",
+    "bytes": 3297112,
+    "sha256": "188c678c64cd09384deaef328742d91d5d897aee5d2197b7495d394e2ef961d4",
+    "seed": 3,
+    "dbh_cm": 12.7,
+    "height_m": 6,
+    "crown_radius_m": 1.87,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39993,
+    "cards": 1244
+   }
+  ],
+  "santa_cruz_ironwood": [
+   {
+    "file": "santa_cruz_ironwood/0.glb",
+    "bytes": 2461168,
+    "sha256": "ccdabdf23ce275e51355b134d202a3839abc813106f7bc062f022bdaa9c13186",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 5.36,
+    "crown_radius_m": 0.91,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39991,
+    "cards": 268
+   },
+   {
+    "file": "santa_cruz_ironwood/1.glb",
+    "bytes": 2993136,
+    "sha256": "7fb6edfdc7eab78270a32047efac3f6cfa7ad44b38fc6f1fc79778cf054cef4a",
+    "seed": 2,
+    "dbh_cm": 12.4,
+    "height_m": 6.89,
+    "crown_radius_m": 1.47,
+    "trunk_radius_m": 0.062,
+    "bark_triangles": 39994,
+    "cards": 1414
+   },
+   {
+    "file": "santa_cruz_ironwood/2.glb",
+    "bytes": 3352904,
+    "sha256": "b1778be43e20fcb88010051d1c663e28d95f7e89b3fb7831bd3a989bf90aa5a2",
+    "seed": 3,
+    "dbh_cm": 20.3,
+    "height_m": 8.51,
+    "crown_radius_m": 2.19,
+    "trunk_radius_m": 0.102,
+    "bark_triangles": 39995,
+    "cards": 2672
+   }
+  ],
+  "carob": [
+   {
+    "file": "carob/0.glb",
+    "bytes": 3654548,
+    "sha256": "a8e9fc95fbe72e7c27094581cfbb5d95e536ab4b4a0ad41f05f6cf1e5716dc4b",
+    "seed": 1,
+    "dbh_cm": 15.2,
+    "height_m": 5.73,
+    "crown_radius_m": 3.04,
+    "trunk_radius_m": 0.076,
+    "bark_triangles": 39992,
+    "cards": 3971
+   },
+   {
+    "file": "carob/1.glb",
+    "bytes": 4653900,
+    "sha256": "7e239838004f420254baba3d9de5b5788cf3bffeec091e25952c7b6d05970a35",
+    "seed": 2,
+    "dbh_cm": 25.4,
+    "height_m": 7.26,
+    "crown_radius_m": 4.23,
+    "trunk_radius_m": 0.127,
+    "bark_triangles": 39991,
+    "cards": 7412
+   },
+   {
+    "file": "carob/2.glb",
+    "bytes": 5750852,
+    "sha256": "ab3bc013c5ce4d3852e0dd38d43e20553ebc8eea0427f1726db7d45b04e46a61",
+    "seed": 3,
+    "dbh_cm": 40.6,
+    "height_m": 9.5,
+    "crown_radius_m": 6.41,
+    "trunk_radius_m": 0.203,
+    "bark_triangles": 39988,
+    "cards": 11590
+   }
+  ],
+  "coast_live_oak": [
+   {
+    "file": "coast_live_oak/0.glb",
+    "bytes": 3200040,
+    "sha256": "939a01279731b032ff90a9887abd3f608c389c93c3f3258ff0443c254ebcb665",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.79,
+    "crown_radius_m": 1.97,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39990,
+    "cards": 2049
+   },
+   {
+    "file": "coast_live_oak/1.glb",
+    "bytes": 4369088,
+    "sha256": "c3db238b27b3c57569dc36438b6dfb066fdc61d86de6236822818b0543b85801",
+    "seed": 2,
+    "dbh_cm": 16.4,
+    "height_m": 6.19,
+    "crown_radius_m": 4.26,
+    "trunk_radius_m": 0.082,
+    "bark_triangles": 39987,
+    "cards": 5360
+   },
+   {
+    "file": "coast_live_oak/2.glb",
+    "bytes": 6577324,
+    "sha256": "056faf26605eb59e63dc0ccc1f0d7cc4021eada6cc0ec40f907a6f2832409f68",
+    "seed": 3,
+    "dbh_cm": 35.6,
+    "height_m": 8.82,
+    "crown_radius_m": 7.56,
+    "trunk_radius_m": 0.178,
+    "bark_triangles": 39991,
+    "cards": 14510
+   }
+  ],
+  "washington_hawthorn": [
+   {
+    "file": "washington_hawthorn/0.glb",
+    "bytes": 2812832,
+    "sha256": "0203fb41416655d5405087d50decdff0f0f3b2b76c1adddecd572e010821447f",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.47,
+    "crown_radius_m": 1.4,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39986,
+    "cards": 413
+   },
+   {
+    "file": "washington_hawthorn/1.glb",
+    "bytes": 2948612,
+    "sha256": "cf1a659fc681b136d47735e42231298af75ac7d034bbda4c5e1d8abd959a927e",
+    "seed": 2,
+    "dbh_cm": 10.2,
+    "height_m": 5.05,
+    "crown_radius_m": 1.76,
+    "trunk_radius_m": 0.051,
+    "bark_triangles": 39988,
+    "cards": 1094
+   },
+   {
+    "file": "washington_hawthorn/2.glb",
+    "bytes": 3710984,
+    "sha256": "51ac937f80422bbf0c72e707e7bddcb1eb88bd6e75ebf706168e96d1924c476c",
+    "seed": 3,
+    "dbh_cm": 17.8,
+    "height_m": 6.2,
+    "crown_radius_m": 3.04,
+    "trunk_radius_m": 0.089,
+    "bark_triangles": 39989,
+    "cards": 3278
+   }
+  ],
+  "fern_pine": [
+   {
+    "file": "fern_pine/0.glb",
+    "bytes": 2725592,
+    "sha256": "73251b71e5b7cac79a353de85a9e5d49037baa830025f921a10bfc684356edd1",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 5.46,
+    "crown_radius_m": 1.45,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39992,
+    "cards": 350
+   },
+   {
+    "file": "fern_pine/1.glb",
+    "bytes": 3211848,
+    "sha256": "40b430c2f03541bf27d52c2400fe4ee2a85cbfc10e59472c5ec7611d43aa7217",
+    "seed": 2,
+    "dbh_cm": 12.7,
+    "height_m": 6.88,
+    "crown_radius_m": 2.22,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39993,
+    "cards": 1617
+   },
+   {
+    "file": "fern_pine/2.glb",
+    "bytes": 4427764,
+    "sha256": "ea455135b1b42412b4ec4cd7507df07c644b8eb9fb6c5d93f68268d6275a4876",
+    "seed": 3,
+    "dbh_cm": 30.5,
+    "height_m": 10.75,
+    "crown_radius_m": 4.37,
+    "trunk_radius_m": 0.153,
+    "bark_triangles": 39990,
+    "cards": 5368
+   }
+  ],
+  "manuka": [
+   {
+    "file": "manuka/0.glb",
+    "bytes": 2910404,
+    "sha256": "e3332595e7c5fa8817b513c50895bab2ee5542c47243874c7382520c87f86711",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 3.93,
+    "crown_radius_m": 1.33,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39988,
+    "cards": 541
+   },
+   {
+    "file": "manuka/1.glb",
+    "bytes": 2956044,
+    "sha256": "81fefb865ac04b72e661b570b1ed252c02177f4a87b9eae3e8f16c98f5f78fba",
+    "seed": 2,
+    "dbh_cm": 12.7,
+    "height_m": 4.55,
+    "crown_radius_m": 1.82,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39989,
+    "cards": 332
+   },
+   {
+    "file": "manuka/2.glb",
+    "bytes": 3512816,
+    "sha256": "8a168a0dc694d7f681a21b864881d4fa984da619721a7b9ce5af718003dd5761",
+    "seed": 3,
+    "dbh_cm": 20.3,
+    "height_m": 5.41,
+    "crown_radius_m": 2.73,
+    "trunk_radius_m": 0.102,
+    "bark_triangles": 39990,
+    "cards": 2008
+   }
+  ],
+  "red_ironbark": [
+   {
+    "file": "red_ironbark/0.glb",
+    "bytes": 3871832,
+    "sha256": "6a5aeef66d264fcf547f7358890a18655856ad0e03db9c83489c86504686267e",
+    "seed": 1,
+    "dbh_cm": 33,
+    "height_m": 11.49,
+    "crown_radius_m": 4.68,
+    "trunk_radius_m": 0.165,
+    "bark_triangles": 39990,
+    "cards": 3743
+   },
+   {
+    "file": "red_ironbark/1.glb",
+    "bytes": 4985560,
+    "sha256": "88d9bcac5485c502c485a7de8aeaf4876dbe88a170454e599af8c7dba10a6b1a",
+    "seed": 2,
+    "dbh_cm": 45.7,
+    "height_m": 13.66,
+    "crown_radius_m": 6.43,
+    "trunk_radius_m": 0.229,
+    "bark_triangles": 39994,
+    "cards": 7356
+   },
+   {
+    "file": "red_ironbark/2.glb",
+    "bytes": 6074440,
+    "sha256": "44aec7558408a4e96e8b3acf2e5c7d194e57beb5bc8cae0bc5337794b9a76a5b",
+    "seed": 3,
+    "dbh_cm": 68.6,
+    "height_m": 17.92,
+    "crown_radius_m": 9.06,
+    "trunk_radius_m": 0.343,
+    "bark_triangles": 39995,
+    "cards": 11383
+   }
+  ],
+  "strawberry_tree": [
+   {
+    "file": "strawberry_tree/0.glb",
+    "bytes": 3274392,
+    "sha256": "a2dcfa27f68b6e2801f8e3e9e1973a50256f30f4c72d29ea53b7e77cbafeb584",
+    "seed": 1,
+    "dbh_cm": 10.2,
+    "height_m": 4.36,
+    "crown_radius_m": 1.72,
+    "trunk_radius_m": 0.051,
+    "bark_triangles": 39987,
+    "cards": 1395
+   },
+   {
+    "file": "strawberry_tree/1.glb",
+    "bytes": 3528048,
+    "sha256": "06f2eb1f44d292d4cc930420e013a4b58e14be439acd22c65e91869429fe6b92",
+    "seed": 2,
+    "dbh_cm": 17.8,
+    "height_m": 5.33,
+    "crown_radius_m": 2.77,
+    "trunk_radius_m": 0.089,
+    "bark_triangles": 39993,
+    "cards": 2243
+   },
+   {
+    "file": "strawberry_tree/2.glb",
+    "bytes": 4680612,
+    "sha256": "03059bcda00abd13d90e553fa107e292b3fb071a428c581069b2e3da6aac8e3e",
+    "seed": 3,
+    "dbh_cm": 33,
+    "height_m": 6.89,
+    "crown_radius_m": 4.34,
+    "trunk_radius_m": 0.165,
+    "bark_triangles": 39988,
+    "cards": 6275
+   }
+  ],
+  "chinese_pistache": [
+   {
+    "file": "chinese_pistache/0.glb",
+    "bytes": 2970368,
+    "sha256": "bb6d325e1490e9e3eb20351173d71cb08e395ac5f273564dbc1e002568130131",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 5.16,
+    "crown_radius_m": 1.69,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39992,
+    "cards": 1602
+   },
+   {
+    "file": "chinese_pistache/1.glb",
+    "bytes": 3252508,
+    "sha256": "4d62279f9fe2ca9739b25b448b3de01cf4693822e91f053c5ae64954ae12352d",
+    "seed": 2,
+    "dbh_cm": 10.7,
+    "height_m": 5.89,
+    "crown_radius_m": 2.34,
+    "trunk_radius_m": 0.054,
+    "bark_triangles": 39994,
+    "cards": 2320
+   },
+   {
+    "file": "chinese_pistache/2.glb",
+    "bytes": 3447000,
+    "sha256": "69d049e2e806c38e16b04552140906a0aefef9c6237a8099a244d9709d75b723",
+    "seed": 3,
+    "dbh_cm": 15.2,
+    "height_m": 6.82,
+    "crown_radius_m": 3.12,
+    "trunk_radius_m": 0.076,
+    "bark_triangles": 39995,
+    "cards": 2743
+   }
+  ],
+  "brush_cherry": [
+   {
+    "file": "brush_cherry/0.glb",
+    "bytes": 2741852,
+    "sha256": "d2cb495166955b539a71936b85026f54cfeb98dbd6bf7b2d0b3fce9bf617ccdc",
+    "seed": 1,
+    "dbh_cm": 12.7,
+    "height_m": 5.53,
+    "crown_radius_m": 1.43,
+    "trunk_radius_m": 0.064,
+    "bark_triangles": 39998,
+    "cards": 816
+   },
+   {
+    "file": "brush_cherry/1.glb",
+    "bytes": 3445432,
+    "sha256": "0d2ae6c871d02466a50b84d1d54ec398ad935522c1e432b15902a925aca5dc1a",
+    "seed": 2,
+    "dbh_cm": 20.3,
+    "height_m": 6.58,
+    "crown_radius_m": 2.11,
+    "trunk_radius_m": 0.102,
+    "bark_triangles": 39991,
+    "cards": 2931
+   },
+   {
+    "file": "brush_cherry/2.glb",
+    "bytes": 4355872,
+    "sha256": "b9337429096482fb9b38b86f2ef4dae32540b2dd2f807da690c56bfe0d5df325",
+    "seed": 3,
+    "dbh_cm": 45.7,
+    "height_m": 9.37,
+    "crown_radius_m": 3.76,
+    "trunk_radius_m": 0.229,
+    "bark_triangles": 39991,
+    "cards": 5517
+   }
+  ],
+  "japanese_maple": [
+   {
+    "file": "japanese_maple/0.glb",
+    "bytes": 2496460,
+    "sha256": "2734fbdac601407ad8bda42f0254db4a4d3ce54d4fc2ed544b5cb045892858d5",
+    "seed": 1,
+    "dbh_cm": 7.6,
+    "height_m": 4.11,
+    "crown_radius_m": 1.75,
+    "trunk_radius_m": 0.038,
+    "bark_triangles": 39993,
+    "cards": 200
+   },
+   {
+    "file": "japanese_maple/1.glb",
+    "bytes": 3136628,
+    "sha256": "65650af206d8aa048028a0aa2bfc1949725c3c15563b4398e6b43230485ef280",
+    "seed": 2,
+    "dbh_cm": 13.2,
+    "height_m": 4.74,
+    "crown_radius_m": 2.24,
+    "trunk_radius_m": 0.066,
+    "bark_triangles": 39985,
+    "cards": 2061
+   },
+   {
+    "file": "japanese_maple/2.glb",
+    "bytes": 4111612,
+    "sha256": "8b5a73989a2d25903c987a3e268e39d570aad090c7ba58e03b2e79ce9216d6cc",
+    "seed": 3,
+    "dbh_cm": 22.9,
+    "height_m": 5.86,
+    "crown_radius_m": 4.7,
+    "trunk_radius_m": 0.114,
+    "bark_triangles": 39995,
+    "cards": 5403
+   }
+  ],
   "unknown": [
    {
     "file": "unknown/0.glb",
     "bytes": 32404,
-    "sha256": "6f0de91648d483a3eafc5085e0befb85ec0e6b286e3c682260f9c5bf55fbfc17",
+    "sha256": "395ebc8670ffe44b771d037931249a477dbfb59bafc8cd77e12a687b810f49b9",
     "seed": null,
     "dbh_cm": null,
     "height_m": 7,
