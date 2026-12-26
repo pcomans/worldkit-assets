@@ -1,0 +1,32 @@
+{
+  "swatch": "finish.paint",
+  "target_colour": "#d0d0d0",
+  "roughness_target": 0.36,
+  "normal_strength": 0.08,
+  "contrast": 7,
+  "inputs": [
+    {
+      "prompt": "Fine sparkling silver metallic powder, smooth brushed silver lacquer, dense tiny irregular glitter specks, microfine paint flake diffuse color, full bleed uniform texture. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    },
+    {
+      "prompt": "Road salt splashes and dirty dried wheel spray on dark grey car paint, fine tan sandy crust splattered on a smooth dark charcoal surface, road dust, speckled dirt droplet marks, a few faint downward streaks, irregular weathering. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Road spray flecks mixed into the tinted clearcoat."
+}

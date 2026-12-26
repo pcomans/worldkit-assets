@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.rubber",
+  "target_colour": "#d0d0d0",
+  "roughness_target": 0.82,
+  "normal_strength": 0.4,
+  "contrast": 14,
+  "inputs": [
+    {
+      "prompt": "Charcoal tire rubber, stippled matt surface, slight dusty scuffing and fine pores, no grooves or lettering. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Adjusted to the target tone."
+}

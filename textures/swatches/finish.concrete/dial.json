@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.concrete",
+  "target_colour": "#aaa799",
+  "roughness_target": 0.89,
+  "normal_strength": 0.65,
+  "contrast": 22,
+  "inputs": [
+    {
+      "prompt": "Weathered poured cement retaining wall, neutral medium gray cast concrete with small pores, faded formwork streaks, subtle mineral blooms and fine sand grains, no joints. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Adjusted to the target tone."
+}

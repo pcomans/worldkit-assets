@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.hedge",
+  "target_colour": "#415634",
+  "roughness_target": 0.88,
+  "normal_strength": 0.65,
+  "contrast": 31,
+  "inputs": [
+    {
+      "prompt": "Manicured evergreen hedge, very dense tiny clipped overlapping glossy deep green boxwood leaves, slight variations, no gaps, no flowers, full frame. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Adjusted to the target tone."
+}
