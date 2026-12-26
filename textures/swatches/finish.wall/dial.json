@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.wall",
+  "target_colour": "#9c9488",
+  "roughness_target": 0.91,
+  "normal_strength": 0.8,
+  "contrast": 20,
+  "inputs": [
+    {
+      "prompt": "Light gray stone masonry wall, weathered rectangular ashlar blocks with narrow mortar joints and slight variations in tone, horizontal straight courses. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Adjusted to the target tone."
+}

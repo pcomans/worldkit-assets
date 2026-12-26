@@ -1,0 +1,8 @@
+{
+  "format": "worldkit/swatch-texture",
+  "version": 1,
+  "swatch": "finish.hedge",
+  "tile_m": 1.45,
+  "roughness_mean": 0.8799,
+  "source": "fal PATINA, adjusted for material scale, contrast and roughness. See dial.json."
+}

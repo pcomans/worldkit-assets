@@ -1,0 +1,8 @@
+{
+  "format": "worldkit/swatch-texture",
+  "version": 1,
+  "swatch": "finish.zinc",
+  "tile_m": 0.64,
+  "roughness_mean": 0.5199,
+  "source": "fal PATINA, adjusted for material scale, contrast and roughness. See dial.json."
+}

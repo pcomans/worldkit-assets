@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.glass",
+  "target_colour": "#d0d0d0",
+  "roughness_target": 0.09,
+  "normal_strength": 0.02,
+  "contrast": 4,
+  "inputs": [
+    {
+      "prompt": "Close up clear glass surface under diffuse light, a very fine film of dust with subtle faint dried water spots, mostly clean, very low contrast, no scene behind, no reflections, no edges. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Adjusted to the target tone."
+}

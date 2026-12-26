@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.fence",
+  "target_colour": "#827461",
+  "roughness_target": 0.86,
+  "normal_strength": 0.65,
+  "contrast": 22,
+  "inputs": [
+    {
+      "prompt": "Vertical timber privacy fence boards, narrow seams, subtle weathered cool desaturated brown cedar wood grain and occasional knots, parallel evenly spaced planks, no crossbars. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Adjusted to the target tone."
+}
