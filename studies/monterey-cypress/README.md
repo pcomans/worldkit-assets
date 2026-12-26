@@ -111,12 +111,10 @@ Metal GPU (`--cpu` for CPU).
 ## Game models
 
 `trees/monterey_cypress/0.glb`, `1.glb` and `2.glb` are seeds 1, 2 and 3 of
-this code, exported by the harness (`dev/export.sh`). Beside them,
-`models.json` holds their sizes and SHA-256, in the format of
-`trees/models.json`. They are kept apart from that list because the
-harness refuses a list naming a species it does not know. To use them, add
-`monterey_cypress` to the harness's tree species and move the entries into
-it.
+this code, exported by the harness (`dev/export.sh`). The shared
+[tree list](../../trees/models.json) holds their dimensions and SHA-256
+alongside the other species. The harness can now grow and export these
+seeds directly with `node tools/tree-models.mjs --species=monterey_cypress --budget-min=10`.
 
 Known faults of the models under the game's lighting: the foliage reads a
 bright mid green, where a real cypress is nearly black-green; and the bark's
