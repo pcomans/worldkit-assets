@@ -3,7 +3,7 @@
   "target_colour": "#d0d0d0",
   "roughness_target": 0.36,
   "normal_strength": 0.08,
-  "contrast": 7,
+  "contrast": 6,
   "inputs": [
     {
       "prompt": "Fine sparkling silver metallic powder, smooth brushed silver lacquer, dense tiny irregular glitter specks, microfine paint flake diffuse color, full bleed uniform texture. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",

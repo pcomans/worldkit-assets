@@ -2,7 +2,7 @@
   "format": "worldkit/swatch-texture",
   "version": 1,
   "swatch": "finish.paint",
-  "tile_m": 0.58,
+  "tile_m": 1.15,
   "roughness_mean": 0.36,
   "source": "fal PATINA, adjusted for material scale, contrast and roughness. See dial.json."
 }
