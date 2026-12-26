@@ -1,0 +1,10 @@
+{
+  "format": "worldkit/swatch-texture",
+  "version": 1,
+  "swatch": "metal_sheet.24",
+  "tile_m": 2,
+  "roughness_mean": 0.38,
+  "source": "WorldKit original, fal PATINA, seed 7, adjusted to the palette (dial.json)",
+  "prompt": "Tileable PBR surface, orthographic close scan, flat neutral light, uniform continuous surface without seams or edges, no shadows or lettering. A meter square of old glossy safety yellow powder coated sheet metal, still mostly intact, lightly weathered with very fine scratches, scattered tiny chips revealing dull steel, tiny isolated brown oxide flecks, uneven road dirt and faint vertical grime streaks where rain ran down, sun bleached. No panels, objects or screws.",
+  "license": "CC BY 4.0 per repository LICENSE"
+}
