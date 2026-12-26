@@ -1753,8 +1753,8 @@
   "manuka": [
    {
     "file": "manuka/0.glb",
-    "bytes": 2508236,
-    "sha256": "5e489b4669f5163ff08009c6fcc3b00bc36edc9e72f08c6a35eaefb41e8120c0",
+    "bytes": 2910404,
+    "sha256": "e3332595e7c5fa8817b513c50895bab2ee5542c47243874c7382520c87f86711",
     "seed": 1,
     "dbh_cm": 7.6,
     "height_m": 3.93,
@@ -1765,8 +1765,8 @@
    },
    {
     "file": "manuka/1.glb",
-    "bytes": 2553880,
-    "sha256": "4f30836f8470fe847cf31d1bbc674a35a45a0fad07d0f9fb1afed8180ac5ec3c",
+    "bytes": 2956044,
+    "sha256": "81fefb865ac04b72e661b570b1ed252c02177f4a87b9eae3e8f16c98f5f78fba",
     "seed": 2,
     "dbh_cm": 12.7,
     "height_m": 4.55,
@@ -1777,8 +1777,8 @@
    },
    {
     "file": "manuka/2.glb",
-    "bytes": 3110648,
-    "sha256": "6929d7956fc1758d148c9d0e36b775f42358d421924def212609b6e30764b6e2",
+    "bytes": 3512816,
+    "sha256": "8a168a0dc694d7f681a21b864881d4fa984da619721a7b9ce5af718003dd5761",
     "seed": 3,
     "dbh_cm": 20.3,
     "height_m": 5.41,
@@ -1982,7 +1982,7 @@
    {
     "file": "unknown/0.glb",
     "bytes": 32404,
-    "sha256": "278bb2137cc0f04406b0f96bbef8e98fb193206adf017a2dc7af6db0bb845f12",
+    "sha256": "395ebc8670ffe44b771d037931249a477dbfb59bafc8cd77e12a687b810f49b9",
     "seed": null,
     "dbh_cm": null,
     "height_m": 7,
