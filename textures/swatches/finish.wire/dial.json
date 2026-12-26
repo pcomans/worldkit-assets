@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.wire",
+  "target_colour": "#42464a",
+  "roughness_target": 0.59,
+  "normal_strength": 0.3,
+  "contrast": 9,
+  "inputs": [
+    {
+      "prompt": "Weathered grey galvanized structural steel, small mottled zinc crystals with restrained fine scratches and soft oxidation, continuous single metal surface, no seams. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Diamond opening mask applied to zinc. 75 mm repeat, 3 mm wire."
+}

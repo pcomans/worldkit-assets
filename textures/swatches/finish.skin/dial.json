@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.skin",
+  "target_colour": "#d0d0d0",
+  "roughness_target": 0.71,
+  "normal_strength": 0.09,
+  "contrast": 4,
+  "inputs": [
+    {
+      "prompt": "Uniform soft warm neutral fine human skin microtexture, tiny subtle irregular pores and faint natural grain, flat material sample, no face, no hair, no body parts, no features. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Adjusted to the target tone."
+}

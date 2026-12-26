@@ -1,0 +1,8 @@
+{
+  "format": "worldkit/swatch-texture",
+  "version": 1,
+  "swatch": "finish.wall",
+  "tile_m": 3.1,
+  "roughness_mean": 0.9102,
+  "source": "fal PATINA, adjusted for material scale, contrast and roughness. See dial.json."
+}

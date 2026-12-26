@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.cloth",
+  "target_colour": "#d0d0d0",
+  "roughness_target": 0.79,
+  "normal_strength": 0.28,
+  "contrast": 10,
+  "inputs": [
+    {
+      "prompt": "Fine neutral grey cotton twill weave, soft garment fabric with tiny woven cotton fibres, matte surface, even and continuous, flat with no folds, stitching or edges. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Adjusted to the target tone."
+}
