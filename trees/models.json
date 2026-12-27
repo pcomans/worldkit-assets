@@ -1978,11 +1978,49 @@
     "cards": 5403
    }
   ],
+  "blue_gum": [
+   {
+    "file": "blue_gum/0.glb",
+    "bytes": 4038700,
+    "sha256": "088f4e073fe258e3dbb0e6dc7346a2dce9fdd0c20733930beaddaaf9ddd9c229",
+    "seed": 1,
+    "dbh_cm": 38.1,
+    "height_m": 16.16,
+    "crown_radius_m": 5.09,
+    "trunk_radius_m": 0.191,
+    "bark_triangles": 39996,
+    "cards": 3749
+   },
+   {
+    "file": "blue_gum/1.glb",
+    "bytes": 5252604,
+    "sha256": "859ec748fd5fa4f826d927422b86d2a2e26bf0eca9995ea78a25413723fdb882",
+    "seed": 2,
+    "dbh_cm": 63.5,
+    "height_m": 22.09,
+    "crown_radius_m": 7.44,
+    "trunk_radius_m": 0.318,
+    "bark_triangles": 39993,
+    "cards": 7863
+   },
+   {
+    "file": "blue_gum/2.glb",
+    "bytes": 9352604,
+    "sha256": "43b172ab9846738cb2c2aa3c8180ce1d4a42a210ec3cff5e7bd602fccf2a8aca",
+    "seed": 3,
+    "dbh_cm": 116.8,
+    "height_m": 32.26,
+    "crown_radius_m": 14.29,
+    "trunk_radius_m": 0.584,
+    "bark_triangles": 39994,
+    "cards": 22878
+   }
+  ],
   "unknown": [
    {
     "file": "unknown/0.glb",
     "bytes": 32404,
-    "sha256": "395ebc8670ffe44b771d037931249a477dbfb59bafc8cd77e12a687b810f49b9",
+    "sha256": "281fa82f348467cbc7ed507682df38aec085a1febd8adf20fd21c9d7b3219a49",
     "seed": null,
     "dbh_cm": null,
     "height_m": 7,
