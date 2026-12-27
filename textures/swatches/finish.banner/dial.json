@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.banner",
+  "target_colour": "#d8a567",
+  "roughness_target": 0.64,
+  "normal_strength": 0.25,
+  "contrast": 10,
+  "inputs": [
+    {
+      "prompt": "Weathered horizontal vinyl construction hoarding banner fabric, warm ochre sun faded orange, muted cream and deep teal abstract bold geometric waves, large simple bold curving shapes printed on canvas, full bleed without lettering or symbols. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Muted print on vinyl."
+}

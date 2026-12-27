@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.barbed",
+  "target_colour": "#62605d",
+  "roughness_target": 0.59,
+  "normal_strength": 0.4,
+  "contrast": 18,
+  "inputs": [
+    {
+      "prompt": "Weathered grey galvanized structural steel, small mottled zinc crystals with restrained fine scratches and soft oxidation, continuous single metal surface, no seams. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Twisted wire with crossed barbs, 240 mm courses."
+}

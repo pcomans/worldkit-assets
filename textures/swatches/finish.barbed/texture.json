@@ -1,0 +1,8 @@
+{
+  "format": "worldkit/swatch-texture",
+  "version": 1,
+  "swatch": "finish.barbed",
+  "tile_m": 0.96,
+  "roughness_mean": 0.59,
+  "source": "fal PATINA, adjusted for material scale, contrast and roughness. See dial.json."
+}
