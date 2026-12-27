@@ -7,7 +7,7 @@ Shelter panel values -1, 0 and 1 put the case at the left end, omit it
 or put it at the right end.
 
 Regenerate the whole set with the harness's `tools/structure-models.py`
-as described in its `docs/STRUCTURES.md`. The resulting runtime files
+as described in its `docs/STRUCTURE_MODELS.md`. The resulting runtime files
 live in `models/structures`. The catalogue there lists the hash and
 triangle count of each level. Each model is independent of any map,
 latitude or address. The brands and display graphics are fictional.
