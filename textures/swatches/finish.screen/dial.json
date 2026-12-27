@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.screen",
+  "target_colour": "#325851",
+  "roughness_target": 0.81,
+  "normal_strength": 0.48,
+  "contrast": 12,
+  "inputs": [
+    {
+      "prompt": "Dark muted teal forest green woven HDPE windscreen mesh fabric, repeating small horizontal woven strands manufactured privacy screen tarp surface, flat taut evenly stretched coarse weave. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Woven mesh with seams."
+}

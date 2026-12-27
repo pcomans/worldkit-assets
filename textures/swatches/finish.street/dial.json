@@ -1,0 +1,32 @@
+{
+  "swatch": "finish.street",
+  "target_colour": "#716a5e",
+  "roughness_target": 0.78,
+  "normal_strength": 0.45,
+  "contrast": 14,
+  "inputs": [
+    {
+      "prompt": "Close up of dark charcoal cast iron, heavily trafficked utility cover metal, muted reddish rust patina, polished grey worn spots on rough pitted casting, uniform flat blank surface, no pattern, holes, raised lines or embossed features. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    },
+    {
+      "prompt": "Old worn asphalt, small pale aggregate stones and tar, irregular branching sealed asphalt hairline fissures, subtle oil drips, patches of granular repair, no markings, no manholes. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Castings, tactile domes, pavement symbols and wear. Four columns with 256 px cells."
+}

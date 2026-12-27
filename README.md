@@ -83,3 +83,18 @@ An asset made with a generative tool says so in its provenance, and is
 licensed only to the extent we hold rights in it. Names, logos and sign
 lettering of real buildings and businesses may be trademarks of their
 owners; the licence grants no trademark rights.
+
+### Street surface details
+
+Format 10 adds five world texture sets. The privacy screen, barbed wire,
+printed banner and tyre tread repeat in metres. The street artwork is a
+four-column atlas of cast covers, grates, tactile paving, lane markings
+and wear. Each set records the fal PATINA inputs and adjustments in
+`dial.json`. The WorldKit player fetches these from the world.
+
+The `streets/*.detail.png` placement maps accompany the 860 existing
+paint and direction maps. They use the December 22 extract and its road
+surveys. Each file records source IDs and distinguishes mapped positions
+from inferred details. Like the other street maps they are derived from
+OpenStreetMap data © OpenStreetMap contributors, licensed under the
+[ODbL](https://www.openstreetmap.org/copyright).

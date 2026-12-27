@@ -1,0 +1,21 @@
+{
+  "swatch": "finish.tyre",
+  "target_colour": "#c8c8c8",
+  "roughness_target": 0.83,
+  "normal_strength": 0.75,
+  "contrast": 34,
+  "inputs": [
+    {
+      "prompt": "Black automobile tire tread strip laid out flat, four straight uninterrupted parallel wide deep circumferential grooves running vertically, diagonal siping cut into rubber blocks, edge to edge. Seamless tileable PBR material scan, orthographic straight on, even flat lighting, no text or logos, no shadows, no perspective.",
+      "maps": [
+        "basecolor",
+        "normal",
+        "roughness"
+      ],
+      "image_size": "square_hd",
+      "seed": 17,
+      "enable_prompt_expansion": false
+    }
+  ],
+  "finish": "Tread relief."
+}
