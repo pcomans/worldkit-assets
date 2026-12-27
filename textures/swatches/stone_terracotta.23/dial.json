@@ -1,0 +1,22 @@
+{
+ "swatch": "stone_terracotta.23",
+ "target_colour": "#cfc0a6",
+ "roughness_target": 0.62,
+ "even": 0.7,
+ "contrast": 0.75,
+ "relief": 1.0,
+ "gloss": 1.0,
+ "blocks": {
+  "size": [
+   1.5,
+   0.75
+  ],
+  "bond": 0,
+  "joint": [
+   0.004,
+   0.004
+  ],
+  "mortar": 0.5,
+  "vary": 0.05
+ }
+}
