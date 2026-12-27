@@ -1,0 +1,22 @@
+{
+ "swatch": "painted_smooth.19",
+ "source_material": "painted_smooth.3",
+ "target_colour": "#b7a274",
+ "colour_mean_before": [
+  193,
+  154,
+  107
+ ],
+ "colour_mean_after": [
+  183,
+  162,
+  116
+ ],
+ "gain": [
+  0.947,
+  1.05,
+  1.085
+ ],
+ "clipped_note": "re-dialled from painted_smooth.3 (its fal PATINA maps): a per-channel gain on its basecolor, 0 channel values clipped; its normal and roughness kept",
+ "roughness_target": 0.85
+}

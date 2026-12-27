@@ -1,0 +1,22 @@
+{
+ "swatch": "wood_siding.15",
+ "source_material": "wood_siding.2",
+ "target_colour": "#d6c394",
+ "colour_mean_before": [
+  205,
+  187,
+  168
+ ],
+ "colour_mean_after": [
+  214,
+  195,
+  148
+ ],
+ "gain": [
+  1.045,
+  1.044,
+  0.881
+ ],
+ "clipped_note": "re-dialled from wood_siding.2 (its fal PATINA maps): a per-channel gain on its basecolor, 0 channel values clipped; its normal and roughness kept",
+ "roughness_target": 0.85
+}
