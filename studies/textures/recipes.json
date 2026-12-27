@@ -504,6 +504,15 @@
      }
     }
    }
+  },
+  "cast_concrete": {
+   "from": "exposed_concrete.15",
+   "swatches": {
+    "exposed_concrete.21": {
+     "even": 0.8,
+     "weather": 0.045
+    }
+   }
   }
  }
 }
