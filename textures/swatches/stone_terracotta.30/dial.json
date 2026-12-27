@@ -1,0 +1,11 @@
+{
+ "swatch": "stone_terracotta.30",
+ "target_colour": "#d5c3ab",
+ "roughness_target": 0.88,
+ "even": 1,
+ "contrast": 0.4,
+ "relief": 0.45,
+ "gloss": 1.0,
+ "weather": 0.015,
+ "blocks": null
+}

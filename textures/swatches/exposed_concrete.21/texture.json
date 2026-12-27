@@ -1,0 +1,8 @@
+{
+ "format": "worldkit/swatch-texture",
+ "version": 1,
+ "swatch": "exposed_concrete.21",
+ "tile_m": 6,
+ "roughness_mean": 0.9,
+ "source": "exposed_concrete.15's maps, dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, cast_concrete"
+}

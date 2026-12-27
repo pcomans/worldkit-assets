@@ -1,0 +1,11 @@
+{
+ "swatch": "wood_siding.18",
+ "target_colour": "#a1987c",
+ "roughness_target": 0.85,
+ "even": 0,
+ "contrast": 1.0,
+ "relief": 1.0,
+ "gloss": 1.0,
+ "weather": 0.0,
+ "blocks": null
+}
