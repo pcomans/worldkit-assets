@@ -25,6 +25,10 @@ at another size, would convince someone standing next to the wall.
 | Clay tile roof | reuse `roof_tile.5` | it is one |
 | Dusty rose siding | another tone of `wood_siding.2`, `wood_siding.16` | same surface |
 | Bright red sign enamel | reuse `metal_sheet.24` | it is one |
+| Large warm limestone, 1.3 × 0.55 m | reuse `stone_terracotta.18` | close enough in size and tone |
+| Dusty rose sandstone, 0.33 m courses | reuse `stone_terracotta.27` | same hue, for one turret |
+| White glazed terracotta | reuse `stone_terracotta.20` | same size and glaze |
+| Cobalt stained glass | `glass.7`, a flat colour | glass has no textures |
 | Clear glass | reuse `glass.6` | glass has no textures |
 
 Made without a request, because older downtown buildings need them: glazed terracotta, charcoal
