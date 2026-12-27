@@ -3,7 +3,8 @@
 The original Blender files of the models in [`models/structures/`](../models/structures).
 Each has the same name as its GLB files. Saved with Blender 5.3.
 
-- [`landmarks/`](landmarks): 98 San Francisco buildings
+- [`landmarks/`](landmarks): 100 San Francisco buildings. The GLB files of `345-spear-street` and
+  `treasure-island-building-1` are still to come.
 - [`structures/`](structures): fuel stations, bus shelters, bike docks and other street structures
 
 The trees' files are in [a release](https://github.com/pcomans/worldkit-assets/releases/tag/tree-blender-files-1).
