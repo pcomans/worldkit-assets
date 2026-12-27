@@ -1,0 +1,31 @@
+{
+ "swatch": "brick.18",
+ "target_colour": "#b39371",
+ "roughness_target": 0.9,
+ "even": 0.7,
+ "contrast": 1.0,
+ "relief": 1.0,
+ "gloss": 1.0,
+ "weather": 0.0,
+ "blocks": {
+  "size": [
+   0.22,
+   0.07333333333333333
+  ],
+  "bond": 0.5,
+  "joint": [
+   0.01,
+   0.005
+  ],
+  "mortar": "#a89c8b",
+  "vary": 0.13,
+  "header": 0.11,
+  "pair": [
+   "#c5aa88",
+   "#906751"
+  ],
+  "hue": 0.02,
+  "tilt": 0.012,
+  "lap": 0.0
+ }
+}

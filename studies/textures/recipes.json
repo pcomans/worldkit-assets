@@ -390,6 +390,27 @@
       "hue": 0.07,
       "tilt": 0.02
      }
+    },
+    "brick.18": {
+     "blocks": {
+      "size": [
+       0.22,
+       0.07333333333333333
+      ],
+      "header": 0.11,
+      "joint": [
+       0.01,
+       0.005
+      ],
+      "mortar": "#a89c8b",
+      "pair": [
+       "#c5aa88",
+       "#906751"
+      ],
+      "vary": 0.13,
+      "hue": 0.02,
+      "tilt": 0.012
+     }
     }
    }
   },
@@ -401,14 +422,6 @@
    "swatches": {
     "exposed_concrete.16": {
      "even": 1
-    }
-   }
-  },
-  "pink_siding": {
-   "from": "wood_siding.2",
-   "swatches": {
-    "wood_siding.16": {
-     "even": 0
     }
    }
   },
@@ -439,6 +452,17 @@
    "swatches": {
     "painted_smooth.23": {
      "even": 0.5
+    }
+   }
+  },
+  "tinted_siding": {
+   "from": "wood_siding.2",
+   "swatches": {
+    "wood_siding.16": {
+     "even": 0
+    },
+    "wood_siding.17": {
+     "even": 0
     }
    }
   }

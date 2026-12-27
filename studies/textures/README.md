@@ -32,6 +32,9 @@ at another size, would convince someone standing next to the wall.
 | Pale salmon stucco | another tone of `painted_smooth.2`, `painted_smooth.23` | same surface |
 | Dusty red-brown brick, light mortar | reuse `brick.17` | it is one |
 | Dark blue-grey reflective glass | `glass.9`, a flat colour | glass has no textures |
+| Brick in two colours, Flemish bond | the old brick laid in Flemish bond, `brick.18` | nothing had a pattern |
+| Powder blue siding | another tone of `wood_siding.2`, `wood_siding.17` | same surface |
+| Slate blue reflective glass | reuse `glass.8` | close enough in tone |
 | Deep blue reflective glass | `glass.8`, a flat colour | glass has no textures |
 | Slate roof | made `roof_tile.8` | the shingles are asphalt |
 | Clay tile roof | reuse `roof_tile.5` | it is one |
@@ -80,9 +83,11 @@ colour. Every material was made from words alone, without photographs.
 | `stone_terracotta.24` | weathered sandstone ashlar | 0.9 × 0.45 m | 3.6 m | sandstone |
 | `stone_terracotta.27` | brownstone ashlar | 1.2 × 0.6 m | 3.6 m | sandstone |
 | `brick.17` | old mottled red brick | 0.2 × 0.067 m | 2 m | old clay |
+| `brick.18` | buff and cinnamon Flemish bond | 0.22 and 0.11 × 0.073 m | 2.64 m | old clay |
 | `exposed_concrete.16` | board-formed concrete | no joints | 2 m | board formed concrete |
 | `wood_siding.16` | dusty rose | no joints | 2 m | `wood_siding.2` |
 | `painted_smooth.21` | sky blue | no joints | 2 m | `painted_smooth.14` |
 | `painted_smooth.22` | crimson canvas | no joints | 2 m | `painted_smooth.14` |
 | `roof_tile.9` | faded salmon clay | as `roof_tile.5` | 2 m | `roof_tile.5` |
 | `painted_smooth.23` | warm salmon stucco | no joints | 2 m | `painted_smooth.2` |
+| `wood_siding.17` | powder blue | as `wood_siding.2` | 2 m | `wood_siding.2` |

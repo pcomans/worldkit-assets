@@ -4,5 +4,5 @@
  "swatch": "wood_siding.16",
  "tile_m": 2,
  "roughness_mean": 0.851,
- "source": "wood_siding.2's maps, dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, pink_siding"
+ "source": "wood_siding.2's maps, dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, tinted_siding"
 }
