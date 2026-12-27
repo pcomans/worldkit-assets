@@ -331,6 +331,15 @@
      "even": 0
     }
    }
+  },
+  "blue_paint": {
+   "from": "painted_smooth.14",
+   "swatches": {
+    "painted_smooth.21": {
+     "even": 0,
+     "relief": 0.4
+    }
+   }
   }
  }
 }

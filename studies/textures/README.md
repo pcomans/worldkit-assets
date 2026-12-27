@@ -28,6 +28,7 @@ at another size, would convince someone standing next to the wall.
 | Large warm limestone, 1.3 × 0.55 m | reuse `stone_terracotta.18` | close enough in size and tone |
 | Dusty rose sandstone, 0.33 m courses | reuse `stone_terracotta.27` | same hue, for one turret |
 | White glazed terracotta | reuse `stone_terracotta.20` | same size and glaze |
+| Sky blue printed vinyl | another tone of `painted_smooth.14`, `painted_smooth.21` | same surface, less rough |
 | Cobalt stained glass | `glass.7`, a flat colour | glass has no textures |
 | Clear glass | reuse `glass.6` | glass has no textures |
 
@@ -60,3 +61,4 @@ colour. Every material was made from words alone, without photographs.
 | `brick.17` | old mottled red brick | 0.2 × 0.067 m | 2 m | old clay |
 | `exposed_concrete.16` | board-formed concrete | no joints | 2 m | board formed concrete |
 | `wood_siding.16` | dusty rose | no joints | 2 m | `wood_siding.2` |
+| `painted_smooth.21` | sky blue | no joints | 2 m | `painted_smooth.14` |
