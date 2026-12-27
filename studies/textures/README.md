@@ -60,8 +60,8 @@ granite, green copper, dark bronze and board-formed concrete.
 
 ## Tones that changed
 
-The walls a color word stands for wear the colors measured in street photos, about half as strong as
-before (2026-12-27). Those 79 swatches keep their own maps and only the base color moved:
+The walls a color word stands for moved toward the colors measured in street photos (2026-12-27).
+Those 71 swatches keep their own maps and only the base color moved:
 `measured_walls` in the recipes. [worldkit's looks](https://github.com/pcomans/worldkit-harness/blob/main/docs/LOOKS.md#the-palette)
 lists the colors. Beige brick shared its swatch with tan until then and now has its own, `brick.19`.
 

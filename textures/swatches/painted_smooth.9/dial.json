@@ -1,11 +1,24 @@
 {
  "swatch": "painted_smooth.9",
  "target_colour": "#8f9882",
+ "colour_mean_before": [
+  134,
+  188,
+  146
+ ],
+ "colour_mean_after": [
+  94,
+  122,
+  90
+ ],
+ "gain": [
+  0.704,
+  0.649,
+  0.618
+ ],
+ "clipped_note": "gain > 1 can clip highlights",
  "roughness_target": 0.85,
- "even": 0,
- "contrast": 1.0,
- "relief": 1.0,
- "gloss": 1.0,
- "weather": 0.0,
- "blocks": null
+ "roughness_mean_before": 0.337,
+ "roughness_mean_after": 0.85,
+ "spread": 0.5
 }

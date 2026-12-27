@@ -4,5 +4,5 @@
  "swatch": "wood_siding.1",
  "tile_m": 2,
  "roughness_mean": 0.849,
- "source": "its own fal PATINA maps, dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, measured_walls"
+ "source": "fal PATINA, dialled to the palette's colour and roughness (dial.json)"
 }

@@ -1,11 +1,24 @@
 {
  "swatch": "stone_terracotta.3",
  "target_colour": "#c2a888",
+ "colour_mean_before": [
+  213,
+  177,
+  125
+ ],
+ "colour_mean_after": [
+  193,
+  154,
+  107
+ ],
+ "gain": [
+  0.907,
+  0.869,
+  0.856
+ ],
+ "clipped_note": "gain > 1 can clip highlights",
  "roughness_target": 0.8,
- "even": 0,
- "contrast": 1.0,
- "relief": 1.0,
- "gloss": 1.0,
- "weather": 0.0,
- "blocks": null
+ "roughness_mean_before": 0.508,
+ "roughness_mean_after": 0.8,
+ "spread": 0.5
 }
