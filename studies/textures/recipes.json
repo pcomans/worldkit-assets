@@ -1,0 +1,336 @@
+{
+ "format": "worldkit/swatch-recipes",
+ "version": 1,
+ "note": "What each surface was made from: the words and seed given to the model, the metres one picture covers, and how each swatch that wears it is dialled. tools/swatch-textures.py in worldkit reads this.",
+ "surfaces": {
+  "limestone": {
+   "words": "plain honed pale limestone surface, fine even grain, small scattered shell fossils and pores, very soft natural clouding, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 21,
+   "model": "fal-ai/patina/material",
+   "grain_m": 1.2,
+   "swatches": {
+    "stone_terracotta.18": {
+     "blocks": {
+      "size": [
+       1.2,
+       0.6
+      ],
+      "joint": [
+       0.006,
+       0.005
+      ],
+      "mortar": 0.55,
+      "vary": 0.035
+     }
+    }
+   }
+  },
+  "speckled_granite": {
+   "words": "light grey granite surface, crisp salt and pepper speckle of white feldspar, grey quartz and black mica crystals three to eight millimetres across, fine flat honed finish, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 21,
+   "model": "fal-ai/patina/material",
+   "grain_m": 1.2,
+   "swatches": {
+    "stone_terracotta.19": {
+     "contrast": 1.8,
+     "blocks": {
+      "size": [
+       1.2,
+       0.6
+      ],
+      "joint": [
+       0.008,
+       0.006
+      ],
+      "mortar": 0.5,
+      "vary": 0.03
+     }
+    }
+   }
+  },
+  "glaze": {
+   "words": "cream satin glazed ceramic surface of old architectural terracotta, smooth, very faint crazing, tiny pinholes and soft mottling in the glaze, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 21,
+   "model": "fal-ai/patina/material",
+   "grain_m": 1.2,
+   "swatches": {
+    "stone_terracotta.20": {
+     "blocks": {
+      "size": [
+       0.6,
+       0.4
+      ],
+      "joint": [
+       0.007,
+       0.004
+      ],
+      "mortar": 0.5,
+      "vary": 0.06,
+      "tilt": 0.008
+     }
+    }
+   }
+  },
+  "polished_granite": {
+   "words": "flat scan of a polished granite countertop, mosaic of interlocking black, grey and pale crystals with sharp irregular outlines, glossy glass smooth face, no bumps, no relief, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 33,
+   "model": "fal-ai/patina/material",
+   "grain_m": 0.5,
+   "swatches": {
+    "stone_terracotta.21": {
+     "contrast": 1,
+     "relief": 0.1,
+     "gloss": 0.4,
+     "blocks": {
+      "size": [
+       0.5,
+       0.5
+      ],
+      "joint": [
+       0,
+       0
+      ],
+      "vary": 0,
+      "tilt": 0
+     }
+    },
+    "stone_terracotta.22": {
+     "contrast": 0.55,
+     "relief": 0.1,
+     "gloss": 0.4,
+     "blocks": {
+      "size": [
+       0.5,
+       0.5
+      ],
+      "joint": [
+       0,
+       0
+      ],
+      "vary": 0,
+      "tilt": 0
+     }
+    },
+    "stone_terracotta.26": {
+     "contrast": 0.7,
+     "relief": 0.1,
+     "gloss": 0.4,
+     "blocks": {
+      "size": [
+       0.5,
+       0.5
+      ],
+      "joint": [
+       0,
+       0
+      ],
+      "vary": 0,
+      "tilt": 0
+     }
+    }
+   }
+  },
+  "travertine": {
+   "words": "vein cut honed travertine stone, thin horizontal ivory, beige and tan sediment bands, many small elongated natural pits along the bands, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 21,
+   "model": "fal-ai/patina/material",
+   "grain_m": 1.5,
+   "swatches": {
+    "stone_terracotta.23": {
+     "contrast": 0.75,
+     "blocks": {
+      "size": [
+       1.5,
+       0.75
+      ],
+      "bond": 0,
+      "joint": [
+       0.004,
+       0.004
+      ],
+      "mortar": 0.5,
+      "vary": 0.05
+     }
+    },
+    "stone_terracotta.25": {
+     "contrast": 0.5,
+     "blocks": {
+      "size": [
+       1.5,
+       0.75
+      ],
+      "bond": 0,
+      "joint": [
+       0.004,
+       0.004
+      ],
+      "mortar": 0.5,
+      "vary": 0.04
+     }
+    }
+   }
+  },
+  "crushed_quartz": {
+   "words": "exposed aggregate concrete, densely packed angular crushed white quartz and pale grey stone chips four to twelve millimetres across set in white cement, sharp clear chips, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 21,
+   "model": "fal-ai/patina/material",
+   "grain_m": 0.75,
+   "swatches": {
+    "exposed_concrete.17": {
+     "relief": 0.6,
+     "contrast": 1.2,
+     "weather": 0.02
+    },
+    "exposed_concrete.18": {
+     "relief": 0.5,
+     "blocks": {
+      "size": [
+       0.025,
+       1
+      ],
+      "bond": 0,
+      "joint": [
+       0.008,
+       0.006
+      ],
+      "mortar": 0.5,
+      "vary": 0.03,
+      "tilt": 0.01
+     },
+     "contrast": 0.75
+    }
+   }
+  },
+  "verdigris": {
+   "words": "green verdigris patina on old copper, pale blue green cloudy mottling with small darker olive brown spots and soft blooms, isotropic blotches, matte, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 21,
+   "model": "fal-ai/patina/material",
+   "grain_m": 2,
+   "swatches": {
+    "metal_sheet.29": {
+     "relief": 0.6
+    }
+   }
+  },
+  "patinated_bronze": {
+   "words": "dark brown chemically patinated bronze sculpture surface, cloudy isotropic mottling, deep chocolate brown with faint golden undertones and tiny specks, smooth, not wood, no grain direction, no lines, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 21,
+   "model": "fal-ai/patina/material",
+   "grain_m": 2,
+   "swatches": {
+    "metal_sheet.30": {
+     "relief": 0.5,
+     "even": 0.95,
+     "contrast": 0.6
+    }
+   }
+  },
+  "slate": {
+   "words": "flat natural blue grey slate stone surface, fine isotropic grain, very low soft uneven relief, small lighter mineral specks, matte, one single face without layers or cracks, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 31,
+   "model": "fal-ai/patina/material",
+   "grain_m": 1,
+   "swatches": {
+    "roof_tile.8": {
+     "blocks": {
+      "size": [
+       0.25,
+       0.2
+      ],
+      "joint": [
+       0.004,
+       0.004
+      ],
+      "mortar": 0.35,
+      "vary": 0.14,
+      "tilt": 0.012,
+      "lap": 0.007
+     }
+    }
+   }
+  },
+  "sandstone": {
+   "words": "weathered warm buff sandstone surface, fine sandy grain, soft iron staining and faint natural bedding, slightly eroded with small pits, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 21,
+   "model": "fal-ai/patina/material",
+   "grain_m": 1.2,
+   "swatches": {
+    "stone_terracotta.24": {
+     "blocks": {
+      "size": [
+       0.9,
+       0.45
+      ],
+      "joint": [
+       0.009,
+       0.007
+      ],
+      "mortar": 0.55,
+      "vary": 0.055,
+      "hue": 0.012,
+      "tilt": 0.008
+     }
+    },
+    "stone_terracotta.27": {
+     "blocks": {
+      "size": [
+       1.2,
+       0.6
+      ],
+      "joint": [
+       0.005,
+       0.005
+      ],
+      "mortar": 0.55,
+      "vary": 0.05,
+      "hue": 0.012,
+      "tilt": 0.006
+     }
+    }
+   }
+  },
+  "old_clay": {
+   "words": "old weathered fired red clay surface, sandy, small pits, chips and dark kiln burns, faint pale lime bloom, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
+   "seed": 21,
+   "model": "fal-ai/patina/material",
+   "grain_m": 0.8,
+   "swatches": {
+    "brick.17": {
+     "blocks": {
+      "size": [
+       0.2,
+       0.06666666666666667
+      ],
+      "joint": [
+       0.011,
+       0.006
+      ],
+      "mortar": "#938a7d",
+      "vary": 0.24,
+      "hue": 0.07,
+      "tilt": 0.02
+     }
+    }
+   }
+  },
+  "board_formed_concrete": {
+   "words": "board formed cast concrete wall, imprint of narrow horizontal rough sawn wooden planks about 15 centimetres high, visible wood grain, small offset ridges between planks, scattered air holes, pale warm grey, light weathering, seen perfectly straight on, orthographic, flat even overcast lighting, no shadows, no windows, no doors, no text",
+   "seed": 11,
+   "model": "fal-ai/patina/material",
+   "grain_m": 2,
+   "swatches": {
+    "exposed_concrete.16": {
+     "even": 1
+    }
+   }
+  },
+  "pink_siding": {
+   "from": "wood_siding.2",
+   "swatches": {
+    "wood_siding.16": {
+     "even": 0
+    }
+   }
+  }
+ }
+}
