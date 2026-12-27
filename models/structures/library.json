@@ -10130,6 +10130,398 @@
           1.189
         ]
       ]
+    },
+    {
+      "name": "james-flood-mansion",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "james-flood-mansion-0.glb",
+          "bytes": 6755196,
+          "sha256": "1404edc20b6e5858d54fda3d72d6953a0aa2f7e850b37e4b2fab82e5350097c8",
+          "triangles": 89124
+        },
+        {
+          "until_m": 200,
+          "file": "james-flood-mansion-1.glb",
+          "bytes": 3841940,
+          "sha256": "d5fbe57eaa76f9187521dd89e2fd62972dafd74f40c563fa8d65ae70a9cb18b6",
+          "triangles": 49815
+        },
+        {
+          "until_m": 700,
+          "file": "james-flood-mansion-2.glb",
+          "bytes": 564412,
+          "sha256": "61867f707d8b40e95d0e03ad7cedbfaf2c9ed4c92341c553b24e65a7c47816e6",
+          "triangles": 8066
+        },
+        {
+          "until_m": 20000,
+          "file": "james-flood-mansion-3.glb",
+          "bytes": 171076,
+          "sha256": "9597b9f208680c5edcf582ebc7b7c70633c2ce7396ed2e85f4922c0ebf66b317",
+          "triangles": 2228
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -20.954,
+          0.0,
+          -56.83
+        ],
+        [
+          37.732,
+          32.556,
+          0.901
+        ]
+      ]
+    },
+    {
+      "name": "painted-lady-710",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "painted-lady-710-0.glb",
+          "bytes": 1203244,
+          "sha256": "b0e2bcabf868c3f4270c7040f37b6da3e5ed59804d84c155921e8d7107ae53f3",
+          "triangles": 15198
+        },
+        {
+          "until_m": 200,
+          "file": "painted-lady-710-1.glb",
+          "bytes": 505848,
+          "sha256": "cfef5ed63b8d74259de09157ad1a3d1989ce4b51ba046efbb2caa8047f01a7f7",
+          "triangles": 5869
+        },
+        {
+          "until_m": 700,
+          "file": "painted-lady-710-2.glb",
+          "bytes": 36868,
+          "sha256": "786e55aa750fdf55cfbf26e6eedc0c896774c859d839209dae74e122d395dd8d",
+          "triangles": 507
+        },
+        {
+          "until_m": 20000,
+          "file": "painted-lady-710-3.glb",
+          "bytes": 27240,
+          "sha256": "61aef669f6f771f0f3f951aff1211083c847cc3617e72a1060930fd557efd9fe",
+          "triangles": 349
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.254,
+          0.0,
+          -15.963
+        ],
+        [
+          6.917,
+          17.569,
+          3.928
+        ]
+      ]
+    },
+    {
+      "name": "painted-lady-712",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "painted-lady-712-0.glb",
+          "bytes": 1942648,
+          "sha256": "ffb79d3c40caf2f0d90ea270002734577ecfd5b7ff012ca43e101ab2d3e5396e",
+          "triangles": 24948
+        },
+        {
+          "until_m": 200,
+          "file": "painted-lady-712-1.glb",
+          "bytes": 472108,
+          "sha256": "a906ebaef0a1794218aad67c3019951aba768b966f86403ffbba60f512e42d36",
+          "triangles": 5352
+        },
+        {
+          "until_m": 700,
+          "file": "painted-lady-712-2.glb",
+          "bytes": 39492,
+          "sha256": "178193353567126ee2a9e3ae54cba887a226e77e20fb29ee11337bae08b3a25b",
+          "triangles": 551
+        },
+        {
+          "until_m": 20000,
+          "file": "painted-lady-712-3.glb",
+          "bytes": 29840,
+          "sha256": "ab502bea319a3aeeb6dbddf3ef75ea2edb07bc042231fd4f0818bbab255b4150",
+          "triangles": 381
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.089,
+          0.0,
+          -16.168
+        ],
+        [
+          6.974,
+          17.84,
+          4.146
+        ]
+      ]
+    },
+    {
+      "name": "painted-lady-714",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "painted-lady-714-0.glb",
+          "bytes": 1849344,
+          "sha256": "89ae216bcf683ab059b3258a54bba0717d91501b9868e1d29a6596324988db37",
+          "triangles": 23998
+        },
+        {
+          "until_m": 200,
+          "file": "painted-lady-714-1.glb",
+          "bytes": 468140,
+          "sha256": "37b54b20b4938118a76b7b9df33d6a4c30bba93a44d65b89dbf9dc7b06f10bff",
+          "triangles": 5449
+        },
+        {
+          "until_m": 700,
+          "file": "painted-lady-714-2.glb",
+          "bytes": 41452,
+          "sha256": "82e75b416d9d98e9c5015c9130817a75f0832f95489ef772be275d374a292679",
+          "triangles": 561
+        },
+        {
+          "until_m": 20000,
+          "file": "painted-lady-714-3.glb",
+          "bytes": 29332,
+          "sha256": "5efb6047e1cc84174eb7fb070574f91f7688696d43b5d6129c435f4e115a335f",
+          "triangles": 385
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.089,
+          0.0,
+          -16.232
+        ],
+        [
+          6.953,
+          17.84,
+          4.582
+        ]
+      ]
+    },
+    {
+      "name": "painted-lady-716",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "painted-lady-716-0.glb",
+          "bytes": 1818652,
+          "sha256": "318e912e088576d76f187e070bd2000bef10fa3939de42baada025c870570d51",
+          "triangles": 23314
+        },
+        {
+          "until_m": 200,
+          "file": "painted-lady-716-1.glb",
+          "bytes": 459764,
+          "sha256": "7bb37a4c87f83cacdb543a2bb58f6fbe94234c56eb700fae4125752abc211438",
+          "triangles": 5374
+        },
+        {
+          "until_m": 700,
+          "file": "painted-lady-716-2.glb",
+          "bytes": 38704,
+          "sha256": "13fce2668a8e9a30ab2a1382fdbb4ad7df35bcc942a8f80a49fab69583a3f802",
+          "triangles": 549
+        },
+        {
+          "until_m": 20000,
+          "file": "painted-lady-716-3.glb",
+          "bytes": 27876,
+          "sha256": "2e1229055a51e77b3b4d10ee99599281a60eaaa231ada20ceb4c0c22e5ec730e",
+          "triangles": 371
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.086,
+          0.0,
+          -15.945
+        ],
+        [
+          7.0,
+          17.84,
+          4.364
+        ]
+      ]
+    },
+    {
+      "name": "painted-lady-718",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "painted-lady-718-0.glb",
+          "bytes": 1654108,
+          "sha256": "ad46933feb5b028178e325cc005aad0b345e5851aca370297a42c38146d6743c",
+          "triangles": 21486
+        },
+        {
+          "until_m": 200,
+          "file": "painted-lady-718-1.glb",
+          "bytes": 487112,
+          "sha256": "bc1043bd71a2270c90c3844a3c4b43bb6e485766df7cb4a5bb366fe3d643b0f7",
+          "triangles": 5816
+        },
+        {
+          "until_m": 700,
+          "file": "painted-lady-718-2.glb",
+          "bytes": 40236,
+          "sha256": "d80774ce7129e237e9922596861a1e35d901391bba7ea231545d7c9b563086a1",
+          "triangles": 565
+        },
+        {
+          "until_m": 20000,
+          "file": "painted-lady-718-3.glb",
+          "bytes": 29524,
+          "sha256": "11efc4a4b1a1cb9f3d036073b94969930933d300f9ff1e9f8ba0daebc0e56bbe",
+          "triangles": 389
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.085,
+          0.0,
+          -15.951
+        ],
+        [
+          7.211,
+          17.84,
+          4.146
+        ]
+      ]
+    },
+    {
+      "name": "painted-lady-720",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "painted-lady-720-0.glb",
+          "bytes": 1832844,
+          "sha256": "cf7a4be4de5e0b6e4f714fc4567d4b41f1d17f59000ceff66db3332e58c6d223",
+          "triangles": 23894
+        },
+        {
+          "until_m": 200,
+          "file": "painted-lady-720-1.glb",
+          "bytes": 479700,
+          "sha256": "95b82685baa54e9c6baa713803deb89db32eb0e73c0aed64c04aa492c977a2b4",
+          "triangles": 5586
+        },
+        {
+          "until_m": 700,
+          "file": "painted-lady-720-2.glb",
+          "bytes": 39676,
+          "sha256": "ad3e5dd01a65cc77f6e73d69faca39fc59cac7332e7c4b93d2d35bb997295a19",
+          "triangles": 553
+        },
+        {
+          "until_m": 20000,
+          "file": "painted-lady-720-3.glb",
+          "bytes": 27544,
+          "sha256": "0a1d61212d634b09a68b75c4cd59c0984858fdee61c968caf1cf99cde14c2d6a",
+          "triangles": 365
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.077,
+          0.0,
+          -16.208
+        ],
+        [
+          7.019,
+          17.84,
+          3.492
+        ]
+      ]
+    },
+    {
+      "name": "painted-lady-722",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "painted-lady-722-0.glb",
+          "bytes": 2384884,
+          "sha256": "05776ffb551b414ec4f674b8914e397973e80aa9781d5947babef6542de38b46",
+          "triangles": 30804
+        },
+        {
+          "until_m": 200,
+          "file": "painted-lady-722-1.glb",
+          "bytes": 719792,
+          "sha256": "92df7d5fc57b84ff0515cda542a771de39bc299fa5f090b9a4d5497536159d46",
+          "triangles": 8359
+        },
+        {
+          "until_m": 700,
+          "file": "painted-lady-722-2.glb",
+          "bytes": 70348,
+          "sha256": "57a27d3a3b4686ee6067bbc0808daa817129670eaf158f8912c23de6abe09b12",
+          "triangles": 1022
+        },
+        {
+          "until_m": 20000,
+          "file": "painted-lady-722-3.glb",
+          "bytes": 66116,
+          "sha256": "3bd26581bbcbb9bfe3c68e4b1b96468da615e8b1121a1b056557d157ba2c6e87",
+          "triangles": 950
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.781,
+          0.0,
+          -17.9
+        ],
+        [
+          8.72,
+          19.38,
+          2.58
+        ]
+      ]
     }
   ]
 }
