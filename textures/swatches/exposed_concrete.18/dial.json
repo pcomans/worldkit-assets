@@ -1,0 +1,24 @@
+{
+ "swatch": "exposed_concrete.18",
+ "target_colour": "#ddd2ba",
+ "roughness_target": 0.88,
+ "even": 0.7,
+ "contrast": 1.0,
+ "relief": 0.5,
+ "gloss": 1.0,
+ "weather": 0.0,
+ "blocks": {
+  "size": [
+   0.025,
+   1
+  ],
+  "bond": 0,
+  "joint": [
+   0.008,
+   0.006
+  ],
+  "mortar": 0.5,
+  "vary": 0.03,
+  "tilt": 0.01
+ }
+}

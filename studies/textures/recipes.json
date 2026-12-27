@@ -78,21 +78,20 @@
    "grain_m": 0.5,
    "swatches": {
     "stone_terracotta.21": {
+     "contrast": 1,
      "relief": 0.1,
      "gloss": 0.4,
      "blocks": {
       "size": [
-       1.5,
-       0.75
+       0.5,
+       0.5
       ],
-      "bond": 0,
       "joint": [
-       0.005,
-       0.004
+       0,
+       0
       ],
-      "mortar": 0.4,
-      "vary": 0.05,
-      "tilt": 0.003
+      "vary": 0,
+      "tilt": 0
      }
     },
     "stone_terracotta.22": {
@@ -101,17 +100,32 @@
      "gloss": 0.4,
      "blocks": {
       "size": [
-       1.5,
-       0.75
+       0.5,
+       0.5
       ],
-      "bond": 0,
       "joint": [
-       0.005,
-       0.004
+       0,
+       0
       ],
-      "mortar": 0.4,
-      "vary": 0.05,
-      "tilt": 0.003
+      "vary": 0,
+      "tilt": 0
+     }
+    },
+    "stone_terracotta.26": {
+     "contrast": 0.7,
+     "relief": 0.1,
+     "gloss": 0.4,
+     "blocks": {
+      "size": [
+       0.5,
+       0.5
+      ],
+      "joint": [
+       0,
+       0
+      ],
+      "vary": 0,
+      "tilt": 0
      }
     }
    }
@@ -166,6 +180,23 @@
      "relief": 0.6,
      "contrast": 1.2,
      "weather": 0.02
+    },
+    "exposed_concrete.18": {
+     "relief": 0.5,
+     "blocks": {
+      "size": [
+       0.025,
+       1
+      ],
+      "bond": 0,
+      "joint": [
+       0.008,
+       0.006
+      ],
+      "mortar": 0.5,
+      "vary": 0.03,
+      "tilt": 0.01
+     }
     }
    }
   },
@@ -238,6 +269,22 @@
       "hue": 0.012,
       "tilt": 0.008
      }
+    },
+    "stone_terracotta.27": {
+     "blocks": {
+      "size": [
+       1.2,
+       0.6
+      ],
+      "joint": [
+       0.005,
+       0.005
+      ],
+      "mortar": 0.55,
+      "vary": 0.05,
+      "hue": 0.012,
+      "tilt": 0.006
+     }
     }
    }
   },
@@ -273,6 +320,15 @@
    "swatches": {
     "exposed_concrete.16": {
      "even": 1
+    }
+   }
+  },
+  "pink_siding": {
+   "from": "wood_siding.2",
+   "grain_m": 2,
+   "swatches": {
+    "wood_siding.16": {
+     "even": 0
     }
    }
   }
