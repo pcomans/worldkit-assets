@@ -15,9 +15,11 @@ The tools that make them are in the harness, under `tools/street-study`.
 
 | Files | Where they come from | Terms |
 | --- | --- | --- |
-| `ground_*.webp` | generated from text prompts with fal's PATINA. Layers: asphalt, sidewalk, grass, soil, bare, cliff. `color` is colour and height, `relief` is slope, roughness and height | CC BY 4.0, to the extent we hold rights in it |
+| `ground_4_*.webp` | the litter under trees: leaves, bark and twigs painted by our own script | CC BY 4.0 |
+| other `ground_*.webp` | generated from text prompts with fal's PATINA. Layers: asphalt, sidewalk, grass, bare, litter (above), cliff. `color` is colour and height, `relief` is slope, roughness and height | CC BY 4.0, to the extent we hold rights in it |
 | `boulder.webp` | generated from a text prompt with Codex image generation, for Grand Treasure Island; compressed | CC BY 4.0 |
 | `models/car-*.glb` | our own generated car bodies, no make, from Grand Treasure Island's car kit | CC BY 4.0 |
+| `models/undergrowth.glb` | ivy and shrubs, with leaves from Grand Treasure Island's shrub atlas, which was generated from text prompts with Codex image generation; cut out, compressed and laid as cards in Blender | CC BY 4.0 |
 | other `models/*.glb` | street furniture written by our own scripts | CC BY 4.0 |
 | `waves.webp` | computed: one looping tile of wind waves | CC BY 4.0 |
 | `<level>_<x>_<y>.webp`, `.dir.png`, `index.json`, `objects.json`, `rocks.json` | drawn from OpenStreetMap, with inferred wear, parking and stones | **not CC BY**: © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright) |
