@@ -18,6 +18,8 @@ at another size, would convince someone standing next to the wall.
 | Brownstone in large blocks | another tone of the sandstone, `stone_terracotta.27` | same surface |
 | Polished pink-brown granite | made `stone_terracotta.22`, without joints | nothing polished; the models have joints of their own |
 | Polished silver-grey granite | another tone of it, `stone_terracotta.26` | same surface |
+| Polished warm grey granite | another tone of it, `stone_terracotta.28` | same surface |
+| Pale smooth granite, jointless | reuse `stone_terracotta.15` | right colour; its 2 mm specks don't show at our map size |
 | Travertine | made `stone_terracotta.23`, with a white tone, `.25` | nothing banded |
 | Marble cladding | reuse `stone_terracotta.25` | until a wall needs veins you can see |
 | Concrete with fine upright grooves | the quartz concrete with grooves, `exposed_concrete.18` | same material |
@@ -28,6 +30,9 @@ at another size, would convince someone standing next to the wall.
 | Large warm limestone, 1.3 × 0.55 m | reuse `stone_terracotta.18` | close enough in size and tone |
 | Dusty rose sandstone, 0.33 m courses | reuse `stone_terracotta.27` | same hue, for one turret |
 | White glazed terracotta | reuse `stone_terracotta.20` | same size and glaze |
+| Buff glazed terracotta | another tone of it, `stone_terracotta.29` | the cream is too light |
+| Smooth buff precast, jointless | the quartz concrete made smoother, `exposed_concrete.19` | `exposed_concrete.3` has formwork joints |
+| Smooth pale concrete, jointless | reuse `exposed_concrete.17` | `exposed_concrete.0` has formwork joints |
 | Sky blue printed vinyl | another tone of `painted_smooth.14`, `painted_smooth.21` | same surface, less rough |
 | Cobalt stained glass | `glass.7`, a flat colour | glass has no textures |
 | Clear glass | reuse `glass.6` | glass has no textures |
@@ -49,9 +54,12 @@ colour. Every material was made from words alone, without photographs.
 | `stone_terracotta.21` | polished charcoal granite | no joints | 2 m | polished granite |
 | `stone_terracotta.22` | polished pink-brown granite | no joints | 2 m | polished granite |
 | `stone_terracotta.26` | polished silver-grey granite | no joints | 2 m | polished granite |
+| `stone_terracotta.28` | polished warm grey granite | no joints | 2 m | polished granite |
+| `stone_terracotta.29` | buff glazed terracotta blocks | 0.6 × 0.4 m | 2.4 m | glaze |
 | `stone_terracotta.23` | vein cut travertine slabs | 1.5 × 0.75 m | 3 m | travertine |
 | `stone_terracotta.25` | white travertine slabs | 1.5 × 0.75 m | 3 m | travertine |
 | `exposed_concrete.17` | white quartz precast | no joints | 3 m | crushed quartz |
+| `exposed_concrete.19` | buff smooth precast | no joints | 3 m | crushed quartz |
 | `exposed_concrete.18` | ivory grooved concrete | grooves every 25 mm | 1 m | crushed quartz |
 | `metal_sheet.29` | green copper | no joints | 2 m | verdigris |
 | `metal_sheet.30` | dark statuary bronze | no joints | 2 m | patinated bronze |

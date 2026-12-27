@@ -68,6 +68,21 @@
       "vary": 0.06,
       "tilt": 0.008
      }
+    },
+    "stone_terracotta.29": {
+     "blocks": {
+      "size": [
+       0.6,
+       0.4
+      ],
+      "joint": [
+       0.007,
+       0.004
+      ],
+      "mortar": 0.5,
+      "vary": 0.06,
+      "tilt": 0.008
+     }
     }
    }
   },
@@ -113,6 +128,23 @@
     },
     "stone_terracotta.26": {
      "contrast": 0.7,
+     "relief": 0.1,
+     "gloss": 0.4,
+     "blocks": {
+      "size": [
+       0.5,
+       0.5
+      ],
+      "joint": [
+       0,
+       0
+      ],
+      "vary": 0,
+      "tilt": 0
+     }
+    },
+    "stone_terracotta.28": {
+     "contrast": 0.6,
      "relief": 0.1,
      "gloss": 0.4,
      "blocks": {
@@ -198,6 +230,11 @@
       "tilt": 0.01
      },
      "contrast": 0.75
+    },
+    "exposed_concrete.19": {
+     "relief": 0.25,
+     "contrast": 1.0,
+     "weather": 0.015
     }
    }
   },
