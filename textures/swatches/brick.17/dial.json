@@ -19,6 +19,8 @@
   ],
   "mortar": "#938a7d",
   "vary": 0.24,
+  "header": 0.0,
+  "pair": null,
   "hue": 0.07,
   "tilt": 0.02,
   "lap": 0.0
