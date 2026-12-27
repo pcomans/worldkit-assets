@@ -3,5 +3,17 @@
  "volt-compact": {"family":"forecourt","width":6.69,"depth":8.76,"height":5,"islands":1,"brand":"volt","paint":"metal_sheet.23","accent":"metal_sheet.24"},
  "flux-wide": {"family":"forecourt","width":20.28,"depth":9.97,"height":5,"islands":2,"brand":"flux","paint":"metal_sheet.25","accent":"painted_smooth.0"},
  "wave-red": {"family":"shelter","length":3.78,"depth":2.08,"bays":3,"panel":-1,"red":true},
- "wave-opal": {"family":"shelter","length":4.98,"depth":1.21,"bays":4,"panel":0,"red":false}
+ "wave-opal": {"family":"shelter","length":4.98,"depth":1.21,"bays":4,"panel":0,"red":false},
+ "dock-spaced": {"family":"dock","width":35.2,"depth":4.27,"count":27,"pitch":1.17,"occupied":7,"seed":14,"grade":-0.06},
+ "dock-compact": {"family":"dock","width":21.88,"depth":2.49,"count":27,"pitch":0.75,"occupied":14,"seed":2,"grade":0.024},
+ "garden-cafe": {"family":"parklet","width":13.96,"depth":2.52,"tables":4,"seed":42,"grade":0.016},
+ "flux-deep": {"family":"forecourt","width":7.51,"depth":15.89,"height":5,"islands":1,"brand":"flux","paint":"metal_sheet.28","accent":"metal_sheet.24"},
+ "flux-mini": {"family":"forecourt","width":7.15,"depth":7.61,"height":5,"islands":1,"brand":"flux","paint":"metal_sheet.25","accent":"metal_sheet.26"},
+ "volt-silver": {"family":"forecourt","width":9.14,"depth":15.03,"height":5,"islands":1,"brand":"volt","paint":"metal_sheet.26","accent":"metal_sheet.24"},
+ "wave-red-short": {"family":"shelter","length":3.76,"depth":1.71,"bays":3,"panel":1,"red":true},
+ "flat-glass": {"family":"shelter","length":4.49,"depth":1.82,"bays":4,"panel":-1,"red":false,"flat":true},
+ "wave-opal-case": {"family":"shelter","length":5,"depth":1.22,"bays":4,"panel":-1,"red":false},
+ "wave-opal-deep": {"family":"shelter","length":5.24,"depth":1.69,"bays":4,"panel":-1,"red":false},
+ "field-stand": {"family":"bleachers","width":20.65,"depth":3.58,"rows":5,"bays":10},
+ "blue-slide": {"family":"play","width":5.45,"depth":2.12,"height":1.32,"paint":"blue"}
 }

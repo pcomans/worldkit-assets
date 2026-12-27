@@ -17,15 +17,15 @@
         {
           "until_m": 15,
           "file": "volt-twin-0.glb",
-          "bytes": 11172556,
-          "sha256": "df7941a04f88aacb483b1f22f98927a95fff19bf07f27f42df12cb5d9a463e40",
-          "triangles": 165804
+          "bytes": 2494488,
+          "sha256": "6ea1c71468631108cf5e10080290fea51afe4f41269dd95f9d1b66e37900d7cd",
+          "triangles": 37840
         },
         {
           "until_m": 52,
           "file": "volt-twin-1.glb",
-          "bytes": 733996,
-          "sha256": "cbf4ed106dc0cc91f79c34957e0ed297cc384857d2de2a6dd6a8434277d28936",
+          "bytes": 733988,
+          "sha256": "b341d9cdb6e7f3cb6b9413a8bf33f0dd4a22398edbd442368d47ebbf7fd29872",
           "triangles": 11036
         },
         {
@@ -179,15 +179,15 @@
         {
           "until_m": 15,
           "file": "volt-compact-0.glb",
-          "bytes": 11114384,
-          "sha256": "3c519bfc5970a44dcbbab31b25103a5034c044f1f5e0c2e82e38948e4ca22935",
-          "triangles": 165052
+          "bytes": 2490844,
+          "sha256": "115405286295033e4c74a49e13198be0518cfa3a51907ab068840a8dbf548b8f",
+          "triangles": 37792
         },
         {
           "until_m": 52,
           "file": "volt-compact-1.glb",
-          "bytes": 730352,
-          "sha256": "26497d5325cee061375edb8231988d705353d3fc9b7c068010890b71177519b0",
+          "bytes": 730344,
+          "sha256": "60fd3ea622ade6b685b9f8faf20d79d1a38a2f8c3f0491ff7d54cd90648b4e75",
           "triangles": 10988
         },
         {
@@ -341,15 +341,15 @@
         {
           "until_m": 15,
           "file": "flux-wide-0.glb",
-          "bytes": 20940236,
-          "sha256": "eba851c788f1bf297449721314f77853d518626ad4a69527aa1fdc3838f8dd50",
-          "triangles": 313204
+          "bytes": 4489572,
+          "sha256": "6e71a6d0e36eb7b61efde16cc2eba073a3ef6e6eab195e38a71f545d3ca6d3a7",
+          "triangles": 69452
         },
         {
           "until_m": 52,
           "file": "flux-wide-1.glb",
-          "bytes": 1240908,
-          "sha256": "39e69287c73067ccd9378d8e3a98911515583ac8982c1181cb887334114b53ad",
+          "bytes": 1240904,
+          "sha256": "36076eb3319da5e74ec04cb42f07052b2cf0cff1dfe5473c2c638645cf347f0d",
           "triangles": 19396
         },
         {
@@ -606,7 +606,7 @@
           "until_m": 9,
           "file": "wave-red-0.glb",
           "bytes": 2270960,
-          "sha256": "bd10a568c18a928963ab0d9bfde4b358fa3a0d18a3527c04341170efe2ad6083",
+          "sha256": "05c0f645bc981e4b05af1d7aae7a6890839ed11e5e3e0f81b2f046a08e871a9a",
           "triangles": 39488
         },
         {
@@ -805,7 +805,7 @@
           "until_m": 9,
           "file": "wave-opal-0.glb",
           "bytes": 2361384,
-          "sha256": "e62ea2627517163445df04064dc2698176e944c9492e56328d36378faa319ddf",
+          "sha256": "ea3276a3c3a088f60d69843ec7e92c9be4163b3fe472106edc6501e9fd9d631b",
           "triangles": 41192
         },
         {
@@ -985,6 +985,3391 @@
             2.25,
             0.46,
             0.45
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dock-spaced",
+      "config": {
+        "family": "dock",
+        "width": 35.2,
+        "depth": 4.27,
+        "count": 27,
+        "pitch": 1.17,
+        "occupied": 7,
+        "seed": 14,
+        "grade": -0.06
+      },
+      "lods": [
+        {
+          "until_m": 10,
+          "file": "dock-spaced-0.glb",
+          "bytes": 1545052,
+          "sha256": "6b0c7d0e410172cfa5e36c4d96bde9f4a3254664119838f96df48bd9f476e9ef",
+          "triangles": 23496
+        },
+        {
+          "until_m": 32,
+          "file": "dock-spaced-1.glb",
+          "bytes": 347436,
+          "sha256": "8387a7088b545e9836522ee53251be6bfd4fb0cc30c8a87fa10ee19a040cc3ea",
+          "triangles": 5764
+        },
+        {
+          "until_m": 73,
+          "file": "dock-spaced-2.glb",
+          "bytes": 141952,
+          "sha256": "e1cb6a3f3ab37aa09dc9eeb734ae41c7b25f83bae104ef78b46acc3d6cac4e09",
+          "triangles": 2372
+        },
+        {
+          "until_m": 150,
+          "file": "dock-spaced-3.glb",
+          "bytes": 28368,
+          "sha256": "2015552c71284c8e64fe18f195cf81596cb5ee45bb6f459a13df3a0f7f851082",
+          "triangles": 432
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            -15.55,
+            1.347,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -14.38,
+            1.2768,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -13.21,
+            1.2066,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -12.04,
+            1.1364,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -10.87,
+            1.0662,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -9.7,
+            0.996,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -8.53,
+            0.9258,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -7.36,
+            0.8556,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -6.19,
+            0.7854,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -5.02,
+            0.7152,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -3.85,
+            0.645,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.68,
+            0.5748,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.51,
+            0.5046,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.34,
+            0.4344,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.83,
+            0.3642,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.0,
+            0.294,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            3.17,
+            0.2238,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            4.34,
+            0.1536,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            5.51,
+            0.0834,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            6.68,
+            0.0132,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            7.85,
+            -0.057,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            9.02,
+            -0.1272,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            10.19,
+            -0.1974,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            11.36,
+            -0.2676,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            12.53,
+            -0.3378,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            13.7,
+            -0.408,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            14.87,
+            -0.4782,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7495,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            15.915,
+            -0.0399,
+            -0.61
+          ],
+          "size_m": [
+            0.46,
+            1.8576,
+            0.245
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -12.32,
+            1.2292,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -7.64,
+            0.9484,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -6.47,
+            0.8782,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.89,
+            0.3166,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            6.4,
+            0.106,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            7.57,
+            0.0358,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            9.91,
+            -0.1046,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dock-compact",
+      "config": {
+        "family": "dock",
+        "width": 21.88,
+        "depth": 2.49,
+        "count": 27,
+        "pitch": 0.75,
+        "occupied": 14,
+        "seed": 2,
+        "grade": 0.024
+      },
+      "lods": [
+        {
+          "until_m": 10,
+          "file": "dock-compact-0.glb",
+          "bytes": 2466700,
+          "sha256": "cde54b56fb23495984a8430298c1f78f6c82c634135af2aab72288a4c1cbb425",
+          "triangles": 38224
+        },
+        {
+          "until_m": 32,
+          "file": "dock-compact-1.glb",
+          "bytes": 573228,
+          "sha256": "177095fe5076b10d0f71c0b256bd9cbb95921a8470e98836535f90d482d76501",
+          "triangles": 9768
+        },
+        {
+          "until_m": 73,
+          "file": "dock-compact-2.glb",
+          "bytes": 256188,
+          "sha256": "a72fce87b958bb2749394e299fd2058974311d5e8b1ae355bbfa4efa77b32a96",
+          "triangles": 4360
+        },
+        {
+          "until_m": 150,
+          "file": "dock-compact-3.glb",
+          "bytes": 33408,
+          "sha256": "71b7da19b7a2cc79e24d74e884ca718480bbb1b98f60415f9be5690e4ae70be5",
+          "triangles": 516
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            -10.09,
+            0.1718,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -9.34,
+            0.1898,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -8.59,
+            0.2078,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -7.84,
+            0.2258,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -7.09,
+            0.2438,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -6.34,
+            0.2618,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -5.59,
+            0.2798,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -4.84,
+            0.2978,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -4.09,
+            0.3158,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -3.34,
+            0.3338,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.59,
+            0.3518,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.84,
+            0.3698,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.09,
+            0.3878,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.34,
+            0.4058,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.41,
+            0.4238,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.16,
+            0.4418,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.91,
+            0.4598,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.66,
+            0.4778,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            3.41,
+            0.4958,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            4.16,
+            0.5138,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            4.91,
+            0.5318,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            5.66,
+            0.5498,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            6.41,
+            0.5678,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            7.16,
+            0.5858,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            7.91,
+            0.6038,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            8.66,
+            0.6218,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            9.41,
+            0.6398,
+            -0.66
+          ],
+          "size_m": [
+            0.159,
+            0.7438,
+            0.38
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            10.245,
+            1.1609,
+            -0.61
+          ],
+          "size_m": [
+            0.46,
+            1.841,
+            0.245
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -9.62,
+            0.2591,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -8.87,
+            0.2771,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -6.62,
+            0.3311,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -5.87,
+            0.3491,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -4.37,
+            0.3851,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -3.62,
+            0.4031,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.87,
+            0.4211,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.12,
+            0.4391,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.62,
+            0.4751,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            3.13,
+            0.5651,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            5.38,
+            0.6191,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            6.13,
+            0.6371,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            8.38,
+            0.6911,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            9.13,
+            0.7091,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.98,
+            1.81
+          ]
+        }
+      ]
+    },
+    {
+      "name": "garden-cafe",
+      "config": {
+        "family": "parklet",
+        "width": 13.96,
+        "depth": 2.52,
+        "tables": 4,
+        "seed": 42,
+        "grade": 0.016
+      },
+      "lods": [
+        {
+          "until_m": 10,
+          "file": "garden-cafe-0.glb",
+          "bytes": 1054928,
+          "sha256": "784088c0cef46161bcce5964c9445e52c0ccc7ede322a52e3c4bfb4cd216d8ab",
+          "triangles": 14868
+        },
+        {
+          "until_m": 32,
+          "file": "garden-cafe-1.glb",
+          "bytes": 323812,
+          "sha256": "66a24d6fc15e3c5515dc9ce98b6ab2ef3ae08560f7a213a7edca3feedd189769",
+          "triangles": 4248
+        },
+        {
+          "until_m": 73,
+          "file": "garden-cafe-2.glb",
+          "bytes": 48548,
+          "sha256": "27030a5378bd92739804f82aec6cd00874f7bdbaf1da4bed038e67f4b6baed02",
+          "triangles": 792
+        },
+        {
+          "until_m": 150,
+          "file": "garden-cafe-3.glb",
+          "bytes": 12496,
+          "sha256": "82fba65b18fa44b1e5b73bec06bb6a3a1fb188a459506fd9783a7da4fd596444",
+          "triangles": 156
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            -6.9,
+            0.4296,
+            -0.0
+          ],
+          "size_m": [
+            0.124,
+            0.822,
+            2.52
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            6.9,
+            0.6504,
+            -0.0
+          ],
+          "size_m": [
+            0.124,
+            0.822,
+            2.52
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -6.56,
+            0.456,
+            1.04
+          ],
+          "size_m": [
+            0.78,
+            0.8705,
+            0.42
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -4.92,
+            0.5293,
+            1.04
+          ],
+          "size_m": [
+            2.5,
+            0.71,
+            0.118
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -3.28,
+            0.5085,
+            1.04
+          ],
+          "size_m": [
+            0.78,
+            0.8705,
+            0.42
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.64,
+            0.5818,
+            1.04
+          ],
+          "size_m": [
+            2.5,
+            0.71,
+            0.118
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.561,
+            1.04
+          ],
+          "size_m": [
+            0.78,
+            0.8705,
+            0.42
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.64,
+            0.6342,
+            1.04
+          ],
+          "size_m": [
+            2.5,
+            0.71,
+            0.118
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            3.28,
+            0.6135,
+            1.04
+          ],
+          "size_m": [
+            0.78,
+            0.8705,
+            0.42
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            4.92,
+            0.6867,
+            1.04
+          ],
+          "size_m": [
+            2.5,
+            0.71,
+            0.118
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            6.56,
+            0.666,
+            1.04
+          ],
+          "size_m": [
+            0.78,
+            0.8705,
+            0.42
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -4.92,
+            0.3713,
+            0.0584
+          ],
+          "size_m": [
+            0.738,
+            0.9,
+            0.738
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -5.619,
+            0.3851,
+            0.0584
+          ],
+          "size_m": [
+            0.397,
+            0.95,
+            0.403
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -4.221,
+            0.4075,
+            0.0584
+          ],
+          "size_m": [
+            0.397,
+            0.95,
+            0.403
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.64,
+            0.4238,
+            -0.0682
+          ],
+          "size_m": [
+            0.738,
+            0.9,
+            0.738
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.339,
+            0.4376,
+            -0.0682
+          ],
+          "size_m": [
+            0.397,
+            0.95,
+            0.403
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.941,
+            0.4599,
+            -0.0682
+          ],
+          "size_m": [
+            0.397,
+            0.95,
+            0.403
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.64,
+            0.4762,
+            0.0121
+          ],
+          "size_m": [
+            0.738,
+            0.9,
+            0.738
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.941,
+            0.4901,
+            0.0121
+          ],
+          "size_m": [
+            0.397,
+            0.95,
+            0.403
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.339,
+            0.5124,
+            0.0121
+          ],
+          "size_m": [
+            0.397,
+            0.95,
+            0.403
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            4.92,
+            0.5287,
+            -0.0142
+          ],
+          "size_m": [
+            0.738,
+            0.9,
+            0.738
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            4.221,
+            0.5425,
+            -0.0142
+          ],
+          "size_m": [
+            0.397,
+            0.95,
+            0.403
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            5.619,
+            0.5649,
+            -0.0142
+          ],
+          "size_m": [
+            0.397,
+            0.95,
+            0.403
+          ]
+        }
+      ]
+    },
+    {
+      "name": "flux-deep",
+      "config": {
+        "family": "forecourt",
+        "width": 7.51,
+        "depth": 15.89,
+        "height": 5,
+        "islands": 1,
+        "brand": "flux",
+        "paint": "metal_sheet.28",
+        "accent": "metal_sheet.24"
+      },
+      "lods": [
+        {
+          "until_m": 15,
+          "file": "flux-deep-0.glb",
+          "bytes": 2502776,
+          "sha256": "d9dcecb5a87454324b53d184d1f2c934edabf0a2af6974f215f643268585c37f",
+          "triangles": 37884
+        },
+        {
+          "until_m": 52,
+          "file": "flux-deep-1.glb",
+          "bytes": 744960,
+          "sha256": "c8e20ea4235e5402610ffa25fd7551fd372e5de20f68992e72c01feab9a9a720",
+          "triangles": 11112
+        },
+        {
+          "until_m": 115,
+          "file": "flux-deep-2.glb",
+          "bytes": 62600,
+          "sha256": "be7ff62b8874da85cf9c1d7d8f2c66dbaaad8109bf0386fd1307a34c0836e336",
+          "triangles": 956
+        },
+        {
+          "until_m": 260,
+          "file": "flux-deep-3.glb",
+          "bytes": 18900,
+          "sha256": "ae23d09af5af12a9749e0a53bf30a1379f006c44adc32b0fb239bcb7098d7004",
+          "triangles": 240
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            4.63,
+            -0.0
+          ],
+          "size_m": [
+            7.606,
+            0.74,
+            15.986
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.052,
+            -0.0
+          ],
+          "size_m": [
+            1.24,
+            0.104,
+            7.3
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.14,
+            -0.0
+          ],
+          "size_m": [
+            0.53,
+            4.02,
+            0.56
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.425,
+            0.615,
+            3.395
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.425,
+            0.615,
+            3.395
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.425,
+            0.615,
+            -3.395
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.425,
+            0.615,
+            -3.395
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.17,
+            2.4
+          ],
+          "size_m": [
+            0.64,
+            2.08,
+            1.15
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.17,
+            -2.4
+          ],
+          "size_m": [
+            0.64,
+            2.08,
+            1.15
+          ]
+        }
+      ]
+    },
+    {
+      "name": "flux-mini",
+      "config": {
+        "family": "forecourt",
+        "width": 7.15,
+        "depth": 7.61,
+        "height": 5,
+        "islands": 1,
+        "brand": "flux",
+        "paint": "metal_sheet.25",
+        "accent": "metal_sheet.26"
+      },
+      "lods": [
+        {
+          "until_m": 15,
+          "file": "flux-mini-0.glb",
+          "bytes": 2490028,
+          "sha256": "e97b5365963e1babe908f18f8f2872afda47466b49386a21a62639fc2e53351d",
+          "triangles": 37716
+        },
+        {
+          "until_m": 52,
+          "file": "flux-mini-1.glb",
+          "bytes": 732204,
+          "sha256": "f246b58a4b88b2eeeea3fa845d9aa29c9ef66fd538f88459ff004350c965a3ec",
+          "triangles": 10944
+        },
+        {
+          "until_m": 115,
+          "file": "flux-mini-2.glb",
+          "bytes": 62608,
+          "sha256": "c4bd8d0e10e5713bab502d3f188a5846f7849d46ae04cbee9f6f371e589de8d3",
+          "triangles": 956
+        },
+        {
+          "until_m": 260,
+          "file": "flux-mini-3.glb",
+          "bytes": 19632,
+          "sha256": "b316696764a94ebd300639e85232feb35049306df78edacf1b8945e2933c3b2e",
+          "triangles": 240
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            4.63,
+            -0.0
+          ],
+          "size_m": [
+            7.246,
+            0.74,
+            7.706
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.052,
+            -0.0
+          ],
+          "size_m": [
+            1.24,
+            0.104,
+            6.71
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.14,
+            -0.0
+          ],
+          "size_m": [
+            0.53,
+            4.02,
+            0.56
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.425,
+            0.615,
+            3.1
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.425,
+            0.615,
+            3.1
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.425,
+            0.615,
+            -3.1
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.425,
+            0.615,
+            -3.1
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.17,
+            2.105
+          ],
+          "size_m": [
+            0.64,
+            2.08,
+            1.15
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.17,
+            -2.105
+          ],
+          "size_m": [
+            0.64,
+            2.08,
+            1.15
+          ]
+        }
+      ]
+    },
+    {
+      "name": "volt-silver",
+      "config": {
+        "family": "forecourt",
+        "width": 9.14,
+        "depth": 15.03,
+        "height": 5,
+        "islands": 1,
+        "brand": "volt",
+        "paint": "metal_sheet.26",
+        "accent": "metal_sheet.24"
+      },
+      "lods": [
+        {
+          "until_m": 15,
+          "file": "volt-silver-0.glb",
+          "bytes": 2497452,
+          "sha256": "094481717d2d2404faa3e0057341bb413e718ac7be2f282388e1aa6f66cacbfc",
+          "triangles": 37984
+        },
+        {
+          "until_m": 52,
+          "file": "volt-silver-1.glb",
+          "bytes": 736956,
+          "sha256": "007f65f7f8dfb4c9c3c6e61e878d283d1e4bbfc2ab11a90e37c6a89f668d2244",
+          "triangles": 11180
+        },
+        {
+          "until_m": 115,
+          "file": "volt-silver-2.glb",
+          "bytes": 61436,
+          "sha256": "fc2c3eba63ad233657a2978ec062f980e42467cb5fc4857fa6f2541d296c379e",
+          "triangles": 960
+        },
+        {
+          "until_m": 260,
+          "file": "volt-silver-3.glb",
+          "bytes": 18904,
+          "sha256": "2fbcbdac9997401ff079fe0461d96840e0679c66401752d47ddc72cc1627e3e5",
+          "triangles": 240
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            4.63,
+            -0.0
+          ],
+          "size_m": [
+            9.236,
+            0.74,
+            15.126
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.052,
+            -0.0
+          ],
+          "size_m": [
+            1.24,
+            0.104,
+            7.3
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.14,
+            -0.0
+          ],
+          "size_m": [
+            0.53,
+            4.02,
+            0.56
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.425,
+            0.615,
+            3.395
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.425,
+            0.615,
+            3.395
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.425,
+            0.615,
+            -3.395
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.425,
+            0.615,
+            -3.395
+          ],
+          "size_m": [
+            0.156,
+            0.841,
+            0.156
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.17,
+            2.4
+          ],
+          "size_m": [
+            0.64,
+            2.08,
+            1.15
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.17,
+            -2.4
+          ],
+          "size_m": [
+            0.64,
+            2.08,
+            1.15
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wave-red-short",
+      "config": {
+        "family": "shelter",
+        "length": 3.76,
+        "depth": 1.71,
+        "bays": 3,
+        "panel": 1,
+        "red": true
+      },
+      "lods": [
+        {
+          "until_m": 9,
+          "file": "wave-red-short-0.glb",
+          "bytes": 2270956,
+          "sha256": "64e9406a6fabaf183f67eb9158455fe053987534c067c5fa6f8aeca9e5c9a036",
+          "triangles": 39488
+        },
+        {
+          "until_m": 35,
+          "file": "wave-red-short-1.glb",
+          "bytes": 276604,
+          "sha256": "6be6ec099caa96226e0b252d5250034513c0b48da38db89405db8f8ad16c7c87",
+          "triangles": 5204
+        },
+        {
+          "until_m": 84,
+          "file": "wave-red-short-2.glb",
+          "bytes": 31448,
+          "sha256": "79a0b137b9ea24263df8dec8af2a50c74c84360caacfbf1a6089ae670a1f1bb2",
+          "triangles": 496
+        },
+        {
+          "until_m": 175,
+          "file": "wave-red-short-3.glb",
+          "bytes": 22424,
+          "sha256": "0e5df87159b04b86d0686e497ef16ec28f27b7de7cd279a19bfff2335038019d",
+          "triangles": 328
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.299,
+            0.665
+          ],
+          "size_m": [
+            3.72,
+            0.16,
+            0.107
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.299,
+            -0.665
+          ],
+          "size_m": [
+            3.72,
+            0.16,
+            0.107
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.73,
+            1.186,
+            -0.665
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.1533,
+            1.338,
+            -0.665
+          ],
+          "size_m": [
+            1.0513,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.5767,
+            1.186,
+            -0.665
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.338,
+            -0.665
+          ],
+          "size_m": [
+            1.0513,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.5767,
+            1.186,
+            -0.665
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.1533,
+            1.338,
+            -0.665
+          ],
+          "size_m": [
+            1.0513,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.73,
+            1.186,
+            -0.665
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.73,
+            1.275,
+            0.012
+          ],
+          "size_m": [
+            0.142,
+            1.87,
+            1.18
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.73,
+            1.185,
+            0.643
+          ],
+          "size_m": [
+            0.108,
+            2.37,
+            0.089
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.5767,
+            0.23,
+            -0.295
+          ],
+          "size_m": [
+            2.0667,
+            0.46,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "name": "flat-glass",
+      "config": {
+        "family": "shelter",
+        "length": 4.49,
+        "depth": 1.82,
+        "bays": 4,
+        "panel": -1,
+        "red": false,
+        "flat": true
+      },
+      "lods": [
+        {
+          "until_m": 9,
+          "file": "flat-glass-0.glb",
+          "bytes": 2659648,
+          "sha256": "0c5c7f9ec2a82fc690e216ea976dc0a5de48abf2280c1efeafbcaddf22c90171",
+          "triangles": 45192
+        },
+        {
+          "until_m": 35,
+          "file": "flat-glass-1.glb",
+          "bytes": 271700,
+          "sha256": "5c1c7ffa8c6446593dc8493960a338c39949e7d3a247e3db26cc0c3b0cbe285a",
+          "triangles": 4700
+        },
+        {
+          "until_m": 84,
+          "file": "flat-glass-2.glb",
+          "bytes": 30624,
+          "sha256": "11cf73df755b2115f485e832bd2d94ed6c875f1d046b9cca5b1588eae830a3f2",
+          "triangles": 444
+        },
+        {
+          "until_m": 175,
+          "file": "flat-glass-3.glb",
+          "bytes": 24864,
+          "sha256": "93dcdfeafb978a995628a441eee472f6579acb3ca9fee28868613d00dda498a4",
+          "triangles": 348
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.095,
+            1.186,
+            0.72
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.095,
+            1.186,
+            0.72
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.095,
+            1.338,
+            -0.0
+          ],
+          "size_m": [
+            0.016,
+            1.68,
+            1.34
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.299,
+            0.72
+          ],
+          "size_m": [
+            4.45,
+            0.16,
+            0.107
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.299,
+            -0.72
+          ],
+          "size_m": [
+            4.45,
+            0.16,
+            0.107
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.095,
+            1.186,
+            -0.72
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.5712,
+            1.338,
+            -0.72
+          ],
+          "size_m": [
+            0.9455,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.0475,
+            1.186,
+            -0.72
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.5238,
+            1.338,
+            -0.72
+          ],
+          "size_m": [
+            0.9455,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.186,
+            -0.72
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.5238,
+            1.338,
+            -0.72
+          ],
+          "size_m": [
+            0.9455,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.0475,
+            1.186,
+            -0.72
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.5712,
+            1.338,
+            -0.72
+          ],
+          "size_m": [
+            0.9455,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.095,
+            1.186,
+            -0.72
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.095,
+            1.275,
+            0.012
+          ],
+          "size_m": [
+            0.142,
+            1.87,
+            1.29
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.095,
+            1.185,
+            0.698
+          ],
+          "size_m": [
+            0.108,
+            2.37,
+            0.089
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.5238,
+            0.23,
+            -0.35
+          ],
+          "size_m": [
+            2.25,
+            0.46,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wave-opal-case",
+      "config": {
+        "family": "shelter",
+        "length": 5,
+        "depth": 1.22,
+        "bays": 4,
+        "panel": -1,
+        "red": false
+      },
+      "lods": [
+        {
+          "until_m": 9,
+          "file": "wave-opal-case-0.glb",
+          "bytes": 2691220,
+          "sha256": "c93b3cd75797a2b27aa1e994070b703e3a7530dcfbc3ec7b5d7087185c18deed",
+          "triangles": 46960
+        },
+        {
+          "until_m": 35,
+          "file": "wave-opal-case-1.glb",
+          "bytes": 323248,
+          "sha256": "f8106753e96c09ccb8a0ea84a1424adb39249743e4cf03796f0cea2ab53f950f",
+          "triangles": 6164
+        },
+        {
+          "until_m": 84,
+          "file": "wave-opal-case-2.glb",
+          "bytes": 38192,
+          "sha256": "b89d656d028b048046bdc5994fe9714e5bc27e048319f879e1f95195d064eeea",
+          "triangles": 620
+        },
+        {
+          "until_m": 175,
+          "file": "wave-opal-case-3.glb",
+          "bytes": 26284,
+          "sha256": "de1ba058af311f791ad6a62a322877ef80a91f73aadcc3a9b9d5edfd269ff589",
+          "triangles": 396
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.299,
+            0.42
+          ],
+          "size_m": [
+            4.96,
+            0.16,
+            0.107
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.299,
+            -0.42
+          ],
+          "size_m": [
+            4.96,
+            0.16,
+            0.107
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.35,
+            1.186,
+            -0.42
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.7625,
+            1.338,
+            -0.42
+          ],
+          "size_m": [
+            1.073,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.175,
+            1.186,
+            -0.42
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.5875,
+            1.338,
+            -0.42
+          ],
+          "size_m": [
+            1.073,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.186,
+            -0.42
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.5875,
+            1.338,
+            -0.42
+          ],
+          "size_m": [
+            1.073,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.175,
+            1.186,
+            -0.42
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.7625,
+            1.338,
+            -0.42
+          ],
+          "size_m": [
+            1.073,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.35,
+            1.186,
+            -0.42
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.35,
+            1.275,
+            0.012
+          ],
+          "size_m": [
+            0.142,
+            1.87,
+            0.69
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.35,
+            1.185,
+            0.398
+          ],
+          "size_m": [
+            0.108,
+            2.37,
+            0.089
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.5875,
+            0.23,
+            -0.05
+          ],
+          "size_m": [
+            2.25,
+            0.46,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wave-opal-deep",
+      "config": {
+        "family": "shelter",
+        "length": 5.24,
+        "depth": 1.69,
+        "bays": 4,
+        "panel": -1,
+        "red": false
+      },
+      "lods": [
+        {
+          "until_m": 9,
+          "file": "wave-opal-deep-0.glb",
+          "bytes": 2691240,
+          "sha256": "545929cc9d223f79a095d432c6b7da9261fb4a6fea822237044427f47d33c926",
+          "triangles": 46960
+        },
+        {
+          "until_m": 35,
+          "file": "wave-opal-deep-1.glb",
+          "bytes": 323268,
+          "sha256": "9f943f3e94a608da3c1a148df10ceeb06560d40c5227a9066822b80a44a1e25b",
+          "triangles": 6164
+        },
+        {
+          "until_m": 84,
+          "file": "wave-opal-deep-2.glb",
+          "bytes": 38024,
+          "sha256": "c81251e71d04324ff2d8b8aa7bd8064ec56cf371ccf7f62779ab1d03a4b0d949",
+          "triangles": 620
+        },
+        {
+          "until_m": 175,
+          "file": "wave-opal-deep-3.glb",
+          "bytes": 26216,
+          "sha256": "dd905a28b130bb66e4983ad4b6c45877707eafcfa1472eb3bb095445b2118f31",
+          "triangles": 396
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.299,
+            0.655
+          ],
+          "size_m": [
+            5.2,
+            0.16,
+            0.107
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.299,
+            -0.655
+          ],
+          "size_m": [
+            5.2,
+            0.16,
+            0.107
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.47,
+            1.186,
+            -0.655
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.8525,
+            1.338,
+            -0.655
+          ],
+          "size_m": [
+            1.133,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.235,
+            1.186,
+            -0.655
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.6175,
+            1.338,
+            -0.655
+          ],
+          "size_m": [
+            1.133,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.186,
+            -0.655
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.6175,
+            1.338,
+            -0.655
+          ],
+          "size_m": [
+            1.133,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.235,
+            1.186,
+            -0.655
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.8525,
+            1.338,
+            -0.655
+          ],
+          "size_m": [
+            1.133,
+            1.68,
+            0.016
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.47,
+            1.186,
+            -0.655
+          ],
+          "size_m": [
+            0.108,
+            2.372,
+            0.108
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.47,
+            1.275,
+            0.012
+          ],
+          "size_m": [
+            0.142,
+            1.87,
+            1.16
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.47,
+            1.185,
+            0.633
+          ],
+          "size_m": [
+            0.108,
+            2.37,
+            0.089
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.6175,
+            0.23,
+            -0.285
+          ],
+          "size_m": [
+            2.25,
+            0.46,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "name": "field-stand",
+      "config": {
+        "family": "bleachers",
+        "width": 20.65,
+        "depth": 3.58,
+        "rows": 5,
+        "bays": 10
+      },
+      "lods": [
+        {
+          "until_m": 10,
+          "file": "field-stand-0.glb",
+          "bytes": 356712,
+          "sha256": "ba15d20fea0c7abd8a78d6bdda09b2cb010ef8d2bc44a4318feecc9f55abad19",
+          "triangles": 5356
+        },
+        {
+          "until_m": 32,
+          "file": "field-stand-1.glb",
+          "bytes": 140156,
+          "sha256": "9d66e8c192111f2f69208a634fb604386487145378ac62778b2a39d7e21ffbe7",
+          "triangles": 2144
+        },
+        {
+          "until_m": 73,
+          "file": "field-stand-2.glb",
+          "bytes": 22628,
+          "sha256": "a0b73587c0c17ec13185897230f7b7e82aeb3bf4051970a8ba66e125d2ec46d2",
+          "triangles": 340
+        },
+        {
+          "until_m": 150,
+          "file": "field-stand-3.glb",
+          "bytes": 3100,
+          "sha256": "bfbe11cdd623a60802c27a00fd91fe59c7aff72c2b13e5cf383ffa1a2444eef0",
+          "triangles": 24
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.405,
+            1.2888
+          ],
+          "size_m": [
+            20.65,
+            0.09,
+            0.3
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.63,
+            0.5728
+          ],
+          "size_m": [
+            20.65,
+            0.09,
+            0.3
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.198,
+            0.895
+          ],
+          "size_m": [
+            20.65,
+            0.054,
+            0.34
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.855,
+            -0.1432
+          ],
+          "size_m": [
+            20.65,
+            0.09,
+            0.3
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.423,
+            0.179
+          ],
+          "size_m": [
+            20.65,
+            0.054,
+            0.34
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.08,
+            -0.8592
+          ],
+          "size_m": [
+            20.65,
+            0.09,
+            0.3
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.648,
+            -0.537
+          ],
+          "size_m": [
+            20.65,
+            0.054,
+            0.34
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.305,
+            -1.5752
+          ],
+          "size_m": [
+            20.65,
+            0.09,
+            0.3
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            0.873,
+            -1.253
+          ],
+          "size_m": [
+            20.65,
+            0.054,
+            0.34
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.21,
+            -1.74
+          ],
+          "size_m": [
+            20.49,
+            0.05,
+            0.06
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            1.58,
+            -1.74
+          ],
+          "size_m": [
+            20.49,
+            0.05,
+            0.06
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.0,
+            2.0,
+            -1.74
+          ],
+          "size_m": [
+            20.49,
+            0.05,
+            0.06
+          ]
+        }
+      ]
+    },
+    {
+      "name": "blue-slide",
+      "config": {
+        "family": "play",
+        "width": 5.45,
+        "depth": 2.12,
+        "height": 1.32,
+        "paint": "blue"
+      },
+      "lods": [
+        {
+          "until_m": 10,
+          "file": "blue-slide-0.glb",
+          "bytes": 386968,
+          "sha256": "88119dbb143ec17b28560c0b63fcaae61bedf02283b21c72ba0ab6953be6f2ee",
+          "triangles": 5964
+        },
+        {
+          "until_m": 32,
+          "file": "blue-slide-1.glb",
+          "bytes": 105112,
+          "sha256": "2236e02a7da907818a54b0b322f0bf657b447505f1cd73d8c88101c80479568f",
+          "triangles": 1660
+        },
+        {
+          "until_m": 73,
+          "file": "blue-slide-2.glb",
+          "bytes": 22028,
+          "sha256": "052b1dd49e79fe1f262cbd6d7dbe79e0127a56c175ef9fc9e30a22b1b5681705",
+          "triangles": 332
+        },
+        {
+          "until_m": 150,
+          "file": "blue-slide-3.glb",
+          "bytes": 13656,
+          "sha256": "8901f27219d88bee0e5474edea6ff7e1f06ce997b621e0181ee4e6f8ada97e6c",
+          "triangles": 200
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            1.01,
+            1.253,
+            -0.0
+          ],
+          "size_m": [
+            1.37,
+            0.134,
+            1.87
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.325,
+            1.22,
+            0.935
+          ],
+          "size_m": [
+            0.115,
+            2.44,
+            0.115
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.695,
+            1.22,
+            0.935
+          ],
+          "size_m": [
+            0.115,
+            2.44,
+            0.115
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.01,
+            1.77,
+            0.935
+          ],
+          "size_m": [
+            1.37,
+            0.85,
+            0.093
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.325,
+            1.22,
+            -0.935
+          ],
+          "size_m": [
+            0.115,
+            2.44,
+            0.115
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.695,
+            1.22,
+            -0.935
+          ],
+          "size_m": [
+            0.115,
+            2.44,
+            0.115
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.01,
+            1.77,
+            -0.935
+          ],
+          "size_m": [
+            1.37,
+            0.85,
+            0.093
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.4783,
+            0.22,
+            -0.0
+          ],
+          "size_m": [
+            0.185,
+            0.059,
+            0.78
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.3217,
+            0.44,
+            -0.0
+          ],
+          "size_m": [
+            0.185,
+            0.059,
+            0.78
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.165,
+            0.66,
+            -0.0
+          ],
+          "size_m": [
+            0.185,
+            0.059,
+            0.78
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            2.0083,
+            0.88,
+            -0.0
+          ],
+          "size_m": [
+            0.185,
+            0.059,
+            0.78
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            1.8517,
+            1.1,
+            -0.0
+          ],
+          "size_m": [
+            0.185,
+            0.059,
+            0.78
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            0.2004,
+            0.737,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            1.474,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.0487,
+            0.7251,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            1.4501,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.2979,
+            0.6903,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            1.3806,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.5471,
+            0.6357,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            1.2713,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -0.7963,
+            0.5658,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            1.1316,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.0454,
+            0.4867,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            0.9734,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.2946,
+            0.4051,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            0.8103,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.5437,
+            0.328,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            0.656,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -1.7929,
+            0.2619,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            0.5239,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.0421,
+            0.2126,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            0.4251,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.2912,
+            0.1841,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            0.3682,
+            0.96
+          ]
+        },
+        {
+          "shape": "box",
+          "centre_m": [
+            -2.5404,
+            0.178,
+            0
+          ],
+          "size_m": [
+            0.2492,
+            0.356,
+            0.96
           ]
         }
       ]
