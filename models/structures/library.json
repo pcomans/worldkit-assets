@@ -7682,55 +7682,6 @@
       ]
     },
     {
-      "name": "oracle-park",
-      "config": {
-        "family": "landmark"
-      },
-      "lods": [
-        {
-          "until_m": 40,
-          "file": "oracle-park-0.glb",
-          "bytes": 3361412,
-          "sha256": "0797412c918d9040694ba6b71fec2f43daff64af0c65c64a593bb8e080181c22",
-          "triangles": 35211
-        },
-        {
-          "until_m": 200,
-          "file": "oracle-park-1.glb",
-          "bytes": 2751012,
-          "sha256": "4857c8672c1fa2aefdec68095293b502570730c8ebf0f061c2bda1730c0217ab",
-          "triangles": 28258
-        },
-        {
-          "until_m": 700,
-          "file": "oracle-park-2.glb",
-          "bytes": 686792,
-          "sha256": "43c4467788d30fe8492a6c8fc60b15d5456ab3f6a6d1976aa303f720c624f8f9",
-          "triangles": 8525
-        },
-        {
-          "until_m": 20000,
-          "file": "oracle-park-3.glb",
-          "bytes": 200168,
-          "sha256": "be7b927bb95d048b7ff82b7e91033fff57c8bd20e08449d36d7fe0081e2e854a",
-          "triangles": 2335
-        }
-      ],
-      "collision": [],
-      "bounds_m": [
-        [
-          -33.164,
-          0.0,
-          -271.016
-        ],
-        [
-          174.203,
-          64.69,
-          1.474
-        ]
-      ]
-    },
-    {
       "name": "706-mission-street",
       "config": {
         "family": "landmark"
@@ -7972,55 +7923,6 @@
           72.614,
           68.6,
           5.16
-        ]
-      ]
-    },
-    {
-      "name": "metreon",
-      "config": {
-        "family": "landmark"
-      },
-      "lods": [
-        {
-          "until_m": 40,
-          "file": "metreon-0.glb",
-          "bytes": 6045856,
-          "sha256": "c5909b5b266f900081d0ee24e78ef5cfe3b0e7e7e4465e409c0d596df19cd62b",
-          "triangles": 82312
-        },
-        {
-          "until_m": 200,
-          "file": "metreon-1.glb",
-          "bytes": 3798944,
-          "sha256": "e3b1ea64dba36014d308d0b8641d8462d8bffbb4a74e09c9f90efe0e2f90fed1",
-          "triangles": 51036
-        },
-        {
-          "until_m": 700,
-          "file": "metreon-2.glb",
-          "bytes": 495452,
-          "sha256": "7e02876e975331412d656b7b7afb79cd7614b3923cc29886e130cee9d7781518",
-          "triangles": 7668
-        },
-        {
-          "until_m": 20000,
-          "file": "metreon-3.glb",
-          "bytes": 133764,
-          "sha256": "5ed7e779b14c952c3303242ce2d916beff6515a284eb7b766f1220a07fa89961",
-          "triangles": 1966
-        }
-      ],
-      "collision": [],
-      "bounds_m": [
-        [
-          -6.809,
-          0.0,
-          -77.271
-        ],
-        [
-          160.808,
-          39.687,
-          2.117
         ]
       ]
     },
@@ -8462,55 +8364,6 @@
           22.71,
           94.173,
           1.334
-        ]
-      ]
-    },
-    {
-      "name": "50-fremont-center",
-      "config": {
-        "family": "landmark"
-      },
-      "lods": [
-        {
-          "until_m": 40,
-          "file": "50-fremont-center-0.glb",
-          "bytes": 2321384,
-          "sha256": "6b4e939c90446fdca6d1e13de57c48672de2757a4926f46582f1256a2121317b",
-          "triangles": 31604
-        },
-        {
-          "until_m": 200,
-          "file": "50-fremont-center-1.glb",
-          "bytes": 1798696,
-          "sha256": "40bf409085967d96d5550e15aa90fa3a8610dc45bc60ce59058d1d515ef1f6c7",
-          "triangles": 23812
-        },
-        {
-          "until_m": 700,
-          "file": "50-fremont-center-2.glb",
-          "bytes": 486152,
-          "sha256": "eccbddea003dc8959b8e845ef4104ed72dd1146d3417dc5463d8ceb573fecf79",
-          "triangles": 8186
-        },
-        {
-          "until_m": 20000,
-          "file": "50-fremont-center-3.glb",
-          "bytes": 125028,
-          "sha256": "3c2330a0776727b34e8e7a5e54abd40da93d517db04b34a95e2773eaedbf25b3",
-          "triangles": 1970
-        }
-      ],
-      "collision": [],
-      "bounds_m": [
-        [
-          -3.179,
-          0.0,
-          -39.055
-        ],
-        [
-          49.648,
-          184.842,
-          0.891
         ]
       ]
     },
