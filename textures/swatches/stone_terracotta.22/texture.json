@@ -1,0 +1,8 @@
+{
+ "format": "worldkit/swatch-texture",
+ "version": 1,
+ "swatch": "stone_terracotta.22",
+ "tile_m": 2,
+ "roughness_mean": 0.18,
+ "source": "fal (fal-ai/patina/material), dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, polished_granite"
+}

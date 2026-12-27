@@ -1,0 +1,27 @@
+{
+ "swatch": "roof_tile.8",
+ "target_colour": "#5f666d",
+ "roughness_target": 0.74,
+ "even": 0.7,
+ "contrast": 1.0,
+ "relief": 1.0,
+ "gloss": 1.0,
+ "weather": 0.0,
+ "blocks": {
+  "size": [
+   0.25,
+   0.2
+  ],
+  "bond": 0.5,
+  "joint": [
+   0.004,
+   0.004
+  ],
+  "mortar": 0.35,
+  "vary": 0.14,
+  "pair": null,
+  "hue": 0.0,
+  "tilt": 0.012,
+  "lap": 0.007
+ }
+}

@@ -1003,7 +1003,7 @@
       },
       "lods": [
         {
-          "until_m": 10,
+          "until_m": 21,
           "file": "dock-spaced-0.glb",
           "bytes": 1545052,
           "sha256": "6b0c7d0e410172cfa5e36c4d96bde9f4a3254664119838f96df48bd9f476e9ef",
@@ -1503,7 +1503,7 @@
       },
       "lods": [
         {
-          "until_m": 10,
+          "until_m": 15,
           "file": "dock-compact-0.glb",
           "bytes": 2466700,
           "sha256": "cde54b56fb23495984a8430298c1f78f6c82c634135af2aab72288a4c1cbb425",
@@ -2092,7 +2092,7 @@
       },
       "lods": [
         {
-          "until_m": 10,
+          "until_m": 11,
           "file": "garden-cafe-0.glb",
           "bytes": 1054928,
           "sha256": "784088c0cef46161bcce5964c9445e52c0ccc7ede322a52e3c4bfb4cd216d8ab",
@@ -3833,7 +3833,7 @@
       },
       "lods": [
         {
-          "until_m": 10,
+          "until_m": 14,
           "file": "field-stand-0.glb",
           "bytes": 356712,
           "sha256": "ba15d20fea0c7abd8a78d6bdda09b2cb010ef8d2bc44a4318feecc9f55abad19",
@@ -4386,7 +4386,7 @@
       },
       "lods": [
         {
-          "until_m": 10,
+          "until_m": 23,
           "file": "rapid-stop-0.glb",
           "bytes": 701484,
           "sha256": "c997717323146e6287a80b857929854e09f181adaf203b29efcac7a8b39d395c",
@@ -4695,7 +4695,7 @@
       },
       "lods": [
         {
-          "until_m": 10,
+          "until_m": 26,
           "file": "twin-contact-0.glb",
           "bytes": 419336,
           "sha256": "e9a0c74423e1ef43aea1c70f060560b9d2199dff49174f18a4bd380ef59b47aa",
@@ -4793,7 +4793,7 @@
       },
       "lods": [
         {
-          "until_m": 18,
+          "until_m": 32,
           "file": "terraced-deck-0.glb",
           "bytes": 4183836,
           "sha256": "39e5fe178e1a373dfbd8a23ac7cdd7e15e3f5b99906d4b51d66834deeb880c2f",
