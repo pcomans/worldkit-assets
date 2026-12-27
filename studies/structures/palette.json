@@ -1,0 +1,184 @@
+{
+  "swatches": [
+    {
+      "id": "painted_smooth.0",
+      "material": "painted_smooth",
+      "tone": 0,
+      "name": "white",
+      "colour": "#f2f0eb",
+      "seed": "white",
+      "roughness": 0.85,
+      "metallic": 0
+    },
+    {
+      "id": "painted_smooth.1",
+      "material": "painted_smooth",
+      "tone": 1,
+      "name": "cream",
+      "colour": "#e6dcc3",
+      "seed": "cream",
+      "roughness": 0.85,
+      "metallic": 0
+    },
+    {
+      "id": "painted_smooth.11",
+      "material": "painted_smooth",
+      "tone": 11,
+      "name": "black",
+      "colour": "#1c1c1e",
+      "seed": "black",
+      "roughness": 0.85,
+      "metallic": 0
+    },
+    {
+      "id": "exposed_concrete.1",
+      "material": "exposed_concrete",
+      "tone": 1,
+      "name": "light grey",
+      "colour": "#bfc0bd",
+      "seed": "light_grey",
+      "roughness": 0.9,
+      "metallic": 0
+    },
+    {
+      "id": "exposed_concrete.2",
+      "material": "exposed_concrete",
+      "tone": 2,
+      "name": "mid grey",
+      "colour": "#85888a",
+      "seed": "mid_grey",
+      "roughness": 0.9,
+      "metallic": 0
+    },
+    {
+      "id": "glass.1",
+      "material": "glass",
+      "tone": 1,
+      "name": "blue or green tint",
+      "colour": "#3f6f73",
+      "seed": null,
+      "roughness": 0.1,
+      "metallic": 0
+    },
+    {
+      "id": "frame.0",
+      "material": "frame",
+      "tone": 0,
+      "name": "dark frame",
+      "colour": "#2a2c2e",
+      "seed": null,
+      "roughness": 0.5,
+      "metallic": 0
+    },
+    {
+      "id": "frame.8",
+      "material": "frame",
+      "tone": 8,
+      "name": "green",
+      "colour": "#5e7a5a",
+      "seed": "green",
+      "roughness": 0.5,
+      "metallic": 0
+    },
+    {
+      "id": "frame.10",
+      "material": "frame",
+      "tone": 10,
+      "name": "gold enamel",
+      "colour": "#ffb512",
+      "seed": null,
+      "roughness": 0.35,
+      "metallic": 0
+    },
+    {
+      "id": "frame.11",
+      "material": "frame",
+      "tone": 11,
+      "name": "red enamel",
+      "colour": "#d52720",
+      "seed": null,
+      "roughness": 0.35,
+      "metallic": 0
+    },
+    {
+      "id": "metal_sheet.20",
+      "material": "metal_sheet",
+      "tone": 20,
+      "name": "galvanized zinc",
+      "colour": "#96999a",
+      "seed": null,
+      "roughness": 0.51,
+      "metallic": 0
+    },
+    {
+      "id": "metal_sheet.23",
+      "material": "metal_sheet",
+      "tone": 23,
+      "name": "safety gold enamel",
+      "colour": "#f1ab19",
+      "seed": null,
+      "roughness": 0.39,
+      "metallic": 0
+    },
+    {
+      "id": "metal_sheet.24",
+      "material": "metal_sheet",
+      "tone": 24,
+      "name": "signal red enamel",
+      "colour": "#d62c21",
+      "seed": null,
+      "roughness": 0.38,
+      "metallic": 0
+    },
+    {
+      "id": "metal_sheet.25",
+      "material": "metal_sheet",
+      "tone": 25,
+      "name": "cobalt enamel",
+      "colour": "#1858b3",
+      "seed": null,
+      "roughness": 0.38,
+      "metallic": 0
+    },
+    {
+      "id": "metal_sheet.26",
+      "material": "metal_sheet",
+      "tone": 26,
+      "name": "scuffed satin steel",
+      "colour": "#a9adaf",
+      "seed": null,
+      "roughness": 0.43,
+      "metallic": 0
+    },
+    {
+      "id": "metal_sheet.27",
+      "material": "metal_sheet",
+      "tone": 27,
+      "name": "chipped safety gold",
+      "colour": "#e6a52b",
+      "seed": null,
+      "roughness": 0.51,
+      "metallic": 0
+    },
+    {
+      "id": "metal_sheet.28",
+      "material": "metal_sheet",
+      "tone": 28,
+      "name": "chipped cobalt",
+      "colour": "#23569f",
+      "seed": null,
+      "roughness": 0.51,
+      "metallic": 0
+    },
+    {
+      "id": "rubber.1",
+      "material": "rubber",
+      "tone": 1,
+      "name": "scuffed black rubber",
+      "colour": "#242529",
+      "seed": null,
+      "roughness": 0.76,
+      "metallic": 0
+    }
+  ]
+}
