@@ -254,6 +254,11 @@
      "relief": 0.25,
      "contrast": 1.0,
      "weather": 0.015
+    },
+    "exposed_concrete.20": {
+     "relief": 0.9,
+     "contrast": 1.6,
+     "weather": 0.02
     }
    }
   },
