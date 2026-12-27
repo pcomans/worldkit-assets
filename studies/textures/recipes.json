@@ -83,6 +83,25 @@
       "vary": 0.06,
       "tilt": 0.008
      }
+    },
+    "stone_terracotta.31": {
+     "contrast": 1.5,
+     "relief": 0.5,
+     "blocks": {
+      "size": [
+       0.025,
+       0.025
+      ],
+      "bond": 0,
+      "joint": [
+       0.0025,
+       0.0015
+      ],
+      "mortar": 0.35,
+      "vary": 0.3,
+      "hue": 0.05,
+      "tilt": 0.02
+     }
     }
    }
   },
@@ -283,6 +302,24 @@
       "tilt": 0.012,
       "lap": 0.007
      }
+    },
+    "stone_terracotta.32": {
+     "contrast": 1.5,
+     "relief": 2.2,
+     "blocks": {
+      "size": [
+       0.6,
+       0.3
+      ],
+      "joint": [
+       0.016,
+       0.012
+      ],
+      "mortar": "#8d877b",
+      "vary": 0.2,
+      "hue": 0.03,
+      "tilt": 0.05
+     }
     }
    }
   },
@@ -323,6 +360,12 @@
       "hue": 0.012,
       "tilt": 0.006
      }
+    },
+    "stone_terracotta.30": {
+     "even": 1,
+     "contrast": 0.4,
+     "relief": 0.45,
+     "weather": 0.015
     }
    }
   },
@@ -369,12 +412,25 @@
     }
    }
   },
-  "blue_paint": {
+  "tinted_paint": {
    "from": "painted_smooth.14",
    "swatches": {
     "painted_smooth.21": {
      "even": 0,
      "relief": 0.4
+    },
+    "painted_smooth.22": {
+     "even": 0,
+     "relief": 0.6
+    }
+   }
+  },
+  "clay_tiles": {
+   "from": "roof_tile.5",
+   "swatches": {
+    "roof_tile.9": {
+     "even": 0,
+     "contrast": 0.8
     }
    }
   }

@@ -23,6 +23,13 @@ at another size, would convince someone standing next to the wall.
 | Travertine | made `stone_terracotta.23`, with a white tone, `.25` | nothing banded |
 | Marble cladding | reuse `stone_terracotta.25` | until a wall needs veins you can see |
 | Concrete with fine upright grooves | the quartz concrete with grooves, `exposed_concrete.18` | same material |
+| Sandstone without joints, for two buildings | the sandstone uncut, `stone_terracotta.30`, in one tone between them | the models have joints of their own |
+| Rough basalt with light joints | cut from the slate, `stone_terracotta.32` | `stone_terracotta.7` is smooth, with dark joints |
+| Brown-charcoal glass mosaic | cut from the glaze, `stone_terracotta.31` | nothing had small squares |
+| Faded salmon roof tiles | another tone of `roof_tile.5`, `roof_tile.9` | same surface |
+| Crimson awning canvas | another tone of the smooth paint, `painted_smooth.22` | the weave doesn't show at our map size |
+| Saturated blue sign acrylic | reuse `metal_sheet.25` | same color and sheen |
+| Deep blue reflective glass | `glass.8`, a flat colour | glass has no textures |
 | Slate roof | made `roof_tile.8` | the shingles are asphalt |
 | Clay tile roof | reuse `roof_tile.5` | it is one |
 | Dusty rose siding | another tone of `wood_siding.2`, `wood_siding.16` | same surface |
@@ -56,6 +63,9 @@ colour. Every material was made from words alone, without photographs.
 | `stone_terracotta.26` | polished silver-grey granite | no joints | 2 m | polished granite |
 | `stone_terracotta.28` | polished warm grey granite | no joints | 2 m | polished granite |
 | `stone_terracotta.29` | buff glazed terracotta blocks | 0.6 × 0.4 m | 2.4 m | glaze |
+| `stone_terracotta.30` | plain weathered sandstone | no joints | 2.4 m | sandstone |
+| `stone_terracotta.31` | brown-charcoal glass mosaic | 25 × 25 mm | 1.5 m | glaze |
+| `stone_terracotta.32` | rough charcoal ashlar, light joints | 0.6 × 0.3 m | 2.4 m | slate |
 | `stone_terracotta.23` | vein cut travertine slabs | 1.5 × 0.75 m | 3 m | travertine |
 | `stone_terracotta.25` | white travertine slabs | 1.5 × 0.75 m | 3 m | travertine |
 | `exposed_concrete.17` | white quartz precast | no joints | 3 m | crushed quartz |
@@ -70,3 +80,5 @@ colour. Every material was made from words alone, without photographs.
 | `exposed_concrete.16` | board-formed concrete | no joints | 2 m | board formed concrete |
 | `wood_siding.16` | dusty rose | no joints | 2 m | `wood_siding.2` |
 | `painted_smooth.21` | sky blue | no joints | 2 m | `painted_smooth.14` |
+| `painted_smooth.22` | crimson canvas | no joints | 2 m | `painted_smooth.14` |
+| `roof_tile.9` | faded salmon clay | as `roof_tile.5` | 2 m | `roof_tile.5` |

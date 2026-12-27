@@ -4,5 +4,5 @@
  "swatch": "painted_smooth.21",
  "tile_m": 2,
  "roughness_mean": 0.501,
- "source": "painted_smooth.14's maps, dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, blue_paint"
+ "source": "painted_smooth.14's maps, dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, tinted_paint"
 }
