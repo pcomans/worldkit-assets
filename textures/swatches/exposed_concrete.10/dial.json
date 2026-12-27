@@ -1,24 +1,11 @@
 {
  "swatch": "exposed_concrete.10",
- "target_colour": "#6b4a35",
- "colour_mean_before": [
-  210,
-  211,
-  210
- ],
- "colour_mean_after": [
-  107,
-  74,
-  53
- ],
- "gain": [
-  0.51,
-  0.351,
-  0.253
- ],
- "clipped_note": "gain > 1 can clip highlights",
+ "target_colour": "#6f5747",
  "roughness_target": 0.9,
- "roughness_mean_before": 0.277,
- "roughness_mean_after": 0.9,
- "spread": 0.5
+ "even": 0,
+ "contrast": 1.0,
+ "relief": 1.0,
+ "gloss": 1.0,
+ "weather": 0.0,
+ "blocks": null
 }

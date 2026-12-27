@@ -1,24 +1,11 @@
 {
  "swatch": "smooth_panel.12",
- "target_colour": "#2b3a52",
- "colour_mean_before": [
-  200,
-  202,
-  202
- ],
- "colour_mean_after": [
-  43,
-  58,
-  82
- ],
- "gain": [
-  0.215,
-  0.287,
-  0.407
- ],
- "clipped_note": "gain > 1 can clip highlights",
+ "target_colour": "#33496a",
  "roughness_target": 0.6,
- "roughness_mean_before": 0.207,
- "roughness_mean_after": 0.601,
- "spread": 0.5
+ "even": 0,
+ "contrast": 1.0,
+ "relief": 1.0,
+ "gloss": 1.0,
+ "weather": 0.0,
+ "blocks": null
 }

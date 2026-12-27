@@ -1,24 +1,11 @@
 {
  "swatch": "wood_siding.6",
- "target_colour": "#2b3a52",
- "colour_mean_before": [
-  35,
-  75,
-  112
- ],
- "colour_mean_after": [
-  43,
-  58,
-  82
- ],
- "gain": [
-  1.245,
-  0.777,
-  0.734
- ],
- "clipped_note": "gain > 1 can clip highlights",
+ "target_colour": "#33496a",
  "roughness_target": 0.85,
- "roughness_mean_before": 0.726,
- "roughness_mean_after": 0.85,
- "spread": 0.5
+ "even": 0,
+ "contrast": 1.0,
+ "relief": 1.0,
+ "gloss": 1.0,
+ "weather": 0.0,
+ "blocks": null
 }

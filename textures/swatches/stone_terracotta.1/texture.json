@@ -4,5 +4,5 @@
  "swatch": "stone_terracotta.1",
  "tile_m": 3,
  "roughness_mean": 0.8,
- "source": "fal PATINA, dialled to the palette's colour and roughness (dial.json)"
+ "source": "its own fal PATINA maps, dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, measured_walls"
 }
