@@ -1,0 +1,10 @@
+{
+  "format": "worldkit/swatch-texture",
+  "version": 1,
+  "swatch": "metal_sheet.26",
+  "tile_m": 2,
+  "roughness_mean": 0.43,
+  "source": "WorldKit original, fal PATINA, seed 7, adjusted to the palette (dial.json)",
+  "prompt": "Tileable PBR surface, orthographic close scan, flat neutral light, uniform continuous surface without seams or edges, no shadows or lettering. One square meter of worn commercial satin stainless steel, very fine horizontal brushed grain, randomly scattered hairline scratches and rubbing, subtle dirty fingerprint smears, dulled by handling, some subtle hard water spots. No panels, objects or screws.",
+  "license": "CC BY 4.0 per repository LICENSE"
+}

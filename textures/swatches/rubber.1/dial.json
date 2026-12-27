@@ -1,0 +1,20 @@
+{
+  "swatch": "rubber.1",
+  "target_colour": "#242529",
+  "colour_mean_before": [
+    50,
+    52,
+    53
+  ],
+  "colour_mean_after": [
+    36,
+    37,
+    41
+  ],
+  "colour_adjustment": "Mean RGB deviation around target, preserving exposed steel in enamel",
+  "contrast": 1.6,
+  "roughness_target": 0.76,
+  "roughness_mean_before": 0.692,
+  "roughness_mean_after": 0.76,
+  "spread": 0.92
+}

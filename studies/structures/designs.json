@@ -1,0 +1,7 @@
+{
+ "volt-twin": {"family":"forecourt","width":8.1,"depth":8.94,"height":5,"islands":1,"brand":"volt","paint":"metal_sheet.23","accent":"metal_sheet.24"},
+ "volt-compact": {"family":"forecourt","width":6.69,"depth":8.76,"height":5,"islands":1,"brand":"volt","paint":"metal_sheet.23","accent":"metal_sheet.24"},
+ "flux-wide": {"family":"forecourt","width":20.28,"depth":9.97,"height":5,"islands":2,"brand":"flux","paint":"metal_sheet.25","accent":"painted_smooth.0"},
+ "wave-red": {"family":"shelter","length":3.78,"depth":2.08,"bays":3,"panel":-1,"red":true},
+ "wave-opal": {"family":"shelter","length":4.98,"depth":1.21,"bays":4,"panel":0,"red":false}
+}

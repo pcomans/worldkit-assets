@@ -1,0 +1,20 @@
+{
+  "swatch": "metal_sheet.23",
+  "target_colour": "#f1ab19",
+  "colour_mean_before": [
+    244,
+    198,
+    61
+  ],
+  "colour_mean_after": [
+    241,
+    171,
+    25
+  ],
+  "colour_adjustment": "Mean RGB deviation around target, preserving exposed steel in enamel",
+  "contrast": 2.15,
+  "roughness_target": 0.39,
+  "roughness_mean_before": 0.162,
+  "roughness_mean_after": 0.39,
+  "spread": 0.92
+}
