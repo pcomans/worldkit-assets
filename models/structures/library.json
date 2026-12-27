@@ -5720,6 +5720,4416 @@
           ]
         }
       ]
+    },
+    {
+      "name": "cathedral-of-saint-mary-of-the-assumption",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "cathedral-of-saint-mary-of-the-assumption-0.glb",
+          "bytes": 7007972,
+          "sha256": "2dac099e267736eb2cc56981ffe87fd67df04f49872a74fe0032a2c3b7709f34",
+          "triangles": 79312
+        },
+        {
+          "until_m": 200,
+          "file": "cathedral-of-saint-mary-of-the-assumption-1.glb",
+          "bytes": 3772684,
+          "sha256": "533a719e3be296a52775a8b471f2d0b2eb0fe00eaf9ba807c919f202d4c52fc3",
+          "triangles": 46040
+        },
+        {
+          "until_m": 700,
+          "file": "cathedral-of-saint-mary-of-the-assumption-2.glb",
+          "bytes": 441796,
+          "sha256": "09aee33802291ca0cbf8466964f0f0fbb86436bdc21eb3bbcf736227874fdb34",
+          "triangles": 8002
+        },
+        {
+          "until_m": 20000,
+          "file": "cathedral-of-saint-mary-of-the-assumption-3.glb",
+          "bytes": 133388,
+          "sha256": "ddeb8d053ab4d0ed57206bf0a220d918a2789b5dbf0e2d12d86e04295be56661",
+          "triangles": 2236
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -93.43,
+          0.0,
+          -106.635
+        ],
+        [
+          37.115,
+          79.5,
+          0.035
+        ]
+      ]
+    },
+    {
+      "name": "transamerica-pyramid",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "transamerica-pyramid-0.glb",
+          "bytes": 6696872,
+          "sha256": "c6103d6389e7fe6f0151b355444d5dd082187f8a4ffb9141e6e7719d8c60b33b",
+          "triangles": 89482
+        },
+        {
+          "until_m": 200,
+          "file": "transamerica-pyramid-1.glb",
+          "bytes": 4122324,
+          "sha256": "5879b971ad229ca3d31df9c7b5a0683b16fe818532156512c53aefec21d1ebce",
+          "triangles": 52232
+        },
+        {
+          "until_m": 700,
+          "file": "transamerica-pyramid-2.glb",
+          "bytes": 481028,
+          "sha256": "2a0d79d1bf85a1ceb0902e03f183fefa98afbea8f109725d160fa74e0a59deea",
+          "triangles": 7824
+        },
+        {
+          "until_m": 20000,
+          "file": "transamerica-pyramid-3.glb",
+          "bytes": 134476,
+          "sha256": "1a1bf20787bb956bb9d7212442dc35fcf2cbd5a371705390962cca2b5ffb4cee",
+          "triangles": 2112
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.507,
+          0.0,
+          -55.012
+        ],
+        [
+          55.087,
+          263.0,
+          0.582
+        ]
+      ]
+    },
+    {
+      "name": "the-warfield",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "the-warfield-0.glb",
+          "bytes": 11347076,
+          "sha256": "5ddd33a1a1413c258aa93567d82eb4d621a3811ad7f81e10acfd8b09f6e1c1ab",
+          "triangles": 157550
+        },
+        {
+          "until_m": 200,
+          "file": "the-warfield-1.glb",
+          "bytes": 3485604,
+          "sha256": "2f6163f0905dde79a2f3a18f35cdfec01507b4b4bb3a5189d6c2d847baefe8a3",
+          "triangles": 46688
+        },
+        {
+          "until_m": 700,
+          "file": "the-warfield-2.glb",
+          "bytes": 457544,
+          "sha256": "45597ea561b71b5b33ea6c59cde95a76ef0e27ab3918a7de95533281ac60a465",
+          "triangles": 7720
+        },
+        {
+          "until_m": 20000,
+          "file": "the-warfield-3.glb",
+          "bytes": 160588,
+          "sha256": "c1db4cd772a60d64b4dd3b975b4b37250378d8873702518c1dd95b452bd11a2d",
+          "triangles": 2516
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.777,
+          0.0,
+          -48.069
+        ],
+        [
+          58.182,
+          38.481,
+          1.397
+        ]
+      ]
+    },
+    {
+      "name": "one-bush-plaza",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "one-bush-plaza-0.glb",
+          "bytes": 10773596,
+          "sha256": "53644d1e0599c86dfe01bb83689be9ea062db17ef694fc562b8b82dabacd3914",
+          "triangles": 157098
+        },
+        {
+          "until_m": 200,
+          "file": "one-bush-plaza-1.glb",
+          "bytes": 3057192,
+          "sha256": "6cb20a054bb6ef5c8c9dd17d87c11bc13d56b6f90ef9c497362d28c3f97d56a4",
+          "triangles": 43330
+        },
+        {
+          "until_m": 700,
+          "file": "one-bush-plaza-2.glb",
+          "bytes": 478968,
+          "sha256": "9c32bd152ca1f0246d070e2bc5ab8285929947c3cd2f8c0e4047634faaa15067",
+          "triangles": 7938
+        },
+        {
+          "until_m": 20000,
+          "file": "one-bush-plaza-3.glb",
+          "bytes": 103072,
+          "sha256": "2ab99f2df2f5cdecd8a0f0027cc0b88b8c04ee2a71ef63f6a9e020c194e75257",
+          "triangles": 1560
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.39,
+          0.0,
+          -63.934
+        ],
+        [
+          38.7,
+          92.387,
+          0.254
+        ]
+      ]
+    },
+    {
+      "name": "555-mission-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "555-mission-street-0.glb",
+          "bytes": 8697200,
+          "sha256": "a1d42b013618103faaf70954168450fa75cf8f61a406f4f40750ab0e29eb4bf9",
+          "triangles": 135578
+        },
+        {
+          "until_m": 200,
+          "file": "555-mission-street-1.glb",
+          "bytes": 2626432,
+          "sha256": "dc4b90ada60234c0538c18f25a113e8ce371db18d5068143d0c571469232e507",
+          "triangles": 46862
+        },
+        {
+          "until_m": 700,
+          "file": "555-mission-street-2.glb",
+          "bytes": 463028,
+          "sha256": "ba273c2eb3d05be7c0d669f1d26189a766ad46f6218eaa9329499148ff94fb25",
+          "triangles": 7652
+        },
+        {
+          "until_m": 20000,
+          "file": "555-mission-street-3.glb",
+          "bytes": 137384,
+          "sha256": "5dd5600c9737346be12a0c803c570d545d9f229cc671a7ce77896f2d553f1204",
+          "triangles": 2200
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.137,
+          0.0,
+          -44.55
+        ],
+        [
+          46.919,
+          151.215,
+          0.137
+        ]
+      ]
+    },
+    {
+      "name": "mclaren-lodge",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "mclaren-lodge-0.glb",
+          "bytes": 16557992,
+          "sha256": "3b442d7115a4d9e981ac5a00099f7583b61d5bf7562c665fcb6c8eafb7cbb21e",
+          "triangles": 215554
+        },
+        {
+          "until_m": 200,
+          "file": "mclaren-lodge-1.glb",
+          "bytes": 2933516,
+          "sha256": "170b5d21f1872da91f55bc3156f7efb684d50c6dca1e72619c2a42ca49b7aa4e",
+          "triangles": 37536
+        },
+        {
+          "until_m": 700,
+          "file": "mclaren-lodge-2.glb",
+          "bytes": 361600,
+          "sha256": "eb824c009478b73fce82fc829c8e022c9dc1bb833752d2323229214773650711",
+          "triangles": 5868
+        },
+        {
+          "until_m": 20000,
+          "file": "mclaren-lodge-3.glb",
+          "bytes": 100736,
+          "sha256": "d0e02a7d93ba1461ad3da45623f3129e1d1b9c6a7603c161df1693bab7f9e81c",
+          "triangles": 1560
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.899,
+          0.0,
+          -35.015
+        ],
+        [
+          26.581,
+          15.209,
+          0.9
+        ]
+      ]
+    },
+    {
+      "name": "koshland-house",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "koshland-house-0.glb",
+          "bytes": 15329988,
+          "sha256": "6b2131190d60a87502b616957e6eae8ef9d9d7ca7a2a729f9b48d59671cfe574",
+          "triangles": 208364
+        },
+        {
+          "until_m": 200,
+          "file": "koshland-house-1.glb",
+          "bytes": 3091072,
+          "sha256": "fa079556645b65244007db1c37f3a832e5ccd3c5771015ae5deaf87992c30dd2",
+          "triangles": 42436
+        },
+        {
+          "until_m": 700,
+          "file": "koshland-house-2.glb",
+          "bytes": 476836,
+          "sha256": "43fdf5a7dfbaa6684a0a483e7cb9c2e76ebf59332160363fa2d8379102445e6b",
+          "triangles": 7816
+        },
+        {
+          "until_m": 20000,
+          "file": "koshland-house-3.glb",
+          "bytes": 141040,
+          "sha256": "e64098999d7eb8b9de7b891fd014df35e77ef8f88497bdd99edcee23cbc6c0e8",
+          "triangles": 2268
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -5.906,
+          0.0,
+          -21.729
+        ],
+        [
+          33.243,
+          17.777,
+          1.845
+        ]
+      ]
+    },
+    {
+      "name": "st-josephs-hospital",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "st-josephs-hospital-0.glb",
+          "bytes": 13008616,
+          "sha256": "4f17728561f37f29f5e683c0cf68b3f59055136d391b59aaca170f7a071a3bd5",
+          "triangles": 179140
+        },
+        {
+          "until_m": 200,
+          "file": "st-josephs-hospital-1.glb",
+          "bytes": 4085096,
+          "sha256": "4a259f8db5877e87f6d57c676025cb201e40d860b8d989e845e5bf329201273a",
+          "triangles": 54056
+        },
+        {
+          "until_m": 700,
+          "file": "st-josephs-hospital-2.glb",
+          "bytes": 540636,
+          "sha256": "14f951a1f36d10d13736bf379df0f9c45f3fd08735574ceb20869913a84c5dbf",
+          "triangles": 7768
+        },
+        {
+          "until_m": 20000,
+          "file": "st-josephs-hospital-3.glb",
+          "bytes": 235164,
+          "sha256": "21a6cacd76f078add444507c4130e4380e32117bc6b7c7f7cbc08be1dcbe74f9",
+          "triangles": 3210
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -2.68,
+          0.0,
+          -102.113
+        ],
+        [
+          43.962,
+          45.119,
+          4.211
+        ]
+      ]
+    },
+    {
+      "name": "st-vincent-de-paul-church-in-san-francisco",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "st-vincent-de-paul-church-in-san-francisco-0.glb",
+          "bytes": 11890560,
+          "sha256": "84f44ea165a29b72f157fc3a04867c84ae94da82f140c8a5ec623fcd825aa0ea",
+          "triangles": 178144
+        },
+        {
+          "until_m": 200,
+          "file": "st-vincent-de-paul-church-in-san-francisco-1.glb",
+          "bytes": 3055652,
+          "sha256": "33fd6726013e9387be3a2f68511b48be8e2a9a63f766c9279cd4d2642d8e367b",
+          "triangles": 44100
+        },
+        {
+          "until_m": 700,
+          "file": "st-vincent-de-paul-church-in-san-francisco-2.glb",
+          "bytes": 517296,
+          "sha256": "ab394de8eb208079650baa4498a3d466d81d1e7a8cb17597cda64b9d629b1875",
+          "triangles": 9248
+        },
+        {
+          "until_m": 20000,
+          "file": "st-vincent-de-paul-church-in-san-francisco-3.glb",
+          "bytes": 121388,
+          "sha256": "1fcb2e510e00596926920f295b7250dd5fb84ff8033ff789148533e3b2d8db4f",
+          "triangles": 2044
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.83,
+          0.0,
+          -25.074
+        ],
+        [
+          44.957,
+          43.174,
+          0.818
+        ]
+      ]
+    },
+    {
+      "name": "mills-building",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "mills-building-0.glb",
+          "bytes": 15105780,
+          "sha256": "84bf8765fe7e381cb601de45610256417bfa1a9cb6b43f48c6746927f69b2625",
+          "triangles": 204244
+        },
+        {
+          "until_m": 200,
+          "file": "mills-building-1.glb",
+          "bytes": 2974040,
+          "sha256": "fccc446b741f6aedebf9ebc2e975d82c052fafa529dc1cc4671ae1117692a23a",
+          "triangles": 39476
+        },
+        {
+          "until_m": 700,
+          "file": "mills-building-2.glb",
+          "bytes": 399064,
+          "sha256": "d0c54f81a01854f4a8f7500399e94dce91f749bd4b158d327e83c05ccdaef9e3",
+          "triangles": 8084
+        },
+        {
+          "until_m": 20000,
+          "file": "mills-building-3.glb",
+          "bytes": 111216,
+          "sha256": "aa0aee5748b543aaa70b6c97022c88689d945b8d57e1763fafd0e106138c80d2",
+          "triangles": 2424
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.187,
+          0.0,
+          -22.377
+        ],
+        [
+          43.479,
+          61.151,
+          1.304
+        ]
+      ]
+    },
+    {
+      "name": "sfjazz-center",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "sfjazz-center-0.glb",
+          "bytes": 8704668,
+          "sha256": "7000887cb25afc5d984b129ad1da997736832160b984891ba7af977f79fcc4a0",
+          "triangles": 126992
+        },
+        {
+          "until_m": 200,
+          "file": "sfjazz-center-1.glb",
+          "bytes": 2454588,
+          "sha256": "caeccd2abff5d5ccc8a3186d0f595168759c8721f12068627c5bcea9997ae700",
+          "triangles": 33380
+        },
+        {
+          "until_m": 700,
+          "file": "sfjazz-center-2.glb",
+          "bytes": 275336,
+          "sha256": "2b214e81702901d97b515e675d31e76d3cb1e8d2eb31909947c15d5d1b5cebde",
+          "triangles": 4424
+        },
+        {
+          "until_m": 20000,
+          "file": "sfjazz-center-3.glb",
+          "bytes": 99256,
+          "sha256": "cc45f1a179a192c1579abf791ba735677078d2ac53febe2d734a8bcc36adc283",
+          "triangles": 1516
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.165,
+          0.0,
+          -42.07
+        ],
+        [
+          36.405,
+          18.306,
+          -0.06
+        ]
+      ]
+    },
+    {
+      "name": "columbus-tower",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "columbus-tower-0.glb",
+          "bytes": 15522960,
+          "sha256": "d73d5b24555ef3d2d906e767544e7db5b12b46df9caccd50ec8db361244d631f",
+          "triangles": 216956
+        },
+        {
+          "until_m": 200,
+          "file": "columbus-tower-1.glb",
+          "bytes": 3137256,
+          "sha256": "f44230047eca19d5c989d9532067f374df20cad918624a399dcee873139989a5",
+          "triangles": 44064
+        },
+        {
+          "until_m": 700,
+          "file": "columbus-tower-2.glb",
+          "bytes": 528000,
+          "sha256": "ec3ab606f0428d1ff83548546da0e4c941343108ab2dd0785019af2735efc714",
+          "triangles": 8942
+        },
+        {
+          "until_m": 20000,
+          "file": "columbus-tower-3.glb",
+          "bytes": 119948,
+          "sha256": "ce8ed6c7b66ee393683905e740f7f7a3d461e5117ef66a652c183fc0084fdba7",
+          "triangles": 1976
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -2.947,
+          0.0,
+          -16.981
+        ],
+        [
+          15.594,
+          42.554,
+          1.473
+        ]
+      ]
+    },
+    {
+      "name": "national-shrine-of-st-francis-of-assisi",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "national-shrine-of-st-francis-of-assisi-0.glb",
+          "bytes": 12426396,
+          "sha256": "c4502bd47921e0ec0dc78074d4c126d9394fea65dd6edd31806ff1be29229eb2",
+          "triangles": 169680
+        },
+        {
+          "until_m": 200,
+          "file": "national-shrine-of-st-francis-of-assisi-1.glb",
+          "bytes": 3482452,
+          "sha256": "6057b3ae8f378493bd6e761970f3348be48f9043472c9350b4c1d849fdff3b9a",
+          "triangles": 46732
+        },
+        {
+          "until_m": 700,
+          "file": "national-shrine-of-st-francis-of-assisi-2.glb",
+          "bytes": 490472,
+          "sha256": "38c485fd2e6d1f49509a6ad68866c1f39ecb72dccdf05712d32901b66845e432",
+          "triangles": 8304
+        },
+        {
+          "until_m": 20000,
+          "file": "national-shrine-of-st-francis-of-assisi-3.glb",
+          "bytes": 115356,
+          "sha256": "9d704bd014558b3f4f7f3875199ae24418d796626b92ade54a0af855fc166433",
+          "triangles": 1868
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.332,
+          0.0,
+          -22.315
+        ],
+        [
+          43.334,
+          35.046,
+          0.496
+        ]
+      ]
+    },
+    {
+      "name": "spreckels-mansion",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "spreckels-mansion-0.glb",
+          "bytes": 21385840,
+          "sha256": "e1c3704fe2e374b42a126dcfe32be546f63102f0b37367139acba4691176e91c",
+          "triangles": 289720
+        },
+        {
+          "until_m": 200,
+          "file": "spreckels-mansion-1.glb",
+          "bytes": 3700328,
+          "sha256": "745786816fd83448651302e471477358329d6d779c3c3f0a8e3a25bf454eb40a",
+          "triangles": 50204
+        },
+        {
+          "until_m": 700,
+          "file": "spreckels-mansion-2.glb",
+          "bytes": 437848,
+          "sha256": "f0827fd9b3fee4093cb9fe689ae5b0081a67305190a5018645660ee4910f4cf7",
+          "triangles": 7624
+        },
+        {
+          "until_m": 20000,
+          "file": "spreckels-mansion-3.glb",
+          "bytes": 119632,
+          "sha256": "bd36032e62e6c73b691760ffdd1edbb860b7b569982de174846c0ea2b21a1ba8",
+          "triangles": 1952
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -6.26,
+          0.0,
+          -36.992
+        ],
+        [
+          21.243,
+          22.473,
+          0.943
+        ]
+      ]
+    },
+    {
+      "name": "mcelroy-octagon-house",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "mcelroy-octagon-house-0.glb",
+          "bytes": 6641376,
+          "sha256": "80d7f44d855c92fd6f3fe7285b2759f780f99bef64de7d31abbf3c371058bc93",
+          "triangles": 91408
+        },
+        {
+          "until_m": 200,
+          "file": "mcelroy-octagon-house-1.glb",
+          "bytes": 2312924,
+          "sha256": "98faf50d772c1954255ebaaa7cd8641b1bb3cb1e1aba93010e1c1540dc2a37a1",
+          "triangles": 31488
+        },
+        {
+          "until_m": 700,
+          "file": "mcelroy-octagon-house-2.glb",
+          "bytes": 523512,
+          "sha256": "bcb92b561a7d3e8e937b471a43aae09af49bb02cfd107fc5da168ce8c7b57be1",
+          "triangles": 9160
+        },
+        {
+          "until_m": 20000,
+          "file": "mcelroy-octagon-house-3.glb",
+          "bytes": 101124,
+          "sha256": "7a83ec2fe9ea964cb4c08d4d2ccd206fbe985f4802bc447776bda04da8263537",
+          "triangles": 1648
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -3.944,
+          0.0,
+          -14.43
+        ],
+        [
+          9.244,
+          15.187,
+          0.155
+        ]
+      ]
+    },
+    {
+      "name": "phelan-building",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "phelan-building-0.glb",
+          "bytes": 20909044,
+          "sha256": "fc02f6bd54ff2a6461e924f1bac936aa009f6477ad9aad410be41105d4a93571",
+          "triangles": 293292
+        },
+        {
+          "until_m": 200,
+          "file": "phelan-building-1.glb",
+          "bytes": 3861184,
+          "sha256": "8d3d85cc16bf9f5fbc683c67602d06890bcd6c9c5b16e8a7e380cddcca4b4bca",
+          "triangles": 53608
+        },
+        {
+          "until_m": 700,
+          "file": "phelan-building-2.glb",
+          "bytes": 438848,
+          "sha256": "fab85abc4619d68c8a72b629d62f85a2e4d10e2eaaecabe327520d1c3c94aa85",
+          "triangles": 7370
+        },
+        {
+          "until_m": 20000,
+          "file": "phelan-building-3.glb",
+          "bytes": 101508,
+          "sha256": "4f8323d142efa54e5aec4daa2f5084bc5af1dde6aa2690da0a0d08988ea9620b",
+          "triangles": 1690
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.334,
+          0.0,
+          -93.623
+        ],
+        [
+          63.983,
+          55.658,
+          0.335
+        ]
+      ]
+    },
+    {
+      "name": "flood-building",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "flood-building-0.glb",
+          "bytes": 19933348,
+          "sha256": "7115e7b73538e214955e0b2647ac60de468af718697b8bc8b9620295cfd86890",
+          "triangles": 282612
+        },
+        {
+          "until_m": 200,
+          "file": "flood-building-1.glb",
+          "bytes": 3626092,
+          "sha256": "547bbe9bd420b48a497d522820600cbe80afdb604d561c6219c20076fc17332b",
+          "triangles": 50124
+        },
+        {
+          "until_m": 700,
+          "file": "flood-building-2.glb",
+          "bytes": 517332,
+          "sha256": "1cfa17b6bc59f61d71da0b5879b8de9a1bc67b300e8e70a0ea33c13846e1a9e5",
+          "triangles": 9180
+        },
+        {
+          "until_m": 20000,
+          "file": "flood-building-3.glb",
+          "bytes": 159596,
+          "sha256": "6c7fa5178c6578594e07e643b52ab88293855416b220089c06f9e74799dd72f5",
+          "triangles": 2638
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.414,
+          0.0,
+          -54.073
+        ],
+        [
+          82.66,
+          66.2,
+          1.412
+        ]
+      ]
+    },
+    {
+      "name": "beacon-grand",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "beacon-grand-0.glb",
+          "bytes": 12853772,
+          "sha256": "c5273f98a20766a86467c6db2b50a8c84b6b451fe9db919518916d18b377ec09",
+          "triangles": 181852
+        },
+        {
+          "until_m": 200,
+          "file": "beacon-grand-1.glb",
+          "bytes": 3838828,
+          "sha256": "e4a2cb747433913e4cc0b50fb80c5810399b2e49d22d309a7ffa1a62d3f5a523",
+          "triangles": 54380
+        },
+        {
+          "until_m": 700,
+          "file": "beacon-grand-2.glb",
+          "bytes": 474908,
+          "sha256": "4ab2317f1d27f2ee1c00751a912e36983dee9df274c3f65553f3c3e7f6f65d1f",
+          "triangles": 7750
+        },
+        {
+          "until_m": 20000,
+          "file": "beacon-grand-3.glb",
+          "bytes": 149804,
+          "sha256": "59235873d4d891790093b5072bb0c09edad69e34a6df0ad55c111c52131d8eee",
+          "triangles": 2318
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.396,
+          0.0,
+          -35.839
+        ],
+        [
+          42.682,
+          93.89,
+          1.48
+        ]
+      ]
+    },
+    {
+      "name": "william-westerfeld-house",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "william-westerfeld-house-0.glb",
+          "bytes": 11616276,
+          "sha256": "5218543f5bd54809a69a4b2960bea853d95e19fc9c1da9945603987e3e2c31eb",
+          "triangles": 164388
+        },
+        {
+          "until_m": 200,
+          "file": "william-westerfeld-house-1.glb",
+          "bytes": 2964124,
+          "sha256": "f5d2c4d8cb9946316d382739a1ae95f2f2aa41cbf2ff8b7f1ed906ce4448243b",
+          "triangles": 39624
+        },
+        {
+          "until_m": 700,
+          "file": "william-westerfeld-house-2.glb",
+          "bytes": 439592,
+          "sha256": "c268048679260b98cadf953a9691c69ef07987c0fdfa1159f0c1a94346130f9b",
+          "triangles": 7160
+        },
+        {
+          "until_m": 20000,
+          "file": "william-westerfeld-house-3.glb",
+          "bytes": 112036,
+          "sha256": "5deaa94f7af7dbbc6e00f8cef767e74f4c2a0aa16151bdf1fd177e80cf06c2af",
+          "triangles": 1720
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -9.031,
+          0.0,
+          -13.241
+        ],
+        [
+          20.925,
+          29.25,
+          0.908
+        ]
+      ]
+    },
+    {
+      "name": "parc-55-hilton-hotel",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "parc-55-hilton-hotel-0.glb",
+          "bytes": 16402344,
+          "sha256": "e3b715a55674bdcdf1f45bd04fe2323536432e4e0f8b5f8255b0232401488f19",
+          "triangles": 257518
+        },
+        {
+          "until_m": 200,
+          "file": "parc-55-hilton-hotel-1.glb",
+          "bytes": 3542916,
+          "sha256": "691b01159dd121d727af839b9d4e65492d80d4757935a8371351cf50f6e86b74",
+          "triangles": 53840
+        },
+        {
+          "until_m": 700,
+          "file": "parc-55-hilton-hotel-2.glb",
+          "bytes": 643688,
+          "sha256": "57bee4036b6addb0871cd25bf5b645a0f92e10161a7c3b4e4c39b5944f2283df",
+          "triangles": 13180
+        },
+        {
+          "until_m": 20000,
+          "file": "parc-55-hilton-hotel-3.glb",
+          "bytes": 144296,
+          "sha256": "f8364fe3c8b7161e6a63a359f15587932ee87be3fd77ba34a4306a91644a4ae6",
+          "triangles": 2620
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -2.03,
+          0.0,
+          -55.368
+        ],
+        [
+          83.888,
+          109.44,
+          0.054
+        ]
+      ]
+    },
+    {
+      "name": "federal-reserve-bank-building",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "federal-reserve-bank-building-0.glb",
+          "bytes": 17641744,
+          "sha256": "b1140b0acebfe78d351c1dfbb67b2f6d20df934cc0a8881afcddd823e46be07e",
+          "triangles": 245036
+        },
+        {
+          "until_m": 200,
+          "file": "federal-reserve-bank-building-1.glb",
+          "bytes": 3214416,
+          "sha256": "9a76ac0984e14c174ef2fc48c162f697cb62213e7b1ce04e30afeff6faa7db9c",
+          "triangles": 42944
+        },
+        {
+          "until_m": 700,
+          "file": "federal-reserve-bank-building-2.glb",
+          "bytes": 427796,
+          "sha256": "93f26059a9a12febd6823ebf2c9b3ac0515af416154bfea9fb665fa8c74027bb",
+          "triangles": 7660
+        },
+        {
+          "until_m": 20000,
+          "file": "federal-reserve-bank-building-3.glb",
+          "bytes": 111676,
+          "sha256": "868ee5783cba89f66e655297109ee51677420c98876c47cccfeb56d628ffe305",
+          "triangles": 2076
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.83,
+          0.0,
+          -73.712
+        ],
+        [
+          38.11,
+          50.909,
+          5.428
+        ]
+      ]
+    },
+    {
+      "name": "hilton-san-francisco-financial-district",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "hilton-san-francisco-financial-district-0.glb",
+          "bytes": 16425620,
+          "sha256": "245cfc347b9b932aff95867d51b69f54a699f364efd27b27a0b3b4eee9704463",
+          "triangles": 217120
+        },
+        {
+          "until_m": 200,
+          "file": "hilton-san-francisco-financial-district-1.glb",
+          "bytes": 3923264,
+          "sha256": "16263f5d0ecb35737ad50418e6fead7aef8293b1f085d285d71d7e6d459391eb",
+          "triangles": 49256
+        },
+        {
+          "until_m": 700,
+          "file": "hilton-san-francisco-financial-district-2.glb",
+          "bytes": 463012,
+          "sha256": "de4d732e942c2336b27750b875d70971b2bcca32cbbd729bb81ec9d21d4f22db",
+          "triangles": 7700
+        },
+        {
+          "until_m": 20000,
+          "file": "hilton-san-francisco-financial-district-3.glb",
+          "bytes": 97164,
+          "sha256": "8c7a604c4b8e06c48ef31538c86e1738058b02c077dd00d4e7421c42fe462f18",
+          "triangles": 1680
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -16.813,
+          0.0,
+          -77.872
+        ],
+        [
+          22.64,
+          94.863,
+          0.151
+        ]
+      ]
+    },
+    {
+      "name": "carmel-fallon-building",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "carmel-fallon-building-0.glb",
+          "bytes": 13865952,
+          "sha256": "8fda8c6a4e03ed8a939732c5a1779322ace89050969711298c375c4f012ff0ba",
+          "triangles": 191104
+        },
+        {
+          "until_m": 200,
+          "file": "carmel-fallon-building-1.glb",
+          "bytes": 3016696,
+          "sha256": "8ccaa1ff8ef034cd010275cf738520e6c2cd80a8177950767bdf014d18b5ba42",
+          "triangles": 42660
+        },
+        {
+          "until_m": 700,
+          "file": "carmel-fallon-building-2.glb",
+          "bytes": 444428,
+          "sha256": "fd9fdbbb0d78195747bdfff59c61fafbc742cae48c70b3605120f7e33b33fa2a",
+          "triangles": 7928
+        },
+        {
+          "until_m": 20000,
+          "file": "carmel-fallon-building-3.glb",
+          "bytes": 140548,
+          "sha256": "7724b802b9405ce3cee133b9f3e114a89e1503b45120ab379cf53cba2c877134",
+          "triangles": 2416
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.966,
+          0.0,
+          -28.596
+        ],
+        [
+          33.497,
+          32.87,
+          2.406
+        ]
+      ]
+    },
+    {
+      "name": "jasper",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "jasper-0.glb",
+          "bytes": 10258292,
+          "sha256": "c323e238db00ff565f70f7d3807fa4d737fa8b2afa334c230a01a374c639ef6e",
+          "triangles": 143202
+        },
+        {
+          "until_m": 200,
+          "file": "jasper-1.glb",
+          "bytes": 3265576,
+          "sha256": "9830e883ecd827d93922f93ec25cbf437d28d2a2cbd3fb914b5917ce8f26eba9",
+          "triangles": 47690
+        },
+        {
+          "until_m": 700,
+          "file": "jasper-2.glb",
+          "bytes": 488968,
+          "sha256": "92c785b93b775af35894e9a50c7fe2f21fcfa2c41a8a2c90bae30dbe9e091334",
+          "triangles": 8424
+        },
+        {
+          "until_m": 20000,
+          "file": "jasper-3.glb",
+          "bytes": 137568,
+          "sha256": "6227b66cbc63b595bbf168b6a4480bffc2aacdf1fbb8decf5ce1d596464633e3",
+          "triangles": 2360
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.129,
+          0.0,
+          -30.658
+        ],
+        [
+          45.303,
+          134.975,
+          0.132
+        ]
+      ]
+    },
+    {
+      "name": "399-fremont-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "399-fremont-street-0.glb",
+          "bytes": 11178136,
+          "sha256": "337ed71294c725301c631d193969a0e969e407520e5cd2c19d0824facda6c23c",
+          "triangles": 177296
+        },
+        {
+          "until_m": 200,
+          "file": "399-fremont-street-1.glb",
+          "bytes": 3027944,
+          "sha256": "58d0e7dcd19c296aaea62df4d3211c7c766b7cc3d04b25c916c1a037bd8df5dd",
+          "triangles": 46770
+        },
+        {
+          "until_m": 700,
+          "file": "399-fremont-street-2.glb",
+          "bytes": 514012,
+          "sha256": "4d278b0be13ec54e97edd7d1a49647739153fb0dcf54cb7cb6e828f269e23c1a",
+          "triangles": 8576
+        },
+        {
+          "until_m": 20000,
+          "file": "399-fremont-street-3.glb",
+          "bytes": 161924,
+          "sha256": "80d69100d1ba25bcb6cb95bc25daaa70b56aa644e587624f3b4c60aea481e070",
+          "triangles": 2550
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.084,
+          0.0,
+          -40.875
+        ],
+        [
+          83.236,
+          137.134,
+          1.29
+        ]
+      ]
+    },
+    {
+      "name": "japan-center-san-francisco",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "japan-center-san-francisco-0.glb",
+          "bytes": 11687160,
+          "sha256": "137c183510dc05b74d07214859407bf7f901f602c4f8ae67800a2f4ac7f60220",
+          "triangles": 155300
+        },
+        {
+          "until_m": 200,
+          "file": "japan-center-san-francisco-1.glb",
+          "bytes": 3608388,
+          "sha256": "30c88c03704e59ef8210bb3c205975988adab9ed69b5a5878a24046f9a92cc37",
+          "triangles": 46052
+        },
+        {
+          "until_m": 700,
+          "file": "japan-center-san-francisco-2.glb",
+          "bytes": 386536,
+          "sha256": "f38591ae1a9af2b6508056ba42370355a363023ab9e3f54b5e3edefab5dede14",
+          "triangles": 6136
+        },
+        {
+          "until_m": 20000,
+          "file": "japan-center-san-francisco-3.glb",
+          "bytes": 143572,
+          "sha256": "cd94f3310d5fb534c58114fe763b22470cb67f59e92ad1cde4e5459e7ee193f5",
+          "triangles": 2160
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.708,
+          0.0,
+          -96.472
+        ],
+        [
+          57.37,
+          14.135,
+          1.218
+        ]
+      ]
+    },
+    {
+      "name": "201-folsom-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "201-folsom-street-0.glb",
+          "bytes": 16836232,
+          "sha256": "bdc962b9f262d653aac750c2a7bbaea0bb6cd300550c6a3f85c601967015ed88",
+          "triangles": 249704
+        },
+        {
+          "until_m": 200,
+          "file": "201-folsom-street-1.glb",
+          "bytes": 3313280,
+          "sha256": "bd84ece7abcb290a8d1e1ed7f16817cb66b393116efaae5c48cb609fdefe5026",
+          "triangles": 50640
+        },
+        {
+          "until_m": 700,
+          "file": "201-folsom-street-2.glb",
+          "bytes": 543296,
+          "sha256": "edc90b417fd4d97d147998e44968113ef4a6f35f126012e97dc425bc754c2afe",
+          "triangles": 9288
+        },
+        {
+          "until_m": 20000,
+          "file": "201-folsom-street-3.glb",
+          "bytes": 76248,
+          "sha256": "0669732acf7bd317b761405562ec631ef3f2e537a3113be61321bfed49c94114",
+          "triangles": 1340
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -49.23,
+          0.0,
+          -103.353
+        ],
+        [
+          57.955,
+          125.71,
+          -0.343
+        ]
+      ]
+    },
+    {
+      "name": "one-market-plaza",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "one-market-plaza-0.glb",
+          "bytes": 10480448,
+          "sha256": "3dbcf20e10d95ae6f2aab27447c40307be66e3af9a1ef421126cc2baa34d7ead",
+          "triangles": 158508
+        },
+        {
+          "until_m": 200,
+          "file": "one-market-plaza-1.glb",
+          "bytes": 3595276,
+          "sha256": "da4882efe8ea91e8489a20bc41230b2d7126cc37563f5d9a91ca1962323ccdb2",
+          "triangles": 49428
+        },
+        {
+          "until_m": 700,
+          "file": "one-market-plaza-2.glb",
+          "bytes": 385284,
+          "sha256": "4728d3556d42721c5181996e9c8ff847a614df408604141b2695f736b9394e56",
+          "triangles": 7704
+        },
+        {
+          "until_m": 20000,
+          "file": "one-market-plaza-3.glb",
+          "bytes": 152720,
+          "sha256": "2a47d48dc985991930fc80311f510cebf902b268c9600b24a35bc53a5b02ed9e",
+          "triangles": 2512
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.054,
+          0.0,
+          -83.662
+        ],
+        [
+          94.56,
+          175.0,
+          1.412
+        ]
+      ]
+    },
+    {
+      "name": "audiffred-building",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "audiffred-building-0.glb",
+          "bytes": 15891272,
+          "sha256": "357c9b086ed29715cd6551cd96c22b5a93def671fc47afb418caab025f482fca",
+          "triangles": 220900
+        },
+        {
+          "until_m": 200,
+          "file": "audiffred-building-1.glb",
+          "bytes": 3299472,
+          "sha256": "7ac855973e582136ee95567d729873e3ac70d59824611bd47e30f05d7e8ca750",
+          "triangles": 44348
+        },
+        {
+          "until_m": 700,
+          "file": "audiffred-building-2.glb",
+          "bytes": 485624,
+          "sha256": "518b0742d26af8adefe402aeeecd650c248e499b70e3245d7d1f10f8c3642d43",
+          "triangles": 8132
+        },
+        {
+          "until_m": 20000,
+          "file": "audiffred-building-3.glb",
+          "bytes": 110960,
+          "sha256": "44f5783e69781154f7c45a1b31b5d9696a17f8507ce722e716b005941099437d",
+          "triangles": 1756
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.412,
+          0.0,
+          -42.314
+        ],
+        [
+          14.338,
+          19.224,
+          1.173
+        ]
+      ]
+    },
+    {
+      "name": "sf-masonic-auditorium",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "sf-masonic-auditorium-0.glb",
+          "bytes": 13033912,
+          "sha256": "a3b1c0ce40da269a9e5474dd9c032084d6c2ccd7714e6cc7f9f8d8879afd553a",
+          "triangles": 177408
+        },
+        {
+          "until_m": 200,
+          "file": "sf-masonic-auditorium-1.glb",
+          "bytes": 3618984,
+          "sha256": "71184c2b10f5c95052265f3b86b594674182ba622867c3129a60ebb2d793877d",
+          "triangles": 49492
+        },
+        {
+          "until_m": 700,
+          "file": "sf-masonic-auditorium-2.glb",
+          "bytes": 353444,
+          "sha256": "b29f604c2bf1b360adbffa6cf90245d3cd4dc3c73719d67f4ab7c1ffd35fa47c",
+          "triangles": 5756
+        },
+        {
+          "until_m": 20000,
+          "file": "sf-masonic-auditorium-3.glb",
+          "bytes": 114936,
+          "sha256": "f797493a56fced3f3a244651d54b5b9af986c88771cf5bbe9343b31d23de6196",
+          "triangles": 1804
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -19.24,
+          0.0,
+          -85.92
+        ],
+        [
+          46.72,
+          51.137,
+          0.206
+        ]
+      ]
+    },
+    {
+      "name": "united-states-customhouse",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "united-states-customhouse-0.glb",
+          "bytes": 17438220,
+          "sha256": "bf554b78a9587807d6589802bd97219f33dfe279bbf5c06c8e1517cfc9381022",
+          "triangles": 243194
+        },
+        {
+          "until_m": 200,
+          "file": "united-states-customhouse-1.glb",
+          "bytes": 3412852,
+          "sha256": "01296ef8d1e7c767c98b6c8386f86b8b32d7f74ede0af5f9a425198c76dc04da",
+          "triangles": 47330
+        },
+        {
+          "until_m": 700,
+          "file": "united-states-customhouse-2.glb",
+          "bytes": 537572,
+          "sha256": "ee234bee99d7cf294e99cb125a434b2f2fa192b8d877c0e9aebdf7d83e81b15a",
+          "triangles": 8916
+        },
+        {
+          "until_m": 20000,
+          "file": "united-states-customhouse-3.glb",
+          "bytes": 120724,
+          "sha256": "8eb98426718d48c44ad79aca6f31976bdd44f6e1677f79ed105e95449dff4fef",
+          "triangles": 1632
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -2.308,
+          0.0,
+          -36.167
+        ],
+        [
+          81.847,
+          31.957,
+          0.91
+        ]
+      ]
+    },
+    {
+      "name": "san-francisco-mint",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "san-francisco-mint-0.glb",
+          "bytes": 3132780,
+          "sha256": "1af0f3030daf91f170d19d1011df5a6975e1ee5203dd64efcad7c62f80cc275a",
+          "triangles": 35191
+        },
+        {
+          "until_m": 200,
+          "file": "san-francisco-mint-1.glb",
+          "bytes": 2364004,
+          "sha256": "409e5a479d25e069a059e9752cc5c6b5dd2cb3702fa76b062914fc7c0f4e2060",
+          "triangles": 27610
+        },
+        {
+          "until_m": 700,
+          "file": "san-francisco-mint-2.glb",
+          "bytes": 533688,
+          "sha256": "8e84efad2e349787e9d769c96fabbf8e637c49404bc4d6b4901d8585c3c6336e",
+          "triangles": 7934
+        },
+        {
+          "until_m": 20000,
+          "file": "san-francisco-mint-3.glb",
+          "bytes": 125144,
+          "sha256": "96d40aa79669fe25e34d6a4258866d46ba6d0eca16d28e538faac5c69e799959",
+          "triangles": 1902
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.363,
+          0.0,
+          -63.72
+        ],
+        [
+          57.073,
+          27.217,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "name": "the-regency-center",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "the-regency-center-0.glb",
+          "bytes": 15974064,
+          "sha256": "3688d5c1b66f034977bbcb3e03c2466426a7d32f21af8b4b0e5315dca6d62a38",
+          "triangles": 218454
+        },
+        {
+          "until_m": 200,
+          "file": "the-regency-center-1.glb",
+          "bytes": 3087840,
+          "sha256": "1ff7376b4e12b150688e1e31bc5451b11f331130b4b59ff7e6e6761ef71fd716",
+          "triangles": 42344
+        },
+        {
+          "until_m": 700,
+          "file": "the-regency-center-2.glb",
+          "bytes": 429032,
+          "sha256": "14f5adcb0704f0455aef5c599a990671334c1cf0b18d0c17ecd3e10dd5130bba",
+          "triangles": 7112
+        },
+        {
+          "until_m": 20000,
+          "file": "the-regency-center-3.glb",
+          "bytes": 119720,
+          "sha256": "0f3c25023fdbe7dfb652bf2c37b7d443b45fbed6767e7f8130b9ebb9bc76e911",
+          "triangles": 1864
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.324,
+          0.0,
+          -37.115
+        ],
+        [
+          40.298,
+          39.364,
+          2.608
+        ]
+      ]
+    },
+    {
+      "name": "palace-hotel",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "palace-hotel-0.glb",
+          "bytes": 6653992,
+          "sha256": "83380b7ea4a56d8e05398c4c40b8139d62126317584c27907f91e56885159086",
+          "triangles": 89968
+        },
+        {
+          "until_m": 200,
+          "file": "palace-hotel-1.glb",
+          "bytes": 3791792,
+          "sha256": "a9ad78201eaf7fc626e96308c0f662f245ad0abd05485288c1f70d6d6877f0f7",
+          "triangles": 50092
+        },
+        {
+          "until_m": 700,
+          "file": "palace-hotel-2.glb",
+          "bytes": 472620,
+          "sha256": "06cce4deaffa9fad7bf2602e280dedfd3ab9405c1453053325ab2985836b5fde",
+          "triangles": 7545
+        },
+        {
+          "until_m": 20000,
+          "file": "palace-hotel-3.glb",
+          "bytes": 134024,
+          "sha256": "5d5f31baa1cb21698e3bcba09b71b217dc9478daded1f23b46aa8c60276de522",
+          "triangles": 2029
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.052,
+          0.0,
+          -80.248
+        ],
+        [
+          103.762,
+          47.659,
+          1.062
+        ]
+      ]
+    },
+    {
+      "name": "two-embarcadero-center",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "two-embarcadero-center-0.glb",
+          "bytes": 6320160,
+          "sha256": "8f3e86e61dc74995b9451e8120973d2b6053a3b7a2505d08d40bb0fa45c236e7",
+          "triangles": 86902
+        },
+        {
+          "until_m": 200,
+          "file": "two-embarcadero-center-1.glb",
+          "bytes": 3602264,
+          "sha256": "7b3bd9c4b382706276ccd55c34cc9bc711e1a3cd051766c886f16aa4b1593601",
+          "triangles": 50284
+        },
+        {
+          "until_m": 700,
+          "file": "two-embarcadero-center-2.glb",
+          "bytes": 460976,
+          "sha256": "6e2a77ed1c39c6472b28977627b6d47f6f36a15eaf9fd399fc94d6e29ca229a3",
+          "triangles": 7510
+        },
+        {
+          "until_m": 20000,
+          "file": "two-embarcadero-center-3.glb",
+          "bytes": 139064,
+          "sha256": "b598da7d85c8955cde55bf16738c34db6ef86c9cb58582487b26011ba5145c6d",
+          "triangles": 2168
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -6.715,
+          0.0,
+          -80.53
+        ],
+        [
+          28.5,
+          128.431,
+          1.44
+        ]
+      ]
+    },
+    {
+      "name": "mission-san-francisco-de-asis-w256442760",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "mission-san-francisco-de-asis-w256442760-0.glb",
+          "bytes": 3636104,
+          "sha256": "abc8b57832cbd5502a017c4e525606466d6e4172fce9a2e01520323ba3695d56",
+          "triangles": 33437
+        },
+        {
+          "until_m": 200,
+          "file": "mission-san-francisco-de-asis-w256442760-1.glb",
+          "bytes": 2981636,
+          "sha256": "0c75ae94cdcd35349ee884c2a0dca3c05bf55ed657522ed719f9dec85dc942c6",
+          "triangles": 27329
+        },
+        {
+          "until_m": 700,
+          "file": "mission-san-francisco-de-asis-w256442760-2.glb",
+          "bytes": 661160,
+          "sha256": "773b959be7a32e68845a25fbce3f0d2f487a0e65d6d6ef06dd28743298298834",
+          "triangles": 7851
+        },
+        {
+          "until_m": 20000,
+          "file": "mission-san-francisco-de-asis-w256442760-3.glb",
+          "bytes": 187860,
+          "sha256": "2160dcec9b51ff33590e3e6eac84ee9c5f729dcb2b6961ebb629dd89925a8354",
+          "triangles": 2149
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -12.673,
+          0.0,
+          -63.989
+        ],
+        [
+          21.945,
+          39.8,
+          0.079
+        ]
+      ]
+    },
+    {
+      "name": "contemporary-jewish-museum",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "contemporary-jewish-museum-0.glb",
+          "bytes": 3054092,
+          "sha256": "e0d5ab16ba98c83e9dd8a0e94231e0fedbeb3b51f13653c64ee278faec6c7de0",
+          "triangles": 27392
+        },
+        {
+          "until_m": 200,
+          "file": "contemporary-jewish-museum-1.glb",
+          "bytes": 2300432,
+          "sha256": "8991ed8b6c211bbc269e2cdb12987444cd54a066c8d5a563f689db20bc8d9fe4",
+          "triangles": 19806
+        },
+        {
+          "until_m": 700,
+          "file": "contemporary-jewish-museum-2.glb",
+          "bytes": 529708,
+          "sha256": "891cdc977422e40bef27392fb4dfa4e2d11eb6baf5f4692ff222e98b73c8b963",
+          "triangles": 6155
+        },
+        {
+          "until_m": 20000,
+          "file": "contemporary-jewish-museum-3.glb",
+          "bytes": 101316,
+          "sha256": "c902f046ffa0c5e8f0dea05eea2ed8e0473601a4437fa75ce58cd17bd6109902",
+          "triangles": 989
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -10.496,
+          0.0,
+          -84.316
+        ],
+        [
+          27.311,
+          24.953,
+          2.129
+        ]
+      ]
+    },
+    {
+      "name": "mission-high-school",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "mission-high-school-0.glb",
+          "bytes": 6522288,
+          "sha256": "6d747b4ad03e7f6ad5c878266bcbb604b8d555d549576b7e87f9c5ff31c388cf",
+          "triangles": 89484
+        },
+        {
+          "until_m": 200,
+          "file": "mission-high-school-1.glb",
+          "bytes": 3750068,
+          "sha256": "6ecf685170d9fe9162a474d9c0e25387bfccb1bae6c59e422b8dfdc4400795ed",
+          "triangles": 49736
+        },
+        {
+          "until_m": 700,
+          "file": "mission-high-school-2.glb",
+          "bytes": 474140,
+          "sha256": "d6e723c09fe9621b10da9bbcce5062ee583543cf11afd345997a996572df2bb3",
+          "triangles": 7874
+        },
+        {
+          "until_m": 20000,
+          "file": "mission-high-school-3.glb",
+          "bytes": 129072,
+          "sha256": "f0a666d928651f7845990fc1f6e73885d22cbe87e2c68c7c76284b144def06d5",
+          "triangles": 2000
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.392,
+          0.0,
+          -171.457
+        ],
+        [
+          72.034,
+          49.89,
+          0.529
+        ]
+      ]
+    },
+    {
+      "name": "pacific-exchange",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "pacific-exchange-0.glb",
+          "bytes": 7887840,
+          "sha256": "cde2c5301a8211f6bec9ddcd99cb85f08d0c3a00e98a386867801d693278d1cb",
+          "triangles": 88104
+        },
+        {
+          "until_m": 200,
+          "file": "pacific-exchange-1.glb",
+          "bytes": 4377700,
+          "sha256": "7faca777d8eeb5275fdab054544e71edb55ed1156c3f3a6014abd3ec068f0b25",
+          "triangles": 49556
+        },
+        {
+          "until_m": 700,
+          "file": "pacific-exchange-2.glb",
+          "bytes": 576036,
+          "sha256": "c7776f7097098b84d7274f75d38325ba4fc52cd03846857593a8a7effc19773f",
+          "triangles": 8248
+        },
+        {
+          "until_m": 20000,
+          "file": "pacific-exchange-3.glb",
+          "bytes": 137384,
+          "sha256": "2fab4ca54a4ebcd060bfa41ecdfcc58d86602918fc1e1c9601df48a1c9a9535f",
+          "triangles": 1904
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -3.954,
+          0.0,
+          -41.577
+        ],
+        [
+          25.5,
+          20.091,
+          0.52
+        ]
+      ]
+    },
+    {
+      "name": "russ-building",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "russ-building-0.glb",
+          "bytes": 6238784,
+          "sha256": "089ebbcdce827a0a4d207309e0be71b8a6a42b60c303d0c89c496bf344ec7dc1",
+          "triangles": 89852
+        },
+        {
+          "until_m": 200,
+          "file": "russ-building-1.glb",
+          "bytes": 3640764,
+          "sha256": "46829cf4b105b0a97e4d084559532415a5e1063c5e3e75bbda0cff616053f8dd",
+          "triangles": 48995
+        },
+        {
+          "until_m": 700,
+          "file": "russ-building-2.glb",
+          "bytes": 479612,
+          "sha256": "78650209a6df3fb9a54ac41c1dcd6dc836e74056021f53b776f0c8e1a0e3342d",
+          "triangles": 7946
+        },
+        {
+          "until_m": 20000,
+          "file": "russ-building-3.glb",
+          "bytes": 120476,
+          "sha256": "983dc49a612a10af87fb3cadce4112e49c10433adc32ab62fc5178e6d05e5d1e",
+          "triangles": 1995
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.054,
+          0.0,
+          -46.907
+        ],
+        [
+          83.934,
+          135.6,
+          0.287
+        ]
+      ]
+    },
+    {
+      "name": "706-mission-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "706-mission-street-0.glb",
+          "bytes": 9954884,
+          "sha256": "a8734fda212614abb190d6c7f60f78e56a20d77a42d6cdee1053dafdd41721e1",
+          "triangles": 139264
+        },
+        {
+          "until_m": 200,
+          "file": "706-mission-street-1.glb",
+          "bytes": 2766304,
+          "sha256": "73cc983912347ddc38721df283414833955da0cea05382229c80999f3ccdb0f5",
+          "triangles": 36504
+        },
+        {
+          "until_m": 700,
+          "file": "706-mission-street-2.glb",
+          "bytes": 369008,
+          "sha256": "ecba4c120214aee1b26bf7c8c8d27f876f02975224bd48382740ef7b9a40d587",
+          "triangles": 6196
+        },
+        {
+          "until_m": 20000,
+          "file": "706-mission-street-3.glb",
+          "bytes": 127980,
+          "sha256": "56b8f28450b6c9ae261f8ce69b32375da5f13be47752bfef7a8a7a40395e8905",
+          "triangles": 2048
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.09,
+          0.0,
+          -35.692
+        ],
+        [
+          27.085,
+          50.709,
+          0.15
+        ]
+      ]
+    },
+    {
+      "name": "mission-san-francisco-de-asis-w256442765",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "mission-san-francisco-de-asis-w256442765-0.glb",
+          "bytes": 3001744,
+          "sha256": "71cbc808ee523abde89bff790d1dd37910acfb52d7e18eb37d5771b8a1b07896",
+          "triangles": 31003
+        },
+        {
+          "until_m": 200,
+          "file": "mission-san-francisco-de-asis-w256442765-1.glb",
+          "bytes": 2464628,
+          "sha256": "414566cfbd66335645b0cf2b3dea54df6d347ef0a9099d795f18fa7a0aae39ee",
+          "triangles": 25088
+        },
+        {
+          "until_m": 700,
+          "file": "mission-san-francisco-de-asis-w256442765-2.glb",
+          "bytes": 458716,
+          "sha256": "d20fa1dc1650d6075ce33e02e5261e7b79b71e722f23c6189d21926f574de8a3",
+          "triangles": 6218
+        },
+        {
+          "until_m": 20000,
+          "file": "mission-san-francisco-de-asis-w256442765-3.glb",
+          "bytes": 87724,
+          "sha256": "3c32c24532f3ed0a951640e1192945a67d5f2ca77dae89f3f9d9d1d50a6ed597",
+          "triangles": 1306
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.463,
+          0.0,
+          -46.077
+        ],
+        [
+          17.54,
+          15.08,
+          0.54
+        ]
+      ]
+    },
+    {
+      "name": "ucsf-health-st-marys-hospital",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "ucsf-health-st-marys-hospital-0.glb",
+          "bytes": 6551716,
+          "sha256": "9b24a095d69a585898fe62e0a5a1730efe879dba00b911739d168df46e95db7b",
+          "triangles": 89848
+        },
+        {
+          "until_m": 200,
+          "file": "ucsf-health-st-marys-hospital-1.glb",
+          "bytes": 3521596,
+          "sha256": "f9894ac2dff1092bcd82da23af32e8ecfa1774efe06cecd3d93358cd4e60651d",
+          "triangles": 49024
+        },
+        {
+          "until_m": 700,
+          "file": "ucsf-health-st-marys-hospital-2.glb",
+          "bytes": 481804,
+          "sha256": "c94eb262121b9dbb0d94302e6002de6cc5def79b24150fd36e9a35e631fcb7e9",
+          "triangles": 7990
+        },
+        {
+          "until_m": 20000,
+          "file": "ucsf-health-st-marys-hospital-3.glb",
+          "bytes": 131056,
+          "sha256": "00e1fcb7c544c2995d34d0b131b9ad21126ac681da03b5fc94b392d1cb29c667",
+          "triangles": 2008
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.83,
+          0.0,
+          -121.332
+        ],
+        [
+          85.152,
+          53.114,
+          4.921
+        ]
+      ]
+    },
+    {
+      "name": "fairmont-san-francisco",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "fairmont-san-francisco-0.glb",
+          "bytes": 3522984,
+          "sha256": "5b863f55be23b68ed2c2dc3193a7e07e0282cb518c0fc9c64dcad395cb918e76",
+          "triangles": 37814
+        },
+        {
+          "until_m": 200,
+          "file": "fairmont-san-francisco-1.glb",
+          "bytes": 2827080,
+          "sha256": "e2c49021d104e56d0408e4dfede7b9b07248092e777ce3e00ebf6e75d321c7c6",
+          "triangles": 29858
+        },
+        {
+          "until_m": 700,
+          "file": "fairmont-san-francisco-2.glb",
+          "bytes": 550148,
+          "sha256": "edf6232db380430bd6fe294c64d997a584fb6b14cc8fb13c0ab83e70ac2f9e5f",
+          "triangles": 8296
+        },
+        {
+          "until_m": 20000,
+          "file": "fairmont-san-francisco-3.glb",
+          "bytes": 144292,
+          "sha256": "a20208eceb4e5794d6d0be05e8ea4f35363d8720d92100334aad9b29a0e133af",
+          "triangles": 2042
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -31.32,
+          0.0,
+          -118.86
+        ],
+        [
+          55.237,
+          99.059,
+          1.407
+        ]
+      ]
+    },
+    {
+      "name": "saint-ignatius-church",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "saint-ignatius-church-0.glb",
+          "bytes": 6397324,
+          "sha256": "d7fef10b4c1f069be7e799d69874267202b760b6f32e97bcea5899c5500090d2",
+          "triangles": 82778
+        },
+        {
+          "until_m": 200,
+          "file": "saint-ignatius-church-1.glb",
+          "bytes": 3539144,
+          "sha256": "69c5505b98479eb383fb8fdae4db6abc9553c4fc4ff905421e7e36f5562e0fb9",
+          "triangles": 43916
+        },
+        {
+          "until_m": 700,
+          "file": "saint-ignatius-church-2.glb",
+          "bytes": 481872,
+          "sha256": "fc8dbf000494d4ad2e2a62c7327ed29d559a7dbb972ca6679dd87cd6e63f893c",
+          "triangles": 8273
+        },
+        {
+          "until_m": 20000,
+          "file": "saint-ignatius-church-3.glb",
+          "bytes": 141484,
+          "sha256": "a110ed6465f8c24d65c6dd15b1f598821320e62de2d93986a2606e5af4d98920",
+          "triangles": 2166
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -13.329,
+          0.0,
+          -52.367
+        ],
+        [
+          72.614,
+          68.6,
+          5.16
+        ]
+      ]
+    },
+    {
+      "name": "650-california-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "650-california-street-0.glb",
+          "bytes": 2939848,
+          "sha256": "5278cd6046d897a3c33f32e0c3240950d977ea06c659f6cdb3ab4d6d98106306",
+          "triangles": 37560
+        },
+        {
+          "until_m": 200,
+          "file": "650-california-street-1.glb",
+          "bytes": 2545856,
+          "sha256": "2a43f1709b33a20cf4f9b2b5a8ee73f7bce9f1bc17dfb5553f26dd95e8b5da61",
+          "triangles": 33084
+        },
+        {
+          "until_m": 700,
+          "file": "650-california-street-2.glb",
+          "bytes": 418516,
+          "sha256": "4d2f5e1f11d7d21fbfc3b66029dcc8020e43d494a339d8539dc6881f386eb53e",
+          "triangles": 6344
+        },
+        {
+          "until_m": 20000,
+          "file": "650-california-street-3.glb",
+          "bytes": 163948,
+          "sha256": "98acd20b0bdecb0323d8944a183794d7695fbf548483cecaeed331a3d50625a1",
+          "triangles": 2172
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.338,
+          0.0,
+          -38.522
+        ],
+        [
+          42.695,
+          152.626,
+          -0.098
+        ]
+      ]
+    },
+    {
+      "name": "the-summit",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "the-summit-0.glb",
+          "bytes": 12883548,
+          "sha256": "01a7784b496ae9b8b5405fe21c88ad0718adc147c488608a4e112dc40c911ef6",
+          "triangles": 195648
+        },
+        {
+          "until_m": 200,
+          "file": "the-summit-1.glb",
+          "bytes": 2990968,
+          "sha256": "a4d813335fd9fb4eae28cbeb26f7e15ae3fd934a22bb87031e507c9c185f556a",
+          "triangles": 44010
+        },
+        {
+          "until_m": 700,
+          "file": "the-summit-2.glb",
+          "bytes": 442324,
+          "sha256": "1d8c21e04d9970b018ce0c8611e0351fb07a2f0954a778cc30f00c8c5dd20401",
+          "triangles": 7588
+        },
+        {
+          "until_m": 20000,
+          "file": "the-summit-3.glb",
+          "bytes": 145340,
+          "sha256": "8dec55c2f5b9d08604afcd7e7b325503fd1d0d826651dd6c14fcdc85d7cd67e5",
+          "triangles": 2280
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -6.724,
+          0.0,
+          -31.972
+        ],
+        [
+          37.735,
+          97.339,
+          0.092
+        ]
+      ]
+    },
+    {
+      "name": "san-francisco-marriott-marquis",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "san-francisco-marriott-marquis-0.glb",
+          "bytes": 2477748,
+          "sha256": "4dec163ae47865e1c260b5db9fd7b1876541bc0a65a775f5425efcb26aaf4354",
+          "triangles": 29739
+        },
+        {
+          "until_m": 200,
+          "file": "san-francisco-marriott-marquis-1.glb",
+          "bytes": 1909336,
+          "sha256": "1202056274c972ef8380052092ca384d39759f71ab294fd663df3f658fd25a55",
+          "triangles": 22887
+        },
+        {
+          "until_m": 700,
+          "file": "san-francisco-marriott-marquis-2.glb",
+          "bytes": 490356,
+          "sha256": "f0530bc99bdd49bf7bc8ef158b61ebe5873fabea7b337544ff8bcf4bcdbf1df3",
+          "triangles": 7973
+        },
+        {
+          "until_m": 20000,
+          "file": "san-francisco-marriott-marquis-3.glb",
+          "bytes": 158136,
+          "sha256": "cf9058dba8c37471ecb12ac3226891af4a43ff5a64b4e77fa8e4d60469b1ea0d",
+          "triangles": 2490
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.94,
+          0.0,
+          -32.896
+        ],
+        [
+          161.547,
+          136.0,
+          44.295
+        ]
+      ]
+    },
+    {
+      "name": "the-canyon",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "the-canyon-0.glb",
+          "bytes": 17938376,
+          "sha256": "27e975a86e88ae0e64dad45423a3262cbcdbee7e8c5f3de200e24be901ae3320",
+          "triangles": 246056
+        },
+        {
+          "until_m": 200,
+          "file": "the-canyon-1.glb",
+          "bytes": 3576400,
+          "sha256": "d737b9f088d52402299490f399786371722be7d34952f79d78f54ce2d528b5b2",
+          "triangles": 48290
+        },
+        {
+          "until_m": 700,
+          "file": "the-canyon-2.glb",
+          "bytes": 448560,
+          "sha256": "7d880cd1fccee197c2205a0cf78b7fb87b07c237c8231cb352d35c528c278909",
+          "triangles": 7480
+        },
+        {
+          "until_m": 20000,
+          "file": "the-canyon-3.glb",
+          "bytes": 132800,
+          "sha256": "8e4a448238b691d923ec8d6f417126e4d2cfa78eb3a08824da3bbb35b7cd324c",
+          "triangles": 2316
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.432,
+          0.0,
+          -55.576
+        ],
+        [
+          77.63,
+          80.64,
+          0.17
+        ]
+      ]
+    },
+    {
+      "name": "333-bush-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "333-bush-street-0.glb",
+          "bytes": 2131260,
+          "sha256": "9be2bb6e9a6651d0dbb0d5d7ed949c26f670d2502dac697e1e1c6af0b6dc9fe3",
+          "triangles": 27659
+        },
+        {
+          "until_m": 200,
+          "file": "333-bush-street-1.glb",
+          "bytes": 1690016,
+          "sha256": "c8075a561bea75f67fb0c1f79ff0a637bd1c19d20ed8495ca386098c3540a33c",
+          "triangles": 22581
+        },
+        {
+          "until_m": 700,
+          "file": "333-bush-street-2.glb",
+          "bytes": 496904,
+          "sha256": "2ddc8bab9e64e0af50c1cff79bfa253a43de34c48558d54c388eb69d1ac247c5",
+          "triangles": 8435
+        },
+        {
+          "until_m": 20000,
+          "file": "333-bush-street-3.glb",
+          "bytes": 150940,
+          "sha256": "060873a3e5e18a2cc4fa7180e5242e80b06592d23961d66c78eee20bba90aac0",
+          "triangles": 2403
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.33,
+          0.0,
+          -47.412
+        ],
+        [
+          52.0,
+          155.14,
+          0.393
+        ]
+      ]
+    },
+    {
+      "name": "580-california-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "580-california-street-0.glb",
+          "bytes": 3004608,
+          "sha256": "5ce6532052f5c119e532c9f4550ed13dcc3b3c5e832658854280db5f8954add6",
+          "triangles": 32627
+        },
+        {
+          "until_m": 200,
+          "file": "580-california-street-1.glb",
+          "bytes": 2615744,
+          "sha256": "e7b2d8e55c7d17aad48a670bbb352033838cb26448ef7a3452594d87ccfba882",
+          "triangles": 28504
+        },
+        {
+          "until_m": 700,
+          "file": "580-california-street-2.glb",
+          "bytes": 501352,
+          "sha256": "7490ef65efe289ba9f2a66b416eb8e5d4161a2a90264b44942804a3197159125",
+          "triangles": 8098
+        },
+        {
+          "until_m": 20000,
+          "file": "580-california-street-3.glb",
+          "bytes": 133948,
+          "sha256": "49fe0df10f9ac887d0a803b794ab55318d956bd43658a298ab157791034210ec",
+          "triangles": 2026
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.79,
+          0.0,
+          -38.56
+        ],
+        [
+          39.904,
+          107.621,
+          0.79
+        ]
+      ]
+    },
+    {
+      "name": "notre-dame-des-victoires-san-francisco",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "notre-dame-des-victoires-san-francisco-0.glb",
+          "bytes": 6307676,
+          "sha256": "8ab6c56d03c80329191017aa0579cbafa526c6372e203ebc172679a4cff9deb8",
+          "triangles": 89664
+        },
+        {
+          "until_m": 200,
+          "file": "notre-dame-des-victoires-san-francisco-1.glb",
+          "bytes": 3737936,
+          "sha256": "7eb9dedafa19b89ac9af2c6103069d7259e89a5d581e0dda8208acf17594b177",
+          "triangles": 52044
+        },
+        {
+          "until_m": 700,
+          "file": "notre-dame-des-victoires-san-francisco-2.glb",
+          "bytes": 452412,
+          "sha256": "d4772ff984c5a02c2221ded0320339695d24a92429649b260b55c319cbd7b792",
+          "triangles": 7625
+        },
+        {
+          "until_m": 20000,
+          "file": "notre-dame-des-victoires-san-francisco-3.glb",
+          "bytes": 118376,
+          "sha256": "7063a76f086f190fed0a6e211f36f017d521e9ef3f16b792ab54112d8d124e14",
+          "triangles": 1901
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.692,
+          0.0,
+          -18.279
+        ],
+        [
+          43.037,
+          21.103,
+          0.369
+        ]
+      ]
+    },
+    {
+      "name": "macys-union-square",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "macys-union-square-0.glb",
+          "bytes": 16549760,
+          "sha256": "dc62a9e6698fdaf2eb9eda83f01d3cc255cca2a0ca1275dc04efbcc7f3e1d38d",
+          "triangles": 236632
+        },
+        {
+          "until_m": 200,
+          "file": "macys-union-square-1.glb",
+          "bytes": 3480080,
+          "sha256": "7a081505e7f21d65746619511feb29923a5809786a3efd62385431291adfe64d",
+          "triangles": 46616
+        },
+        {
+          "until_m": 700,
+          "file": "macys-union-square-2.glb",
+          "bytes": 567076,
+          "sha256": "53fe1bc2b3fffc03beb256bd42743783d2d68d3b408813c2ac572759cd769c9e",
+          "triangles": 9200
+        },
+        {
+          "until_m": 20000,
+          "file": "macys-union-square-3.glb",
+          "bytes": 194048,
+          "sha256": "49209d93aae41406595553ffbb61359ae0ac7aa71d137f9c83ceb3179165d6c5",
+          "triangles": 3036
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.673,
+          0.0,
+          -103.785
+        ],
+        [
+          84.55,
+          53.179,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "name": "central-tower",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "central-tower-0.glb",
+          "bytes": 5954184,
+          "sha256": "ce484b551e921b3b31599d133e2bf24c98d8b516a9a4d7ca2e9a705b73c95047",
+          "triangles": 78720
+        },
+        {
+          "until_m": 200,
+          "file": "central-tower-1.glb",
+          "bytes": 3935260,
+          "sha256": "bafebc30977604c159c8d3bc9542f4127f8cae583189309c9fefa9c7a6592a78",
+          "triangles": 50932
+        },
+        {
+          "until_m": 700,
+          "file": "central-tower-2.glb",
+          "bytes": 519108,
+          "sha256": "028e71e081ad6089914941c4c11bc625aac95bfb5c25d13a02c2fc10c2820aca",
+          "triangles": 8460
+        },
+        {
+          "until_m": 20000,
+          "file": "central-tower-3.glb",
+          "bytes": 136436,
+          "sha256": "1e87595a8d2fa962e264bc0c6c66863e2ed870f10dd33e071f6f35dae6e7fa6e",
+          "triangles": 2108
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.62,
+          0.0,
+          -25.649
+        ],
+        [
+          22.71,
+          94.173,
+          1.334
+        ]
+      ]
+    },
+    {
+      "name": "one-montgomery-tower",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "one-montgomery-tower-0.glb",
+          "bytes": 4628392,
+          "sha256": "bebcda059f7ad73aef192f82db52edce8d6518c87ecf0ab5f43cfaf793798261",
+          "triangles": 63269
+        },
+        {
+          "until_m": 200,
+          "file": "one-montgomery-tower-1.glb",
+          "bytes": 3608124,
+          "sha256": "7427a648fe6a5877c3b42a8023e541870e9912bd27de52f9ffe6e91b3de16023",
+          "triangles": 49861
+        },
+        {
+          "until_m": 700,
+          "file": "one-montgomery-tower-2.glb",
+          "bytes": 512268,
+          "sha256": "7ec3284f19c58cd895ecf21b0ecb24dd4b64bc0108da536cfcfd80d6e376d324",
+          "triangles": 8380
+        },
+        {
+          "until_m": 20000,
+          "file": "one-montgomery-tower-3.glb",
+          "bytes": 137520,
+          "sha256": "91f128c3a917bd9451fe827b9cdc8a54412a0c69ba405e9ce0ecfbaf632aa3e8",
+          "triangles": 2098
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -5.108,
+          0.0,
+          -55.306
+        ],
+        [
+          33.981,
+          158.348,
+          -0.907
+        ]
+      ]
+    },
+    {
+      "name": "old-san-francisco-mint",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "old-san-francisco-mint-0.glb",
+          "bytes": 14532604,
+          "sha256": "dca2f2b8f605851217c6f0a29e0aae8c11fe748d03dd1088a83b75b9de8d10e6",
+          "triangles": 195288
+        },
+        {
+          "until_m": 200,
+          "file": "old-san-francisco-mint-1.glb",
+          "bytes": 3375148,
+          "sha256": "c5f4174943b90c95250b9b137bb2fd6b247e8a4fa71d6b21a150b89385f90c1a",
+          "triangles": 46100
+        },
+        {
+          "until_m": 700,
+          "file": "old-san-francisco-mint-2.glb",
+          "bytes": 436320,
+          "sha256": "c9bf8f762d428cb3e60fc3f9eb325d932d9d37710d81694fe316af1e412411c5",
+          "triangles": 7240
+        },
+        {
+          "until_m": 20000,
+          "file": "old-san-francisco-mint-3.glb",
+          "bytes": 157996,
+          "sha256": "5e15e6debed3fcecfa0c20a64cff6b9a74eaf1253836c18d1923da156526bb7b",
+          "triangles": 2292
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.245,
+          0.0,
+          -52.76
+        ],
+        [
+          67.025,
+          33.41,
+          11.119
+        ]
+      ]
+    },
+    {
+      "name": "california-pacific-medical-center",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "california-pacific-medical-center-0.glb",
+          "bytes": 5504748,
+          "sha256": "539d3e70976c5f38f7fd49c519aeb56bb05c2682666a29109da1f68ea0816460",
+          "triangles": 78020
+        },
+        {
+          "until_m": 200,
+          "file": "california-pacific-medical-center-1.glb",
+          "bytes": 3607680,
+          "sha256": "7e416204afd0f07f79f6e26e1b3a423659a16d8050acd3f91b327abef2b16976",
+          "triangles": 49038
+        },
+        {
+          "until_m": 700,
+          "file": "california-pacific-medical-center-2.glb",
+          "bytes": 513260,
+          "sha256": "a7f5bfc17c9c8e5a5df4ac826d6ec8e7a8d7b11e275f0a5b346ed983e0d32bd3",
+          "triangles": 8434
+        },
+        {
+          "until_m": 20000,
+          "file": "california-pacific-medical-center-3.glb",
+          "bytes": 123292,
+          "sha256": "7e7b2c36d93653b2c9db82a255fefc173ba3aa80f1af0d33e85fc095a4e92aa4",
+          "triangles": 1944
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -83.531,
+          0.0,
+          -54.692
+        ],
+        [
+          20.515,
+          53.837,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "name": "yerba-buena-center-for-the-arts-w24563077",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "yerba-buena-center-for-the-arts-w24563077-0.glb",
+          "bytes": 2116828,
+          "sha256": "17317afa3b604b84a8f62bfad134fbda20a5f8be6b8634085868b00da969ee9c",
+          "triangles": 26123
+        },
+        {
+          "until_m": 200,
+          "file": "yerba-buena-center-for-the-arts-w24563077-1.glb",
+          "bytes": 1427420,
+          "sha256": "c600ac3da092892875739a095df4b2c6255bde93bb9b79270e8af8a374715c84",
+          "triangles": 16760
+        },
+        {
+          "until_m": 700,
+          "file": "yerba-buena-center-for-the-arts-w24563077-2.glb",
+          "bytes": 476064,
+          "sha256": "b635794c71b8b522a5604ebfae5a62dc6295609ded540f01e786fb5d05c83652",
+          "triangles": 7670
+        },
+        {
+          "until_m": 20000,
+          "file": "yerba-buena-center-for-the-arts-w24563077-3.glb",
+          "bytes": 134496,
+          "sha256": "c2c34eff6bf3e1784235c8300dee201a6000955fcf966e5e064610b1362a6404",
+          "triangles": 1946
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -9.633,
+          0.0,
+          -62.804
+        ],
+        [
+          49.995,
+          29.465,
+          3.128
+        ]
+      ]
+    },
+    {
+      "name": "the-huntington-hotel",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "the-huntington-hotel-0.glb",
+          "bytes": 6613020,
+          "sha256": "011dd2e41830d80dd27140b7923409fefd0326579610739396eb84257972d3ea",
+          "triangles": 89096
+        },
+        {
+          "until_m": 200,
+          "file": "the-huntington-hotel-1.glb",
+          "bytes": 3780656,
+          "sha256": "d72dee304ae3aad8d1dce842460d419313c83ebcc2ed9b5d0b75ecd8221c33a6",
+          "triangles": 50660
+        },
+        {
+          "until_m": 700,
+          "file": "the-huntington-hotel-2.glb",
+          "bytes": 471940,
+          "sha256": "68a36f95ae510e5816505a0c387b3482719c45881b302edcc8fac9dd5080291a",
+          "triangles": 7594
+        },
+        {
+          "until_m": 20000,
+          "file": "the-huntington-hotel-3.glb",
+          "bytes": 141656,
+          "sha256": "d369d2c6ad521042afc7b5eee3f80d6045abd4be4c531e96d9fa450b47372199",
+          "triangles": 2092
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.469,
+          0.0,
+          -43.356
+        ],
+        [
+          43.817,
+          63.919,
+          1.297
+        ]
+      ]
+    },
+    {
+      "name": "505-montgomery-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "505-montgomery-street-0.glb",
+          "bytes": 6653952,
+          "sha256": "fdb1058d4e8fdfea301c8d3316e175871712dfebd886e5d4800e2aeb0b50d0cc",
+          "triangles": 89480
+        },
+        {
+          "until_m": 200,
+          "file": "505-montgomery-street-1.glb",
+          "bytes": 3813640,
+          "sha256": "3098212967c7a450daef4a9e4b5c8fd738f0abb1a3ea2bf9bf253c9bd0e7b830",
+          "triangles": 50410
+        },
+        {
+          "until_m": 700,
+          "file": "505-montgomery-street-2.glb",
+          "bytes": 473472,
+          "sha256": "cc0314367584260c809546acac02e562b90a623339034683d3e6452d41c09a48",
+          "triangles": 7932
+        },
+        {
+          "until_m": 20000,
+          "file": "505-montgomery-street-3.glb",
+          "bytes": 137500,
+          "sha256": "29d499f4624cf97eb36611dbfd5d84b69fb13bfcda55c0626ae37fe24e81d273",
+          "triangles": 2190
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.497,
+          0.0,
+          -40.412
+        ],
+        [
+          37.037,
+          137.0,
+          0.165
+        ]
+      ]
+    },
+    {
+      "name": "mckesson-plaza",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "mckesson-plaza-0.glb",
+          "bytes": 5777432,
+          "sha256": "3741fe2ad5a7685579f5f8cf5a1e98f403ac683b8c161dd60ad4c944282d5970",
+          "triangles": 79668
+        },
+        {
+          "until_m": 200,
+          "file": "mckesson-plaza-1.glb",
+          "bytes": 3681308,
+          "sha256": "1cdef2eb0e58cf13a9e6678d74643b3deb785655cd9cb47f16a4b17743d99fcf",
+          "triangles": 49500
+        },
+        {
+          "until_m": 700,
+          "file": "mckesson-plaza-2.glb",
+          "bytes": 438260,
+          "sha256": "21d794d8f7db76390e1cf84119102497ae99a049cc9a469768b8c76d9b6b17b7",
+          "triangles": 7786
+        },
+        {
+          "until_m": 20000,
+          "file": "mckesson-plaza-3.glb",
+          "bytes": 133040,
+          "sha256": "f1d09137a55fc969a32fe7218349020ddf342e4d8554bdfd2271483e88f8b8f2",
+          "triangles": 2114
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -4.461,
+          0.0,
+          -39.003
+        ],
+        [
+          28.701,
+          165.064,
+          0.411
+        ]
+      ]
+    },
+    {
+      "name": "50-california-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "50-california-street-0.glb",
+          "bytes": 6227452,
+          "sha256": "8b7a2507fcf8c1bc0e79ab8b0b2d1ca8c762a432bfc30e97a1de8588df00c927",
+          "triangles": 85436
+        },
+        {
+          "until_m": 200,
+          "file": "50-california-street-1.glb",
+          "bytes": 3461124,
+          "sha256": "8b1d538dea6dad33de8ee760735c754e5d3ce4130f95114cd087364f495911bb",
+          "triangles": 47024
+        },
+        {
+          "until_m": 700,
+          "file": "50-california-street-2.glb",
+          "bytes": 365000,
+          "sha256": "f90397d933e462db4cdd44a9dea606ed21c8e03bb0f2441ea6678237b2c09942",
+          "triangles": 8042
+        },
+        {
+          "until_m": 20000,
+          "file": "50-california-street-3.glb",
+          "bytes": 120592,
+          "sha256": "d77caef6c51b85fc4d6acc98dc17b3ac00a5841d195265603b47207d59c809c8",
+          "triangles": 1984
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.11,
+          0.0,
+          -41.948
+        ],
+        [
+          61.25,
+          151.889,
+          0.11
+        ]
+      ]
+    },
+    {
+      "name": "pacific-gas-electric-building",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "pacific-gas-electric-building-0.glb",
+          "bytes": 4074216,
+          "sha256": "5c1401159a193987d175568d11c2c63b30f0ca884815c6095386913b76002763",
+          "triangles": 54810
+        },
+        {
+          "until_m": 200,
+          "file": "pacific-gas-electric-building-1.glb",
+          "bytes": 3601504,
+          "sha256": "19c1472c79f062b834b48137535abb5299ad6e813fed5be2140dd12deeda728d",
+          "triangles": 48608
+        },
+        {
+          "until_m": 700,
+          "file": "pacific-gas-electric-building-2.glb",
+          "bytes": 460144,
+          "sha256": "d5e655a015eacccafac4bddae6012a535d73a62a5e039f0a14718a35cfb0b945",
+          "triangles": 7902
+        },
+        {
+          "until_m": 20000,
+          "file": "pacific-gas-electric-building-3.glb",
+          "bytes": 120788,
+          "sha256": "9bba73b044157f9c36e79eb98e576665a06d66292eef8eb53d7e7a7e0dd0eed5",
+          "triangles": 1970
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -2.6,
+          0.0,
+          -59.37
+        ],
+        [
+          40.7,
+          156.291,
+          0.22
+        ]
+      ]
+    },
+    {
+      "name": "roxie-cinema",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "roxie-cinema-0.glb",
+          "bytes": 3077648,
+          "sha256": "a69b2d9d68ffdef4b10212018b99129fcdf1ba0aba695bd8f9987f83de8ec02c",
+          "triangles": 32452
+        },
+        {
+          "until_m": 200,
+          "file": "roxie-cinema-1.glb",
+          "bytes": 1969604,
+          "sha256": "0d9edee305a2859c5c5512f0805b8011dd493d018bc02c70567a78c955672c8e",
+          "triangles": 21441
+        },
+        {
+          "until_m": 700,
+          "file": "roxie-cinema-2.glb",
+          "bytes": 330392,
+          "sha256": "8b9cd2b25e0fb950422e088198319607437e1365c2f2ae0714c1b326135e55a2",
+          "triangles": 4742
+        },
+        {
+          "until_m": 20000,
+          "file": "roxie-cinema-3.glb",
+          "bytes": 139600,
+          "sha256": "eff5dec1640176f54321bb99fa4797f178e3c5900ebbc61bcbb75305fb664956",
+          "triangles": 1841
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.414,
+          0.0,
+          -8.862
+        ],
+        [
+          25.839,
+          15.197,
+          0.26
+        ]
+      ]
+    },
+    {
+      "name": "three-embarcadero-center",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "three-embarcadero-center-0.glb",
+          "bytes": 6191368,
+          "sha256": "41770cfcfde8596cc1bb088fb3cc368663e017f2db40ad7a2b82341fb6cc2e23",
+          "triangles": 87776
+        },
+        {
+          "until_m": 200,
+          "file": "three-embarcadero-center-1.glb",
+          "bytes": 3574720,
+          "sha256": "94e5438d4f2b53107bae52c388772e9e357fbe0dc01948720b90898ea97f2d58",
+          "triangles": 50572
+        },
+        {
+          "until_m": 700,
+          "file": "three-embarcadero-center-2.glb",
+          "bytes": 488016,
+          "sha256": "8fe6fe64baf5d6ab94a6343452d1118c37a8d9965a14b790de0541f61d7887cb",
+          "triangles": 7978
+        },
+        {
+          "until_m": 20000,
+          "file": "three-embarcadero-center-3.glb",
+          "bytes": 133772,
+          "sha256": "7be784b71480538a120a604b87a8fb802d1e6eff1562e6cec6f1ba1e16391ba6",
+          "triangles": 2180
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.394,
+          0.0,
+          -79.921
+        ],
+        [
+          34.854,
+          128.36,
+          1.865
+        ]
+      ]
+    },
+    {
+      "name": "first-market-tower",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "first-market-tower-0.glb",
+          "bytes": 5811684,
+          "sha256": "2e0c0f4092f274eab0307fa1a8bc653a2b520e25c9f1de2961fe92e2180973fe",
+          "triangles": 83720
+        },
+        {
+          "until_m": 200,
+          "file": "first-market-tower-1.glb",
+          "bytes": 3325284,
+          "sha256": "06adcc8d81578fb0df4aad5305e8e9d6221bb47d1bf562c7fb0fd78dd250326e",
+          "triangles": 46494
+        },
+        {
+          "until_m": 700,
+          "file": "first-market-tower-2.glb",
+          "bytes": 432188,
+          "sha256": "c4014d99d30b75523e0d7c5ee10eb99889e04e661acf0b58a1a843c7e84763ec",
+          "triangles": 7014
+        },
+        {
+          "until_m": 20000,
+          "file": "first-market-tower-3.glb",
+          "bytes": 127552,
+          "sha256": "9f2552e95cac94dde6229521e843d2a6b23574f7a1f9bd4f8bf4f8c5c6cb2e76",
+          "triangles": 2042
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.446,
+          0.0,
+          -57.528
+        ],
+        [
+          49.27,
+          163.918,
+          0.028
+        ]
+      ]
+    },
+    {
+      "name": "herbst-theatre",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "herbst-theatre-0.glb",
+          "bytes": 6431408,
+          "sha256": "516637858de9a39004b16b50939141f5b8ee3d66f175baa8887d0aa6937782de",
+          "triangles": 88073
+        },
+        {
+          "until_m": 200,
+          "file": "herbst-theatre-1.glb",
+          "bytes": 3592404,
+          "sha256": "d3505a5c15d9a5608f95126cb9890c8bf2a2ece20188aaf41694dbaf7eb1faf7",
+          "triangles": 47914
+        },
+        {
+          "until_m": 700,
+          "file": "herbst-theatre-2.glb",
+          "bytes": 409772,
+          "sha256": "808fb1d4ea95545ecd4a26604524b067bc694558360954ddff73e53e3dac2ad5",
+          "triangles": 7562
+        },
+        {
+          "until_m": 20000,
+          "file": "herbst-theatre-3.glb",
+          "bytes": 109884,
+          "sha256": "cce8cd6be77a3f9de8566d6656d7c244fcac2ced17acdd0a05c0c4f60c055519",
+          "triangles": 1945
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -13.82,
+          0.0,
+          -84.988
+        ],
+        [
+          55.18,
+          34.555,
+          0.76
+        ]
+      ]
+    },
+    {
+      "name": "whittier-mansion",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "whittier-mansion-0.glb",
+          "bytes": 6540120,
+          "sha256": "011939dd4fb31350104e5cee8b7b0d6b8e609961294a6ebfb29c68e9bfa09ac2",
+          "triangles": 88440
+        },
+        {
+          "until_m": 200,
+          "file": "whittier-mansion-1.glb",
+          "bytes": 3487212,
+          "sha256": "50ef2bcb8932d6e039c3f95a7046ef8fe4f9a172506f6e16e911b4274df66a49",
+          "triangles": 47262
+        },
+        {
+          "until_m": 700,
+          "file": "whittier-mansion-2.glb",
+          "bytes": 473780,
+          "sha256": "88ec31abeaa4fcb8911a19148c11cf3977da10877123dda761769bd55f4829a3",
+          "triangles": 7488
+        },
+        {
+          "until_m": 20000,
+          "file": "whittier-mansion-3.glb",
+          "bytes": 132884,
+          "sha256": "e0e06ec432efb46a8c0b05e25ccc20d74b474d89654e884cddbceae06311ff6b",
+          "triangles": 1962
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -4.002,
+          0.0,
+          -18.984
+        ],
+        [
+          28.902,
+          21.473,
+          3.788
+        ]
+      ]
+    },
+    {
+      "name": "388-market-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "388-market-street-0.glb",
+          "bytes": 6415712,
+          "sha256": "529abc57a38cb43f9c7a1ae4d50bc14b67070f044993869c2f8768fba31f8b12",
+          "triangles": 89914
+        },
+        {
+          "until_m": 200,
+          "file": "388-market-street-1.glb",
+          "bytes": 3602436,
+          "sha256": "3fa3575190b639cd2587fb184ade86d2ba8fd7b6ac7fb96e14875f9822d059e7",
+          "triangles": 49738
+        },
+        {
+          "until_m": 700,
+          "file": "388-market-street-2.glb",
+          "bytes": 527432,
+          "sha256": "54868c21748a30ff3b1ec3caf97c7fc815277055dba526e16d74b01439c7e781",
+          "triangles": 8703
+        },
+        {
+          "until_m": 20000,
+          "file": "388-market-street-3.glb",
+          "bytes": 137316,
+          "sha256": "361bdad035a22e1e99b4dfa43a1215cc2a9900fc35cf7086eacde4b5b24366d5",
+          "triangles": 2206
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.546,
+          0.0,
+          -63.632
+        ],
+        [
+          48.337,
+          116.427,
+          0.326
+        ]
+      ]
+    },
+    {
+      "name": "ritz-carlton-club-and-residences",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "ritz-carlton-club-and-residences-0.glb",
+          "bytes": 3642000,
+          "sha256": "fa844e0bf3186aaffc277fd737aad8dca380ef3d5b9e80c61e8bae3212872192",
+          "triangles": 38183
+        },
+        {
+          "until_m": 200,
+          "file": "ritz-carlton-club-and-residences-1.glb",
+          "bytes": 3177000,
+          "sha256": "7d0bb5956ba85c6f128fdf5eb7e4068376970420e41b0125f60052cdfea34626",
+          "triangles": 33624
+        },
+        {
+          "until_m": 700,
+          "file": "ritz-carlton-club-and-residences-2.glb",
+          "bytes": 582640,
+          "sha256": "bff63a375e4fc7c13a66e606edd90ef590a836f6a9ef9bc36cdd836bb77763c4",
+          "triangles": 7867
+        },
+        {
+          "until_m": 20000,
+          "file": "ritz-carlton-club-and-residences-3.glb",
+          "bytes": 178132,
+          "sha256": "dcae3d1a1308523621c9e77c1386af5d07b4bd4a3866c3452888722958fe8d6c",
+          "triangles": 2293
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -4.04,
+          0.0,
+          -39.501
+        ],
+        [
+          37.271,
+          100.6,
+          1.122
+        ]
+      ]
+    },
+    {
+      "name": "225-bush-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "225-bush-street-0.glb",
+          "bytes": 7145576,
+          "sha256": "f18de74c45bd3e278950403327861bd5bc2193ad80bfcf139e58db8f8a68f4dc",
+          "triangles": 89718
+        },
+        {
+          "until_m": 200,
+          "file": "225-bush-street-1.glb",
+          "bytes": 4069388,
+          "sha256": "ffdf774421264c84c17e7edbfb21e60ee22a358ed81136e1e6dc02df73be3448",
+          "triangles": 49767
+        },
+        {
+          "until_m": 700,
+          "file": "225-bush-street-2.glb",
+          "bytes": 492104,
+          "sha256": "e4b7da00a08aa2c76cbc937d0ce121d76ad934581e9c396831bdd09809e7ea4d",
+          "triangles": 7630
+        },
+        {
+          "until_m": 20000,
+          "file": "225-bush-street-3.glb",
+          "bytes": 173176,
+          "sha256": "cdc9a3beb67a69852e54141d68561dfc544a8b3e9935104b068a02a799999ebf",
+          "triangles": 2069
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.91,
+          0.0,
+          -84.86
+        ],
+        [
+          44.41,
+          102.168,
+          0.96
+        ]
+      ]
+    },
+    {
+      "name": "44-montgomery",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "44-montgomery-0.glb",
+          "bytes": 2158136,
+          "sha256": "550d64a01e75d37276d3934207095639d2a27b8a883b2efa5f02d120fe01079f",
+          "triangles": 27412
+        },
+        {
+          "until_m": 200,
+          "file": "44-montgomery-1.glb",
+          "bytes": 1597728,
+          "sha256": "e682f72df7db444172afe9fda925fd3346cd5070272e0cd0b8ecf778741c771e",
+          "triangles": 19466
+        },
+        {
+          "until_m": 700,
+          "file": "44-montgomery-2.glb",
+          "bytes": 351092,
+          "sha256": "aca5a9543f6638b3cb5498a0bbc7a37465f79aca8256e28cb70e1e2f558ee1e5",
+          "triangles": 5651
+        },
+        {
+          "until_m": 20000,
+          "file": "44-montgomery-3.glb",
+          "bytes": 142136,
+          "sha256": "5cd1af600e13d6905785bd3edd67c9108712a831b80e96c2b8ed8c4d09fa7f77",
+          "triangles": 2139
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.657,
+          0.0,
+          -54.31
+        ],
+        [
+          81.882,
+          174.7,
+          2.504
+        ]
+      ]
+    },
+    {
+      "name": "american-conservatory-theater",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "american-conservatory-theater-0.glb",
+          "bytes": 3134348,
+          "sha256": "3664b717c369190d0cbc092eb91fc22446c191e3c5ee0bf63b6a42284a9f9ab1",
+          "triangles": 33412
+        },
+        {
+          "until_m": 200,
+          "file": "american-conservatory-theater-1.glb",
+          "bytes": 2339716,
+          "sha256": "de21d264a98120d5fd822305b7bfcdade7b0bde374f02a3dbe4beee842ee9a78",
+          "triangles": 25212
+        },
+        {
+          "until_m": 700,
+          "file": "american-conservatory-theater-2.glb",
+          "bytes": 429272,
+          "sha256": "20e988053483f5e607cc1df381ca2cb3240538a2e5fd15b967b8125763674bcf",
+          "triangles": 6330
+        },
+        {
+          "until_m": 20000,
+          "file": "american-conservatory-theater-3.glb",
+          "bytes": 136324,
+          "sha256": "7a47f3652fca45de9e3fea97fdfd318572b535b4bc2c13811dc7cdbbf691637d",
+          "triangles": 1837
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.466,
+          0.0,
+          -42.985
+        ],
+        [
+          41.46,
+          31.57,
+          0.202
+        ]
+      ]
+    },
+    {
+      "name": "one-sansome-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "one-sansome-street-0.glb",
+          "bytes": 3163196,
+          "sha256": "32345f96c0f7ae46b45372da0a76b892825981045d878fbe8e94c60142c2a263",
+          "triangles": 35978
+        },
+        {
+          "until_m": 200,
+          "file": "one-sansome-street-1.glb",
+          "bytes": 2277592,
+          "sha256": "782c278763aecc0c8e524d15bf8ab362b3017774da2c1bdb998139c9cddd7392",
+          "triangles": 26923
+        },
+        {
+          "until_m": 700,
+          "file": "one-sansome-street-2.glb",
+          "bytes": 503764,
+          "sha256": "79a01aa144690c99c06ae6cba0f87e723546bcedce3c2a1bc865ed4dcaf8efbf",
+          "triangles": 8127
+        },
+        {
+          "until_m": 20000,
+          "file": "one-sansome-street-3.glb",
+          "bytes": 142992,
+          "sha256": "982cdf94c1b3cdc75a40fedfcd533f010455a4cba6ede1a37204f674d8b5d444",
+          "triangles": 2233
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -8.96,
+          0.0,
+          -73.462
+        ],
+        [
+          33.66,
+          175.902,
+          0.015
+        ]
+      ]
+    },
+    {
+      "name": "hunter-dulin-building",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "hunter-dulin-building-0.glb",
+          "bytes": 6247300,
+          "sha256": "62142988fa6bc05be8d9ed9f942f99154566b98e942d52e8224f9b366e4a5d67",
+          "triangles": 86836
+        },
+        {
+          "until_m": 200,
+          "file": "hunter-dulin-building-1.glb",
+          "bytes": 3588836,
+          "sha256": "5a25a94171f66a8f7e8edaf5973d92491e4069cc036e85455087647af0edbaf2",
+          "triangles": 49632
+        },
+        {
+          "until_m": 700,
+          "file": "hunter-dulin-building-2.glb",
+          "bytes": 478348,
+          "sha256": "40a8131278282e0232d2039f9c2b27408b294933d48606d2cebc469751f1c5f3",
+          "triangles": 7841
+        },
+        {
+          "until_m": 20000,
+          "file": "hunter-dulin-building-3.glb",
+          "bytes": 123688,
+          "sha256": "23f40660739f59e696d7e4ed1c2892f52078a64625f06106ec07db5fc8e3eb15",
+          "triangles": 1948
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.596,
+          0.0,
+          -50.226
+        ],
+        [
+          33.727,
+          96.894,
+          0.626
+        ]
+      ]
+    },
+    {
+      "name": "st-dominic-church-in-san-francisco",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "st-dominic-church-in-san-francisco-0.glb",
+          "bytes": 6544684,
+          "sha256": "926eb8c194b83c1632b2104e350496875107e64f67c2bfd1cb25533c14b74d90",
+          "triangles": 89822
+        },
+        {
+          "until_m": 200,
+          "file": "st-dominic-church-in-san-francisco-1.glb",
+          "bytes": 3679784,
+          "sha256": "00ee0cfb83ed40f85a15ad25727092d8e38aeec498dfd82479e00a2f3dfbc598",
+          "triangles": 49202
+        },
+        {
+          "until_m": 700,
+          "file": "st-dominic-church-in-san-francisco-2.glb",
+          "bytes": 450040,
+          "sha256": "e59fef1cdfbc16de7c9df47e539d42035ae859759a7928ce3cea8f52c8aecb6c",
+          "triangles": 7971
+        },
+        {
+          "until_m": 20000,
+          "file": "st-dominic-church-in-san-francisco-3.glb",
+          "bytes": 120696,
+          "sha256": "5d5f656f14c2ea4413a4728bf2582bc2b62008c54d205f9b96303f2a1ad90800",
+          "triangles": 1998
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -14.811,
+          0.0,
+          -72.376
+        ],
+        [
+          27.489,
+          31.345,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "yerba-buena-center-for-the-arts-w24563073",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "yerba-buena-center-for-the-arts-w24563073-0.glb",
+          "bytes": 2166816,
+          "sha256": "a15faea5374d06698dbc477fdd0627e71fc7739b4e413cb8ee6c734c9079d8cf",
+          "triangles": 26468
+        },
+        {
+          "until_m": 200,
+          "file": "yerba-buena-center-for-the-arts-w24563073-1.glb",
+          "bytes": 1892744,
+          "sha256": "2fb92ae41567a9e341a67968032ac1e73b7b1e1306c944d824f2183c7d696742",
+          "triangles": 22646
+        },
+        {
+          "until_m": 700,
+          "file": "yerba-buena-center-for-the-arts-w24563073-2.glb",
+          "bytes": 338844,
+          "sha256": "2dd4a617d70369a45b3992224216068442cc0039b26d93f10f00a4945b2eb485",
+          "triangles": 5380
+        },
+        {
+          "until_m": 20000,
+          "file": "yerba-buena-center-for-the-arts-w24563073-3.glb",
+          "bytes": 132412,
+          "sha256": "c92015b1140a2e910f40726d168e380e292435137e25565ad7c689d08b697d8a",
+          "triangles": 1863
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -14.14,
+          0.0,
+          -71.534
+        ],
+        [
+          74.221,
+          20.055,
+          1.438
+        ]
+      ]
+    },
+    {
+      "name": "old-saint-marys-cathedral",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "old-saint-marys-cathedral-0.glb",
+          "bytes": 3140812,
+          "sha256": "82867f938e57b4b90ae9134514501e4b42de98485a22bec924ec8b6f0f050677",
+          "triangles": 33767
+        },
+        {
+          "until_m": 200,
+          "file": "old-saint-marys-cathedral-1.glb",
+          "bytes": 2406844,
+          "sha256": "0ac1de1d38f1788e659f856f16833a90814af4bc7ef88d67437399c44175c238",
+          "triangles": 25724
+        },
+        {
+          "until_m": 700,
+          "file": "old-saint-marys-cathedral-2.glb",
+          "bytes": 464888,
+          "sha256": "5caa85ac822e84ca696279b738f17961d8eb9f70b39d986703eb28de70cbe4da",
+          "triangles": 6992
+        },
+        {
+          "until_m": 20000,
+          "file": "old-saint-marys-cathedral-3.glb",
+          "bytes": 119472,
+          "sha256": "17bdd7008877d571ed1eedc8218c8354866b51010e9ecf1936bc5dc074fc594d",
+          "triangles": 1666
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -2.31,
+          0.0,
+          -42.382
+        ],
+        [
+          49.88,
+          30.709,
+          0.312
+        ]
+      ]
+    },
+    {
+      "name": "moscone-center",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "moscone-center-0.glb",
+          "bytes": 2137328,
+          "sha256": "55c1b1fac16f330bc9aa23f0d8f2846f9134243f141957aa313233d390db33f0",
+          "triangles": 26636
+        },
+        {
+          "until_m": 200,
+          "file": "moscone-center-1.glb",
+          "bytes": 1571276,
+          "sha256": "e82188abda42fdfc28c8bbd4e397f41e7dec95ee9554298572e04fd4f4ef9d56",
+          "triangles": 19090
+        },
+        {
+          "until_m": 700,
+          "file": "moscone-center-2.glb",
+          "bytes": 449464,
+          "sha256": "ad87f1271ced190c3648e1756b67328c83f9cc7fa217fe581e67ba3e6466d1b5",
+          "triangles": 7460
+        },
+        {
+          "until_m": 20000,
+          "file": "moscone-center-3.glb",
+          "bytes": 143392,
+          "sha256": "1efedc3c8b2bb535abc80506d6658fa0b060e791a86a50f94c9bfd1e0d77d13f",
+          "triangles": 2138
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.435,
+          0.0,
+          -79.913
+        ],
+        [
+          50.607,
+          36.708,
+          0.053
+        ]
+      ]
+    },
+    {
+      "name": "mark-hopkins-hotel",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "mark-hopkins-hotel-0.glb",
+          "bytes": 6422472,
+          "sha256": "13c3c51b2cbd25fe28290e68904bcf8ea530408934521b96705cbc0eb57068bc",
+          "triangles": 89504
+        },
+        {
+          "until_m": 200,
+          "file": "mark-hopkins-hotel-1.glb",
+          "bytes": 3601512,
+          "sha256": "e63e111752673b925128f3e6dcaaedb6bb6fd564c32a71f78c222220ab963a49",
+          "triangles": 50373
+        },
+        {
+          "until_m": 700,
+          "file": "mark-hopkins-hotel-2.glb",
+          "bytes": 471716,
+          "sha256": "b3aed3c71134cac7c308dbb9cc913c5c7f4af9526a9c059899f4b0c2db5f111b",
+          "triangles": 7721
+        },
+        {
+          "until_m": 20000,
+          "file": "mark-hopkins-hotel-3.glb",
+          "bytes": 135816,
+          "sha256": "914ce57c6c41ab8809d7e483a814039d673092e364b533549202ede65b6f26b5",
+          "triangles": 2080
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -25.26,
+          0.0,
+          -59.463
+        ],
+        [
+          41.296,
+          90.311,
+          0.439
+        ]
+      ]
+    },
+    {
+      "name": "congregation-sherith-israel",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "congregation-sherith-israel-0.glb",
+          "bytes": 6790144,
+          "sha256": "0c736d2d9bd3eec5988da338af9840ab0a8e667e10e51a1846b76df84492b765",
+          "triangles": 68894
+        },
+        {
+          "until_m": 200,
+          "file": "congregation-sherith-israel-1.glb",
+          "bytes": 3176620,
+          "sha256": "b81af6af91c6969ab000c19c69000073ff76c139408afb00d6152daa2e03aa36",
+          "triangles": 32766
+        },
+        {
+          "until_m": 700,
+          "file": "congregation-sherith-israel-2.glb",
+          "bytes": 584312,
+          "sha256": "2aaca755e62ff840e6c1d1e47d5bbc2e7e67997f0c73415bdb258ab0f4964cb8",
+          "triangles": 8132
+        },
+        {
+          "until_m": 20000,
+          "file": "congregation-sherith-israel-3.glb",
+          "bytes": 147048,
+          "sha256": "8536018ae7fd92ecff48d299a817f384c2efe52721d142b239273ac3d10e70a3",
+          "triangles": 2101
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.595,
+          0.0,
+          -33.775
+        ],
+        [
+          38.625,
+          42.059,
+          1.255
+        ]
+      ]
+    },
+    {
+      "name": "federal-reserve-bank-of-san-francisco",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "federal-reserve-bank-of-san-francisco-0.glb",
+          "bytes": 1935728,
+          "sha256": "b908e86b2889fc93808ccff5bac855e71263a2d188510c54dcc19a57bb0b2a82",
+          "triangles": 24621
+        },
+        {
+          "until_m": 200,
+          "file": "federal-reserve-bank-of-san-francisco-1.glb",
+          "bytes": 1542988,
+          "sha256": "996edf51f29d921c2dd4497504f7b0082006679837a9b1b3e3955da6470c9425",
+          "triangles": 19201
+        },
+        {
+          "until_m": 700,
+          "file": "federal-reserve-bank-of-san-francisco-2.glb",
+          "bytes": 352496,
+          "sha256": "da67303a079d8dc622cdcc1afa46a688d8791307f943bc1f0885a558f3166176",
+          "triangles": 5842
+        },
+        {
+          "until_m": 20000,
+          "file": "federal-reserve-bank-of-san-francisco-3.glb",
+          "bytes": 109028,
+          "sha256": "230219477431b3dea62d8120ca62c6b9abb5fe1f36e694feb3fc197c9e4dfe8a",
+          "triangles": 1760
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.338,
+          0.0,
+          -81.92
+        ],
+        [
+          88.27,
+          63.599,
+          1.44
+        ]
+      ]
+    },
+    {
+      "name": "san-francisco-cable-car-museum",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "san-francisco-cable-car-museum-0.glb",
+          "bytes": 3143940,
+          "sha256": "4c6ef6ab672aba9c04103aef21196646bad38e4cab8d761ebbdb05a29e4fe2b9",
+          "triangles": 32691
+        },
+        {
+          "until_m": 200,
+          "file": "san-francisco-cable-car-museum-1.glb",
+          "bytes": 2473600,
+          "sha256": "a0b6e7ace42a002f6cf16e8ad4a9f8b6e7fef580ecfa7f001e734437c17e55b6",
+          "triangles": 25914
+        },
+        {
+          "until_m": 700,
+          "file": "san-francisco-cable-car-museum-2.glb",
+          "bytes": 427248,
+          "sha256": "0308f94500f57c064b7ae942e43e6087a03c881d010aaf8c96966a53aa7a7b7a",
+          "triangles": 6282
+        },
+        {
+          "until_m": 20000,
+          "file": "san-francisco-cable-car-museum-3.glb",
+          "bytes": 126852,
+          "sha256": "41e54c72397c1bedcccd46c5aba89789867d0b466523236b3c8450c94a001c2c",
+          "triangles": 1721
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.346,
+          0.0,
+          -64.818
+        ],
+        [
+          84.82,
+          31.52,
+          0.048
+        ]
+      ]
+    },
+    {
+      "name": "westin-st-francis",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "westin-st-francis-0.glb",
+          "bytes": 6389140,
+          "sha256": "f1e7b5fde538d8fdd81b0f1c88b9da59cbf76434a6a3ae8ee61a4e5605cb9423",
+          "triangles": 89950
+        },
+        {
+          "until_m": 200,
+          "file": "westin-st-francis-1.glb",
+          "bytes": 3655852,
+          "sha256": "cdcf9f6c333653eaa99ed08456c72dd3d9608e24b42dbbc988db0d8f77da49ae",
+          "triangles": 50628
+        },
+        {
+          "until_m": 700,
+          "file": "westin-st-francis-2.glb",
+          "bytes": 446676,
+          "sha256": "ca332bf15239e3ef7ad8f3f814c7d7c17668aacd7281fca594e0ace87beeb99b",
+          "triangles": 7238
+        },
+        {
+          "until_m": 20000,
+          "file": "westin-st-francis-3.glb",
+          "bytes": 143004,
+          "sha256": "72ce84252e975b4d8d7f322a6aac7350e74e4e1ea3c89fdd4996cbfa69157119",
+          "triangles": 2156
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.382,
+          0.0,
+          -93.747
+        ],
+        [
+          85.407,
+          121.483,
+          0.119
+        ]
+      ]
+    },
+    {
+      "name": "100-first-plaza",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "100-first-plaza-0.glb",
+          "bytes": 3082452,
+          "sha256": "058d3a28f7a4ba937d0177f5a07f0a5590bd86dfbc6e701772a727af59119454",
+          "triangles": 34869
+        },
+        {
+          "until_m": 200,
+          "file": "100-first-plaza-1.glb",
+          "bytes": 2577020,
+          "sha256": "fea2e65e11ec691cdc393feadd95bf07899eedbab8d094616c67fa69c2744f6f",
+          "triangles": 28445
+        },
+        {
+          "until_m": 700,
+          "file": "100-first-plaza-2.glb",
+          "bytes": 504276,
+          "sha256": "bfbb01f1cf5c30064b1b9f6b1008bb23802672c8bcfe7ab2c92dfbdfe8d77ab8",
+          "triangles": 8266
+        },
+        {
+          "until_m": 20000,
+          "file": "100-first-plaza-3.glb",
+          "bytes": 141484,
+          "sha256": "5d31d583685864716451a904c634aba00e9715afe8a63ecc18658dad159bd77b",
+          "triangles": 2267
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.15,
+          0.0,
+          -79.637
+        ],
+        [
+          49.98,
+          134.557,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "name": "140-new-montgomery",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "140-new-montgomery-0.glb",
+          "bytes": 6550880,
+          "sha256": "f7b2e92626c8a1391ef535d7f609efa211c5757705bd2891c9c1348d726a67b9",
+          "triangles": 89014
+        },
+        {
+          "until_m": 200,
+          "file": "140-new-montgomery-1.glb",
+          "bytes": 3679220,
+          "sha256": "a621cd98e516929aed71a65d2fbfcae864f2eb7099eb79d306cf43a96f9e9c77",
+          "triangles": 48882
+        },
+        {
+          "until_m": 700,
+          "file": "140-new-montgomery-2.glb",
+          "bytes": 475224,
+          "sha256": "c75663fc8d6cc9fbcc7850ccb37e37ebfeb66983022782f71a1710c56e4f9fdd",
+          "triangles": 7900
+        },
+        {
+          "until_m": 20000,
+          "file": "140-new-montgomery-3.glb",
+          "bytes": 126512,
+          "sha256": "408e993b58d702e561bf6ff8ea77bc45d251235b5c4d5dd8e28e53954c2832ac",
+          "triangles": 2045
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.57,
+          0.0,
+          -46.246
+        ],
+        [
+          49.134,
+          119.369,
+          0.293
+        ]
+      ]
+    },
+    {
+      "name": "queen-anne-hotel",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "queen-anne-hotel-0.glb",
+          "bytes": 6679056,
+          "sha256": "acb503f8c9cd7ef7fa295b2f289697da203f0137c6c6b41f69585b138b00fe00",
+          "triangles": 89944
+        },
+        {
+          "until_m": 200,
+          "file": "queen-anne-hotel-1.glb",
+          "bytes": 3468924,
+          "sha256": "c922a0b7ee8ede56f614d13e52a82bd483ad2580100c2bf7933f79f93fbf95de",
+          "triangles": 45688
+        },
+        {
+          "until_m": 700,
+          "file": "queen-anne-hotel-2.glb",
+          "bytes": 391980,
+          "sha256": "be8671c2a3cf8c9f0ca3a8d6a5412c3665069accd474d7b6fa59b3704cf6a120",
+          "triangles": 6363
+        },
+        {
+          "until_m": 20000,
+          "file": "queen-anne-hotel-3.glb",
+          "bytes": 149304,
+          "sha256": "81d98ad0216d32999ddde4a29be9ed80cdf7a06e3053abbc12dd7a50212c62a7",
+          "triangles": 2306
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -14.746,
+          0.0,
+          -18.899
+        ],
+        [
+          30.549,
+          19.801,
+          1.473
+        ]
+      ]
+    },
+    {
+      "name": "345-california-center",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "345-california-center-0.glb",
+          "bytes": 6421684,
+          "sha256": "c8f0460a7fe91d1f225038d6a58a2103035658814abb0435e6634a7a9697167c",
+          "triangles": 87693
+        },
+        {
+          "until_m": 200,
+          "file": "345-california-center-1.glb",
+          "bytes": 3745920,
+          "sha256": "87b6338ea28bf0cb2a447264a0679d3935969c7b1ba4e6df92ba099a6fbf0f34",
+          "triangles": 49808
+        },
+        {
+          "until_m": 700,
+          "file": "345-california-center-2.glb",
+          "bytes": 408496,
+          "sha256": "7fc4680e534c52e2db775186afe36ee9c4078ce74fbd9f6827b1bd2cbc7f72d6",
+          "triangles": 6560
+        },
+        {
+          "until_m": 20000,
+          "file": "345-california-center-3.glb",
+          "bytes": 130496,
+          "sha256": "28265d04ed3cf2d061b05de512112ee90d0c7cb75647df98f2d1b015ca5cb9e5",
+          "triangles": 1970
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.193,
+          0.0,
+          -85.895
+        ],
+        [
+          41.573,
+          223.67,
+          1.195
+        ]
+      ]
+    },
+    {
+      "name": "hilton-san-francisco-union-square",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "hilton-san-francisco-union-square-0.glb",
+          "bytes": 2417376,
+          "sha256": "f4f3fdd2e0f9d6989e2d5868c7c08167e4bff07cfa50eb6ea1eacbe0cb6adcef",
+          "triangles": 34174
+        },
+        {
+          "until_m": 200,
+          "file": "hilton-san-francisco-union-square-1.glb",
+          "bytes": 2049300,
+          "sha256": "9a7b8fc6474b321f32f67301f41935da1f579d28fbf254840f91c140fb787cc9",
+          "triangles": 29396
+        },
+        {
+          "until_m": 700,
+          "file": "hilton-san-francisco-union-square-2.glb",
+          "bytes": 448780,
+          "sha256": "13f8f47101b8431493ce3c117045d17b6d7d5ffa35db94af1c7149f5b52cd9c8",
+          "triangles": 8120
+        },
+        {
+          "until_m": 20000,
+          "file": "hilton-san-francisco-union-square-3.glb",
+          "bytes": 135936,
+          "sha256": "3dc12a39fedebc61726aa4b4b2699aff72f85795af5dbef84dab116f8fb43485",
+          "triangles": 2074
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -3.726,
+          0.0,
+          -124.81
+        ],
+        [
+          80.979,
+          93.605,
+          0.506
+        ]
+      ]
+    },
+    {
+      "name": "w-san-francisco",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "w-san-francisco-0.glb",
+          "bytes": 6606420,
+          "sha256": "7881b90c3da0220d6e26eeae2ca33740a827e2d82b3cd983074607134d868aee",
+          "triangles": 89336
+        },
+        {
+          "until_m": 200,
+          "file": "w-san-francisco-1.glb",
+          "bytes": 3839676,
+          "sha256": "a332214a6c81af6e9d339ea15a53066e3fcc3f353ea530e17098e65fc9b54b37",
+          "triangles": 49610
+        },
+        {
+          "until_m": 700,
+          "file": "w-san-francisco-2.glb",
+          "bytes": 451396,
+          "sha256": "b112854a3c680ac4bb186ffe7f760c05f0afec53b8319ace8a205b2ddc575077",
+          "triangles": 7358
+        },
+        {
+          "until_m": 20000,
+          "file": "w-san-francisco-3.glb",
+          "bytes": 121008,
+          "sha256": "cd61b98c4990bba046f415beeb1491bf6029627cb779071f9103a20c9785e7f4",
+          "triangles": 1931
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -3.301,
+          0.0,
+          -51.096
+        ],
+        [
+          40.089,
+          99.795,
+          1.189
+        ]
+      ]
     }
   ]
 }
