@@ -16,6 +16,16 @@ negative X end. Set the rise above the street with `height`, the run
 of the ramp with `ramp`, and the street slope with `grade`. The
 boarding edge runs along the negative Y side.
 
+A trolley span follows +X. The two numbers in `setback` locate the
+pole pairs from the two ends. `depth` spans both sidewalks. Each of
+`tracks` carries two contact wires that sag by `sag` metres at midspan.
+`spacing` separates the track centres and `grade` follows the street.
+
+A garage has `levels` storeys with `rise` between floors. Set the
+parapet `height` and the ground elevations at `entrance` and `exit`
+relative to the ground at the centre. The openings face −Y. `bays`
+sets the number of structural spans along the sides.
+
 A field stand uses `rows` tiers and `bays` support spans. The play deck
 uses `height` for the slide entrance and `paint` for its durable finish.
 
