@@ -75,7 +75,7 @@
    "words": "flat scan of a polished granite countertop, mosaic of interlocking black, grey and pale crystals with sharp irregular outlines, glossy glass smooth face, no bumps, no relief, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no shadows, no joints, no seams, no edges, no text",
    "seed": 33,
    "model": "fal-ai/patina/material",
-   "grain_m": 1,
+   "grain_m": 0.5,
    "swatches": {
     "stone_terracotta.21": {
      "relief": 0.1,
