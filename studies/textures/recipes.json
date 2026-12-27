@@ -68,6 +68,40 @@
       "vary": 0.06,
       "tilt": 0.008
      }
+    },
+    "stone_terracotta.29": {
+     "blocks": {
+      "size": [
+       0.6,
+       0.4
+      ],
+      "joint": [
+       0.007,
+       0.004
+      ],
+      "mortar": 0.5,
+      "vary": 0.06,
+      "tilt": 0.008
+     }
+    },
+    "stone_terracotta.31": {
+     "contrast": 1.5,
+     "relief": 0.5,
+     "blocks": {
+      "size": [
+       0.025,
+       0.025
+      ],
+      "bond": 0,
+      "joint": [
+       0.0025,
+       0.0015
+      ],
+      "mortar": 0.35,
+      "vary": 0.3,
+      "hue": 0.05,
+      "tilt": 0.02
+     }
     }
    }
   },
@@ -113,6 +147,23 @@
     },
     "stone_terracotta.26": {
      "contrast": 0.7,
+     "relief": 0.1,
+     "gloss": 0.4,
+     "blocks": {
+      "size": [
+       0.5,
+       0.5
+      ],
+      "joint": [
+       0,
+       0
+      ],
+      "vary": 0,
+      "tilt": 0
+     }
+    },
+    "stone_terracotta.28": {
+     "contrast": 0.6,
      "relief": 0.1,
      "gloss": 0.4,
      "blocks": {
@@ -198,6 +249,16 @@
       "tilt": 0.01
      },
      "contrast": 0.75
+    },
+    "exposed_concrete.19": {
+     "relief": 0.25,
+     "contrast": 1.0,
+     "weather": 0.015
+    },
+    "exposed_concrete.20": {
+     "relief": 0.9,
+     "contrast": 1.6,
+     "weather": 0.02
     }
    }
   },
@@ -246,6 +307,24 @@
       "tilt": 0.012,
       "lap": 0.007
      }
+    },
+    "stone_terracotta.32": {
+     "contrast": 1.5,
+     "relief": 2.2,
+     "blocks": {
+      "size": [
+       0.6,
+       0.3
+      ],
+      "joint": [
+       0.016,
+       0.012
+      ],
+      "mortar": "#8d877b",
+      "vary": 0.2,
+      "hue": 0.03,
+      "tilt": 0.05
+     }
     }
    }
   },
@@ -286,6 +365,12 @@
       "hue": 0.012,
       "tilt": 0.006
      }
+    },
+    "stone_terracotta.30": {
+     "even": 1,
+     "contrast": 0.4,
+     "relief": 0.45,
+     "weather": 0.015
     }
    }
   },
@@ -310,6 +395,27 @@
       "hue": 0.07,
       "tilt": 0.02
      }
+    },
+    "brick.18": {
+     "blocks": {
+      "size": [
+       0.22,
+       0.07333333333333333
+      ],
+      "header": 0.11,
+      "joint": [
+       0.01,
+       0.005
+      ],
+      "mortar": "#a89c8b",
+      "pair": [
+       "#c5aa88",
+       "#906751"
+      ],
+      "vary": 0.13,
+      "hue": 0.02,
+      "tilt": 0.012
+     }
     }
    }
   },
@@ -324,11 +430,87 @@
     }
    }
   },
-  "pink_siding": {
+  "tinted_paint": {
+   "from": "painted_smooth.14",
+   "swatches": {
+    "painted_smooth.21": {
+     "even": 0,
+     "relief": 0.4
+    },
+    "painted_smooth.22": {
+     "even": 0,
+     "relief": 0.6
+    },
+    "painted_smooth.24": {
+     "even": 0,
+     "relief": 0.6
+    }
+   }
+  },
+  "clay_tiles": {
+   "from": "roof_tile.5",
+   "swatches": {
+    "roof_tile.9": {
+     "even": 0,
+     "contrast": 0.8
+    }
+   }
+  },
+  "stucco": {
+   "from": "painted_smooth.2",
+   "swatches": {
+    "painted_smooth.23": {
+     "even": 0.5
+    }
+   }
+  },
+  "tinted_siding": {
    "from": "wood_siding.2",
    "swatches": {
     "wood_siding.16": {
      "even": 0
+    },
+    "wood_siding.17": {
+     "even": 0
+    },
+    "wood_siding.18": {
+     "even": 0
+    }
+   }
+  },
+  "green_marble": {
+   "words": "polished almost black marble with a faint grey green tint, desaturated charcoal ground, covered by a dense tangled net of many thin crisp pure white veins crossing in every direction, irregular angular cells five to twenty centimetres wide, hairline veins between them, brecciated serpentine marble, isotropic, no dominant direction, photographed straight on from very near, fills the whole picture, uniform all over, flat even lighting, no reflections, no shadows, no joints, no seams, no edges, no text",
+   "seed": 34,
+   "model": "fal-ai/patina/material",
+   "grain_m": 1.8,
+   "swatches": {
+    "stone_terracotta.33": {
+     "even": 0.8,
+     "relief": 0.1,
+     "gloss": 0.4,
+     "blocks": {
+      "size": [
+       1.8,
+       0.9
+      ],
+      "bond": 0,
+      "joint": [
+       0.003,
+       0.002
+      ],
+      "mortar": 0.5,
+      "vary": 0.06,
+      "tilt": 0.003
+     }
+    }
+   }
+  },
+  "cast_concrete": {
+   "from": "exposed_concrete.15",
+   "swatches": {
+    "exposed_concrete.21": {
+     "even": 0.8,
+     "weather": 0.045
     }
    }
   }

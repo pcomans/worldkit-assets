@@ -1,0 +1,11 @@
+{
+ "swatch": "roof_tile.9",
+ "target_colour": "#c47d60",
+ "roughness_target": 0.85,
+ "even": 0,
+ "contrast": 0.8,
+ "relief": 1.0,
+ "gloss": 1.0,
+ "weather": 0.0,
+ "blocks": null
+}

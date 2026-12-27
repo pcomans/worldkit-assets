@@ -19,6 +19,7 @@
   ],
   "mortar": 0.55,
   "vary": 0.055,
+  "pair": null,
   "hue": 0.012,
   "tilt": 0.008,
   "lap": 0.0
