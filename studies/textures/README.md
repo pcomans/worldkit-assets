@@ -35,6 +35,7 @@ at another size, would convince someone standing next to the wall.
 | Brick in two colours, Flemish bond | the old brick laid in Flemish bond, `brick.18` | nothing had a pattern |
 | Powder blue siding | another tone of `wood_siding.2`, `wood_siding.17` | same surface |
 | Slate blue reflective glass | reuse `glass.8` | close enough in tone |
+| Olive taupe siding | another tone of `wood_siding.2`, `wood_siding.18` | same surface |
 | Deep blue reflective glass | `glass.8`, a flat colour | glass has no textures |
 | Slate roof | made `roof_tile.8` | the shingles are asphalt |
 | Clay tile roof | reuse `roof_tile.5` | it is one |
@@ -91,3 +92,4 @@ colour. Every material was made from words alone, without photographs.
 | `roof_tile.9` | faded salmon clay | as `roof_tile.5` | 2 m | `roof_tile.5` |
 | `painted_smooth.23` | warm salmon stucco | no joints | 2 m | `painted_smooth.2` |
 | `wood_siding.17` | powder blue | as `wood_siding.2` | 2 m | `wood_siding.2` |
+| `wood_siding.18` | olive taupe | as `wood_siding.2` | 2 m | `wood_siding.2` |
