@@ -1,0 +1,10 @@
+{
+  "format": "worldkit/swatch-texture",
+  "version": 1,
+  "swatch": "rubber.1",
+  "tile_m": 0.45,
+  "roughness_mean": 0.76,
+  "source": "WorldKit original, fal PATINA, seed 7, adjusted to the palette (dial.json)",
+  "prompt": "Tileable PBR surface, orthographic close scan, flat neutral light, uniform continuous surface without seams or edges, no shadows or lettering. A 35 centimeter square of charcoal black matte industrial vulcanized rubber, very fine orange peel surface with shallow grey abrasion scuffs, rubbed and slightly dusty, no tread or lines.",
+  "license": "CC BY 4.0 per repository LICENSE"
+}

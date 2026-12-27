@@ -1,0 +1,10 @@
+{
+  "format": "worldkit/swatch-texture",
+  "version": 1,
+  "swatch": "metal_sheet.28",
+  "tile_m": 2,
+  "roughness_mean": 0.51,
+  "source": "WorldKit original, fal PATINA, seed 7, adjusted to the palette (dial.json)",
+  "prompt": "Tileable PBR surface, orthographic close scan, flat neutral light, uniform continuous surface without seams or edges, no shadows or lettering. Old neglected industrial sheet steel painted in canary yellow enamel. Decades of outdoor service. Numerous small irregular clusters of chips and flaked paint exposing grey steel and brown bare metal, grey scratches and scuffs, little runs of rusty water below some of the chips, streaks of grime. Mostly yellow, 8 percent damaged. One continuous planar sheet with no panels, pieces, screws, borders, lines, seams or text. 1.6 meter sample.",
+  "license": "CC BY 4.0 per repository LICENSE"
+}
