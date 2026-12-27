@@ -1,0 +1,62 @@
+# Building textures: what was asked for, reused and made
+
+The sets are in [`textures/swatches/`](../../textures/swatches), one folder per swatch.
+[worldkit's palette](https://github.com/pcomans/worldkit-harness/blob/main/pipeline/kit/palette.json)
+gives each its name, colour and roughness, and `texture.json` the metres one picture covers.
+
+**We reuse before we make.** A new surface is made only when no swatch we have, in another tone or
+at another size, would convince someone standing next to the wall.
+
+## Asked for
+
+| Asked for | Answer | Why |
+| --- | --- | --- |
+| Pale precast concrete with exposed quartz | made `exposed_concrete.17` | the concretes we had are smooth and clean |
+| Old red brick with uneven colour | made `brick.17` | `brick.1` has one even red |
+| Weathered sandstone | made `stone_terracotta.24` | all our stone was in small blocks |
+| Limestone and granite in large blocks | made `stone_terracotta.18` and `.19` | the same |
+| Brownstone in large blocks | another tone of the sandstone, `stone_terracotta.27` | same surface |
+| Polished pink-brown granite | made `stone_terracotta.22`, without joints | nothing polished; the models have joints of their own |
+| Polished silver-grey granite | another tone of it, `stone_terracotta.26` | same surface |
+| Travertine | made `stone_terracotta.23`, with a white tone, `.25` | nothing banded |
+| Marble cladding | reuse `stone_terracotta.25` | until a wall needs veins you can see |
+| Concrete with fine upright grooves | the quartz concrete with grooves, `exposed_concrete.18` | same material |
+| Slate roof | made `roof_tile.8` | the shingles are asphalt |
+| Clay tile roof | reuse `roof_tile.5` | it is one |
+| Dusty rose siding | another tone of `wood_siding.2`, `wood_siding.16` | same surface |
+| Bright red sign enamel | reuse `metal_sheet.24` | it is one |
+| Large warm limestone, 1.3 × 0.55 m | reuse `stone_terracotta.18` | close enough in size and tone |
+| Dusty rose sandstone, 0.33 m courses | reuse `stone_terracotta.27` | same hue, for one turret |
+| White glazed terracotta | reuse `stone_terracotta.20` | same size and glaze |
+| Cobalt stained glass | `glass.7`, a flat colour | glass has no textures |
+| Clear glass | reuse `glass.6` | glass has no textures |
+
+Made without a request, because older downtown buildings need them: glazed terracotta, charcoal
+granite, green copper, dark bronze and board-formed concrete.
+
+## Made from recipes
+
+[`recipes.json`](recipes.json) has the words, the seed and the settings of each. fal's PATINA makes
+the plain material. `tools/swatch-textures.py` in worldkit cuts it into blocks and matches the
+colour. Every material was made from words alone, without photographs.
+
+| Swatch | What | Blocks | One picture covers | Material |
+| --- | --- | --- | --- | --- |
+| `stone_terracotta.18` | pale limestone ashlar | 1.2 × 0.6 m | 3.6 m | limestone |
+| `stone_terracotta.19` | grey granite ashlar | 1.2 × 0.6 m | 3.6 m | speckled granite |
+| `stone_terracotta.20` | cream glazed terracotta blocks | 0.6 × 0.4 m | 2.4 m | glaze |
+| `stone_terracotta.21` | polished charcoal granite | no joints | 2 m | polished granite |
+| `stone_terracotta.22` | polished pink-brown granite | no joints | 2 m | polished granite |
+| `stone_terracotta.26` | polished silver-grey granite | no joints | 2 m | polished granite |
+| `stone_terracotta.23` | vein cut travertine slabs | 1.5 × 0.75 m | 3 m | travertine |
+| `stone_terracotta.25` | white travertine slabs | 1.5 × 0.75 m | 3 m | travertine |
+| `exposed_concrete.17` | white quartz precast | no joints | 3 m | crushed quartz |
+| `exposed_concrete.18` | ivory grooved concrete | grooves every 25 mm | 1 m | crushed quartz |
+| `metal_sheet.29` | green copper | no joints | 2 m | verdigris |
+| `metal_sheet.30` | dark statuary bronze | no joints | 2 m | patinated bronze |
+| `roof_tile.8` | blue-grey slate | 0.25 × 0.2 m | 2 m | slate |
+| `stone_terracotta.24` | weathered sandstone ashlar | 0.9 × 0.45 m | 3.6 m | sandstone |
+| `stone_terracotta.27` | brownstone ashlar | 1.2 × 0.6 m | 3.6 m | sandstone |
+| `brick.17` | old mottled red brick | 0.2 × 0.067 m | 2 m | old clay |
+| `exposed_concrete.16` | board-formed concrete | no joints | 2 m | board formed concrete |
+| `wood_siding.16` | dusty rose | no joints | 2 m | `wood_siding.2` |

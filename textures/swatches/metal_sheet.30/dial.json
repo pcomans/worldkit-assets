@@ -1,0 +1,11 @@
+{
+ "swatch": "metal_sheet.30",
+ "target_colour": "#4d3b2b",
+ "roughness_target": 0.42,
+ "even": 0.95,
+ "contrast": 0.6,
+ "relief": 0.5,
+ "gloss": 1.0,
+ "weather": 0.0,
+ "blocks": null
+}

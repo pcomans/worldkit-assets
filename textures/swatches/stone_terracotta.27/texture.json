@@ -1,0 +1,8 @@
+{
+ "format": "worldkit/swatch-texture",
+ "version": 1,
+ "swatch": "stone_terracotta.27",
+ "tile_m": 3.6,
+ "roughness_mean": 0.88,
+ "source": "fal (fal-ai/patina/material), dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, sandstone"
+}

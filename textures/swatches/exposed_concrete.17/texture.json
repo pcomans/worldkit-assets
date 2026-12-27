@@ -1,0 +1,8 @@
+{
+ "format": "worldkit/swatch-texture",
+ "version": 1,
+ "swatch": "exposed_concrete.17",
+ "tile_m": 3,
+ "roughness_mean": 0.86,
+ "source": "fal (fal-ai/patina/material), dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, crushed_quartz"
+}
