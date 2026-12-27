@@ -38,6 +38,7 @@ at another size, would convince someone standing next to the wall.
 | Olive taupe siding | another tone of `wood_siding.2`, `wood_siding.18` | same surface |
 | Powder blue paint, for boards modeled one by one | another tone of the smooth paint, `painted_smooth.24` | same surface |
 | Dusty red precast with exposed stone | the quartz concrete in red, `exposed_concrete.20` | same surface; `exposed_concrete.9` has formwork joints |
+| Dark green marble with white veins | made `stone_terracotta.33` | nothing had veins |
 | Deep blue reflective glass | `glass.8`, a flat colour | glass has no textures |
 | Slate roof | made `roof_tile.8` | the shingles are asphalt |
 | Clay tile roof | reuse `roof_tile.5` | it is one |
@@ -97,3 +98,4 @@ colour. Every material was made from words alone, without photographs.
 | `wood_siding.18` | olive taupe | as `wood_siding.2` | 2 m | `wood_siding.2` |
 | `painted_smooth.24` | powder blue | no joints | 2 m | `painted_smooth.14` |
 | `exposed_concrete.20` | dusty red precast, exposed stone | no joints | 3 m | crushed quartz |
+| `stone_terracotta.33` | dark green veined marble slabs | 1.8 × 0.9 m | 3.6 m | green marble |
