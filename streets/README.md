@@ -27,8 +27,9 @@ The tools that make them are in the harness, under `tools/street-study`.
 In `objects.json`, `evidence` says whether the map shows a thing (`mapped`) or
 a rule placed it (`inferred`). All parked cars are inferred.
 
-Credit for the CC BY files: "Philipp Comans, CC BY 4.0", with a link to the
-[licence](https://creativecommons.org/licenses/by/4.0/) and a note of changes.
+Credit for the CC BY files: "3D assets by Philipp Comans (https://worldkit.build), CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/)". If you changed something, add "modified".
+[More about the license](../README.md#license-and-credit).
 
 ## Telegraph Hill and North Beach
 
