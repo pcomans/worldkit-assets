@@ -1,7 +1,8 @@
 # WorldKit assets
 
 San Francisco buildings, trees, cars, street structures and materials for 3D
-worlds, most of them with the original Blender files. **Steal them.** You don't need WorldKit.
+worlds. The buildings, trees and street structures come with their original
+Blender files. **Steal them.** You don't need WorldKit.
 
 [See every asset with a picture](https://worldkit.build/assets/)
 
