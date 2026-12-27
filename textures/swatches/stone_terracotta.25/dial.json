@@ -6,6 +6,7 @@
  "contrast": 0.5,
  "relief": 1.0,
  "gloss": 1.0,
+ "weather": 0.0,
  "blocks": {
   "size": [
    1.5,
@@ -17,6 +18,9 @@
    0.004
   ],
   "mortar": 0.5,
-  "vary": 0.04
+  "vary": 0.04,
+  "hue": 0.0,
+  "tilt": 0.004,
+  "lap": 0.0
  }
 }

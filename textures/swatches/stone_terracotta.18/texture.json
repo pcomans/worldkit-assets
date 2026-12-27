@@ -4,5 +4,5 @@
  "swatch": "stone_terracotta.18",
  "tile_m": 3.6,
  "roughness_mean": 0.78,
- "source": "fal PATINA, dialled to the palette's colour and roughness (dial.json); textures/recipes.json, limestone"
+ "source": "fal (fal-ai/patina/material), dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, limestone"
 }

@@ -6,5 +6,6 @@
  "contrast": 1.0,
  "relief": 1.0,
  "gloss": 1.0,
+ "weather": 0.0,
  "blocks": null
 }

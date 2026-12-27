@@ -4,5 +4,5 @@
  "swatch": "metal_sheet.29",
  "tile_m": 2,
  "roughness_mean": 0.68,
- "source": "fal PATINA, dialled to the palette's colour and roughness (dial.json); textures/recipes.json, verdigris"
+ "source": "fal (fal-ai/patina/material), dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, verdigris"
 }

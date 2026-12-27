@@ -196,7 +196,8 @@
       "mortar": 0.5,
       "vary": 0.03,
       "tilt": 0.01
-     }
+     },
+     "contrast": 0.75
     }
    }
   },
@@ -325,7 +326,6 @@
   },
   "pink_siding": {
    "from": "wood_siding.2",
-   "grain_m": 2,
    "swatches": {
     "wood_siding.16": {
      "even": 0

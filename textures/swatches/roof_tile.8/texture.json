@@ -4,5 +4,5 @@
  "swatch": "roof_tile.8",
  "tile_m": 2,
  "roughness_mean": 0.74,
- "source": "fal PATINA, dialled to the palette's colour and roughness (dial.json); textures/recipes.json, slate"
+ "source": "fal (fal-ai/patina/material), dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, slate"
 }

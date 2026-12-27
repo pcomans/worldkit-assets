@@ -4,5 +4,5 @@
  "swatch": "stone_terracotta.21",
  "tile_m": 2,
  "roughness_mean": 0.18,
- "source": "fal PATINA, dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, polished_granite"
+ "source": "fal (fal-ai/patina/material), dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, polished_granite"
 }

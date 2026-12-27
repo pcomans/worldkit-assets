@@ -4,5 +4,5 @@
  "swatch": "stone_terracotta.24",
  "tile_m": 3.6,
  "roughness_mean": 0.88,
- "source": "fal PATINA, dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, sandstone"
+ "source": "fal (fal-ai/patina/material), dialled to the palette's colour and roughness (dial.json); studies/textures/recipes.json, sandstone"
 }
