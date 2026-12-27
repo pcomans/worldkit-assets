@@ -433,6 +433,14 @@
      "contrast": 0.8
     }
    }
+  },
+  "stucco": {
+   "from": "painted_smooth.2",
+   "swatches": {
+    "painted_smooth.23": {
+     "even": 0.5
+    }
+   }
   }
  }
 }

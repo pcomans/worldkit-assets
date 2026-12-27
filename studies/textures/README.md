@@ -29,6 +29,9 @@ at another size, would convince someone standing next to the wall.
 | Faded salmon roof tiles | another tone of `roof_tile.5`, `roof_tile.9` | same surface |
 | Crimson awning canvas | another tone of the smooth paint, `painted_smooth.22` | the weave doesn't show at our map size |
 | Saturated blue sign acrylic | reuse `metal_sheet.25` | same color and sheen |
+| Pale salmon stucco | another tone of `painted_smooth.2`, `painted_smooth.23` | same surface |
+| Dusty red-brown brick, light mortar | reuse `brick.17` | it is one |
+| Dark blue-grey reflective glass | `glass.9`, a flat colour | glass has no textures |
 | Deep blue reflective glass | `glass.8`, a flat colour | glass has no textures |
 | Slate roof | made `roof_tile.8` | the shingles are asphalt |
 | Clay tile roof | reuse `roof_tile.5` | it is one |
@@ -82,3 +85,4 @@ colour. Every material was made from words alone, without photographs.
 | `painted_smooth.21` | sky blue | no joints | 2 m | `painted_smooth.14` |
 | `painted_smooth.22` | crimson canvas | no joints | 2 m | `painted_smooth.14` |
 | `roof_tile.9` | faded salmon clay | as `roof_tile.5` | 2 m | `roof_tile.5` |
+| `painted_smooth.23` | warm salmon stucco | no joints | 2 m | `painted_smooth.2` |
