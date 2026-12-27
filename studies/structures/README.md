@@ -11,6 +11,11 @@ bikes. A parklet has `tables` seating bays. The seed fixes bike positions
 and foliage. Both families face the roadway, with the sidewalk at the back. The
 grade is the rise per metre along the frontage in Blender +X.
 
+A boarding island uses a concrete slab with a crossing ramp at the
+negative X end. Set the rise above the street with `height`, the run
+of the ramp with `ramp`, and the street slope with `grade`. The
+boarding edge runs along the negative Y side.
+
 A field stand uses `rows` tiers and `bays` support spans. The play deck
 uses `height` for the slide entrance and `paint` for its durable finish.
 
