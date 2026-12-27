@@ -15,7 +15,7 @@
       "material": "painted_smooth",
       "tone": 1,
       "name": "cream",
-      "colour": "#e6dcc3",
+      "colour": "#e4dcca",
       "seed": "cream",
       "roughness": 0.85,
       "metallic": 0
@@ -45,7 +45,7 @@
       "material": "exposed_concrete",
       "tone": 2,
       "name": "mid grey",
-      "colour": "#85888a",
+      "colour": "#8c8f91",
       "seed": "mid_grey",
       "roughness": 0.9,
       "metallic": 0

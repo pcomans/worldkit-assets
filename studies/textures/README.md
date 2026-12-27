@@ -58,6 +58,13 @@ at another size, would convince someone standing next to the wall.
 Made without a request, because older downtown buildings need them: glazed terracotta, charcoal
 granite, green copper, dark bronze and board-formed concrete.
 
+## Tones that changed
+
+The walls a color word stands for moved toward the colors measured in street photos (2026-12-27).
+Those 71 swatches keep their own maps and only the base color moved:
+`measured_walls` in the recipes. [worldkit's looks](https://github.com/pcomans/worldkit-harness/blob/main/docs/LOOKS.md#the-palette)
+lists the colors. Beige brick shared its swatch with tan until then and now has its own, `brick.19`.
+
 ## Made from recipes
 
 [`recipes.json`](recipes.json) has the words, the seed and the settings of each. fal's PATINA makes
@@ -101,3 +108,4 @@ colour. Every material was made from words alone, without photographs.
 | `exposed_concrete.20` | dusty red precast, exposed stone | no joints | 3 m | crushed quartz |
 | `stone_terracotta.33` | dark green veined marble slabs | 1.8 × 0.9 m | 3.6 m | green marble |
 | `exposed_concrete.21` | rain-streaked warm grey concrete | no joints | 6 m | `exposed_concrete.15` |
+| `brick.19` | beige brick | as `brick.8` | 2 m | `brick.8` |
