@@ -1,0 +1,41 @@
+# Make a shopfront or an apartment building in Blender
+
+Set the dimensions of a lot, choose the side that faces the street and give it a tenant. The same lot can carry a bakery with trays of bread, a gym with treadmills or a laundromat with stacked machines. The displays are shallow furnished spaces seen from the street. The buildings have no walkable interior.
+
+Open a [ready-made example](examples/) or regenerate it. Each Blender download includes four collections and packed materials. The GLBs use suffixes `-0` through `-3`, from near to far.
+
+## Build
+
+Use Blender 5.3's Python module (bpy), fonttools, NumPy, ImageMagick 7 and Node 26. Keep this folder inside the assets checkout so the script can pack the swatches. Use a [WorldKit checkout](https://github.com/pcomans/worldkit-harness) for its palette and Blender lettering helper. Put Open Sans SemiBold in the WorldKit font cache as described below. Run in a fresh Python process from this folder. The script resets the scene for each lot.
+
+```sh
+node --test family.test.mjs levels.test.mjs
+python model.py "$WORLDKIT" examples.json "$OUTPUT" --check
+python model.py "$WORLDKIT" examples.json "$OUTPUT"
+```
+
+The check builds each mesh in memory and prints the triangle counts. The last command writes one editable Blender file and four GLBs per lot. Use an empty output folder. Existing files with matching names are replaced.
+
+## Change a building
+
+Copy one entry from [examples.json](examples.json) into a new JSON array. Give it a unique file-safe id. All lengths are metres.
+
+- Give the outside corners counterclockwise in `outline`, without repeating the first. Each side runs from one corner to the next, starting at zero. Set `front` to the street side assigned to the tenant.
+- For every side give `kind` (street, yard or party), `ground` (the two end elevations relative to the low point) and `free_above_m` (the height above which a shared wall is exposed).
+- Set `height_m`, `storeys` and an integer `seed`. Reuse the seed for repeatable choices. For apartments use three to six storeys.
+- Supply the mapped occupant's `tags`. For example, try `{"amenity":"restaurant","cuisine":"pizza"}`, `{"shop":"convenience"}` or `{"building":"apartments"}`. Only add `name` when known. A chain's brand key keeps the fittings consistent. The artwork contains no brand logos.
+- Override any subset of `choices`. Shop controls include entry position, recess, frame construction, awning, signboard, paint, projecting sign, security grille, planting and lighting. See [the choices](layout.mjs) for every value. Apartments have [their own controls](apartments.mjs), including window pattern, bays, fire escapes, roof equipment, balconies and entrance. The weights are design guesses. The detailed dimensions of interchangeable parts are in the two JSON catalogues.
+
+One input describes one building. Supply a single resolved tenant and frontage. The script does not assign points of interest to buildings or subdivide a multi-tenant frontage. Test steep slopes and narrow sites before use. Geometry is inferred, including all interior props. These examples are made up and do not place anything in a live world.
+
+## Detail and materials
+
+Level 0 is visible when the file opens. Switch collections to compare the same building at distance. The intended upper distances are 40, 120 and 400 m, followed by the last mesh. The GLBs are separate downloads. Loading distances are the responsibility of the engine.
+
+The tile set comes from fal PATINA. [tile.json](tile.json) records the prompt and seed. The other textured walls and roofs use the asset store's existing swatches. The script uses WorldKit's Blender lettering helper for all words, including small door notices. Missing glyphs stop the build. The typeface is [Open Sans](https://github.com/googlefonts/opensans), SemiBold version 3.003, cached as `~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf` (SHA-256 `4fe6f82d1d8a383c7cd40b9faf6e9b2f1b3c86065bcfd4d195cccdbc856aaaa0`). The font is not distributed here.
+
+## Credits
+
+Original Blender family designs by the WorldKit project, adapted from its apartment and shopfront studies. All lots in the download are fictional. The new glazed ceramic material was generated with fal PATINA. No reference photographs or font files are embedded.
+
+3D assets by Philipp Comans (https://worldkit.build), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Give credit and indicate changes. See [license and attribution](../../README.md).
