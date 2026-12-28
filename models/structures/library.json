@@ -5730,42 +5730,42 @@
         {
           "until_m": 40,
           "file": "cathedral-of-saint-mary-of-the-assumption-0.glb",
-          "bytes": 3400356,
-          "sha256": "98bba203915ffbd63845c266c78aa9e16b3b2d9290b682151b04ee20cacf5f8c",
-          "triangles": 79312
+          "bytes": 3217116,
+          "sha256": "65feb4291a913db9e52b55330f8a8013615b0be5fa876b18ffa1e899faf4bb58",
+          "triangles": 73208
         },
         {
           "until_m": 200,
           "file": "cathedral-of-saint-mary-of-the-assumption-1.glb",
-          "bytes": 1846520,
-          "sha256": "5bb3ae0a0970d68667dc5c9f21ed4f71f977653a5b464e324c427cbbb997534a",
-          "triangles": 46040
+          "bytes": 1774608,
+          "sha256": "bee91dd292b78cd57086e7a5bbe5d879f20bdaf1995ad90bf0c1d5c67dd63187",
+          "triangles": 42168
         },
         {
           "until_m": 700,
           "file": "cathedral-of-saint-mary-of-the-assumption-2.glb",
-          "bytes": 177800,
-          "sha256": "9a8a7ef1c6d6ab9bc433390ad50642689ff93b2bd561c6624229c2c7b23f3767",
-          "triangles": 8002
+          "bytes": 146276,
+          "sha256": "ff7148981abdf918f2c93330313d4398d78aa07f94450fda7fe29eb7d4f98f63",
+          "triangles": 6342
         },
         {
           "until_m": 20000,
           "file": "cathedral-of-saint-mary-of-the-assumption-3.glb",
-          "bytes": 69100,
-          "sha256": "0f2134b4cfa6219e2de164f38683af3ed3331ec4c0b9fead89f3b9bcd9242ee1",
-          "triangles": 2236
+          "bytes": 71708,
+          "sha256": "445b0150a4980651c17029bf3b198afa6a4ffbdf7f50b35283aaf10f7e306882",
+          "triangles": 2100
         }
       ],
       "collision": [],
       "bounds_m": [
         [
-          -93.43,
-          0.0,
+          -87.623,
+          -0.0,
           -106.635
         ],
         [
           37.115,
-          79.5,
+          87.615,
           0.035
         ]
       ]
@@ -6122,29 +6122,29 @@
         {
           "until_m": 40,
           "file": "st-vincent-de-paul-church-in-san-francisco-0.glb",
-          "bytes": 4983908,
-          "sha256": "184a2ae2a5aa8ffc98066ec38b9bb55eabc20cf66979e4bef39af9af0a4603bb",
+          "bytes": 5045068,
+          "sha256": "23a8462b607308e686ec68278276e58b2a2be5b226a8f0302340fa1cef73ea23",
           "triangles": 178752
         },
         {
           "until_m": 200,
           "file": "st-vincent-de-paul-church-in-san-francisco-1.glb",
-          "bytes": 1394384,
-          "sha256": "fc39f753a2542fee4be1cf3fcc9c015634d1eea4c3bddef45c5110718362137f",
+          "bytes": 1416484,
+          "sha256": "4e650ef5b5d97593a54bade6ab22f25066f418d1fee93dc466dbad59356d2f98",
           "triangles": 44100
         },
         {
           "until_m": 700,
           "file": "st-vincent-de-paul-church-in-san-francisco-2.glb",
-          "bytes": 216248,
-          "sha256": "2f3906a85692c83e5778ecee53a6acd393a3c880c35ef72cba36765401ccc214",
+          "bytes": 221348,
+          "sha256": "e5480254efb861551fe4806af03cc50862a08c8edf5b0c99abb4be06f734d443",
           "triangles": 9248
         },
         {
           "until_m": 20000,
           "file": "st-vincent-de-paul-church-in-san-francisco-3.glb",
-          "bytes": 59348,
-          "sha256": "e25aab32b6ef186de8d20b645f961f93fc1354c7cd8968a5c0d98d568c8fb509",
+          "bytes": 59448,
+          "sha256": "13a944ee2e5ffa53c8a13f38972c5a669b40b4232993bad0632d25f0ffeb1008",
           "triangles": 2044
         }
       ],
@@ -6152,12 +6152,12 @@
       "bounds_m": [
         [
           -0.83,
-          0.0,
+          -0.0,
           -25.074
         ],
         [
           44.957,
-          43.174,
+          49.094,
           0.818
         ]
       ]
@@ -7543,29 +7543,29 @@
         {
           "until_m": 40,
           "file": "mission-high-school-0.glb",
-          "bytes": 3039192,
-          "sha256": "c1a7fbd52c0e9a5f8ea5f610a6f9ed635d2a76301b218cfdbcd0f174b82b7300",
+          "bytes": 3161980,
+          "sha256": "a020e6cb1ce41161de5770c94355c1f2e8e011d94eea8b7767d751fa6e66322d",
           "triangles": 90180
         },
         {
           "until_m": 200,
           "file": "mission-high-school-1.glb",
-          "bytes": 1842324,
-          "sha256": "7590cce819a82798350ff0677c38bf298b6ea01587f7533e75d3945c376407da",
+          "bytes": 1898192,
+          "sha256": "7adcafb303b79973b8d460e17c2898fb102199e8d0056c0e4c7e9cdcea103b6e",
           "triangles": 51334
         },
         {
           "until_m": 700,
           "file": "mission-high-school-2.glb",
-          "bytes": 189600,
-          "sha256": "68b114166e46190a857030996c5ee7123c858a99cb102c8934e7f6030b4eec77",
+          "bytes": 193988,
+          "sha256": "6122d1ed888cc4be3a9596e047733b7b0175f6aaeb9346004a4b2054f87901f9",
           "triangles": 7874
         },
         {
           "until_m": 20000,
           "file": "mission-high-school-3.glb",
-          "bytes": 68368,
-          "sha256": "a3ffe4c45d3c8c54ce48071a344ef372f122b22f9e7e59f082f3f72afb52e1ca",
+          "bytes": 69740,
+          "sha256": "1420b0151fe9dbc089762b4fef34f9cc2d47b44729af4fc33187a8bf62d30cf7",
           "triangles": 2000
         }
       ],
@@ -7578,7 +7578,7 @@
         ],
         [
           72.034,
-          49.89,
+          55.07,
           0.529
         ]
       ]
@@ -7788,42 +7788,42 @@
         {
           "until_m": 40,
           "file": "ucsf-health-st-marys-hospital-0.glb",
-          "bytes": 2658580,
-          "sha256": "de9be729e57539cf1ee85b6efae9ce9e3e6ca6d738cc8e0b89b1cc41593b3b04",
-          "triangles": 89848
+          "bytes": 2892904,
+          "sha256": "9235dd46849be96c1c270f912bc1836fbebbaf097c5f8ad04e50b0f38cedec1b",
+          "triangles": 89864
         },
         {
           "until_m": 200,
           "file": "ucsf-health-st-marys-hospital-1.glb",
-          "bytes": 1459236,
-          "sha256": "09c7bf132b7800fa11c09fdbc2f98efec5d990cd27cad6d4e2d7fdb06d3d3447",
-          "triangles": 49024
+          "bytes": 1557988,
+          "sha256": "1a7e9aa3bb85269b69ceeadd910a98e766b07cb6e51a4fb04d3b4b65aac60520",
+          "triangles": 49040
         },
         {
           "until_m": 700,
           "file": "ucsf-health-st-marys-hospital-2.glb",
-          "bytes": 175296,
-          "sha256": "a26a85b6c0d04b93f3c938a6a5824178d11707e76da3bf2711b42969b64707f0",
-          "triangles": 7990
+          "bytes": 193728,
+          "sha256": "986a12e51cdc03043cfcce75e44a6ee6cd0a7575f2f5a11bc9b1585311c89d61",
+          "triangles": 8006
         },
         {
           "until_m": 20000,
           "file": "ucsf-health-st-marys-hospital-3.glb",
-          "bytes": 62500,
-          "sha256": "6b17f07ca8c4ac82717e8b59f887df0f8ed0b98e7ee4b590ed39bbb8fe055b11",
-          "triangles": 2008
+          "bytes": 71768,
+          "sha256": "3fd4b90e934c747674fbc3e5432b5343c2c82a05ff7733b0945f68757bea5b27",
+          "triangles": 2024
         }
       ],
       "collision": [],
       "bounds_m": [
         [
           -0.83,
-          0.0,
+          -0.0,
           -121.332
         ],
         [
           85.152,
-          53.114,
+          65.914,
           4.921
         ]
       ]
@@ -8474,29 +8474,29 @@
         {
           "until_m": 40,
           "file": "california-pacific-medical-center-0.glb",
-          "bytes": 2227260,
-          "sha256": "e9302644ba3d5020e5597bb53fc4239f7bcd41e7bd1da8f25e0d28026ebd05a0",
-          "triangles": 78020
+          "bytes": 2301280,
+          "sha256": "bcee2c9feea9aec8105c2d92660440809338bb8e0f18a0f78aa9d7f9010944ce",
+          "triangles": 79056
         },
         {
           "until_m": 200,
           "file": "california-pacific-medical-center-1.glb",
-          "bytes": 1499272,
-          "sha256": "8e6592784df095b6ed8b45c03e7c0aa9faa891764f9dbc6e708bba963ff20ccb",
-          "triangles": 49038
+          "bytes": 1542512,
+          "sha256": "338e9a713b4ba9bfef23a39b946c34552a531b0f41b722191ee9ff37ef58d610",
+          "triangles": 49545
         },
         {
           "until_m": 700,
           "file": "california-pacific-medical-center-2.glb",
-          "bytes": 175236,
-          "sha256": "980d442c8b6443ce98f280d4e86df3d1340dc1b2efdbb14e33831c9a6a19b281",
-          "triangles": 8434
+          "bytes": 179176,
+          "sha256": "151918770b022d9bbc474a0a59455760e92048fb60c9b4a38c8a820b2b1d990c",
+          "triangles": 8432
         },
         {
           "until_m": 20000,
           "file": "california-pacific-medical-center-3.glb",
-          "bytes": 55084,
-          "sha256": "4bf8a52586dcbeb81b432e723999ec3fee2effb84298dbbf68f3ceb8af2437ab",
+          "bytes": 55944,
+          "sha256": "de612132f7d84ec387d97c7f31c23205177b999f1c39e502c8c9f2ca154b3e19",
           "triangles": 1944
         }
       ],
@@ -8509,7 +8509,7 @@
         ],
         [
           20.515,
-          53.837,
+          63.837,
           -0.0
         ]
       ]
@@ -9454,29 +9454,29 @@
         {
           "until_m": 40,
           "file": "yerba-buena-center-for-the-arts-w24563073-0.glb",
-          "bytes": 1025308,
-          "sha256": "14d876663825727e4b978d62105eb88398b270d5eda04da5a17c76df388b9352",
+          "bytes": 1047496,
+          "sha256": "64e89ff04e6cd2bd3dffbe486335fc9520d79a35096cf040d9244ce7d0708eb3",
           "triangles": 26468
         },
         {
           "until_m": 200,
           "file": "yerba-buena-center-for-the-arts-w24563073-1.glb",
-          "bytes": 913288,
-          "sha256": "1647ffa32ac2c0b22de7a30f7978f46daf5a491c5cd09bf27d6da64fa58475f9",
+          "bytes": 933328,
+          "sha256": "4a984ddae00fdb0799fb6770f9805987ea825bfb618f3f32e64b004d558ea320",
           "triangles": 22646
         },
         {
           "until_m": 700,
           "file": "yerba-buena-center-for-the-arts-w24563073-2.glb",
-          "bytes": 146960,
-          "sha256": "100e5a474e704f1bbd2404924f225734cd5a03a40c1d8328603952aed7f0195f",
+          "bytes": 149316,
+          "sha256": "88b77f4cffff8e50126a4f8af8727cbe0c793d2f1b252bfcfe514177edd39e1f",
           "triangles": 5380
         },
         {
           "until_m": 20000,
           "file": "yerba-buena-center-for-the-arts-w24563073-3.glb",
-          "bytes": 79620,
-          "sha256": "35431ec9f324955b229a023a466017b36c62c64ccebca32f6dd884e9998a24a6",
+          "bytes": 80424,
+          "sha256": "eba1a0a609c284d680c44a8bc05de990a6d963c47d9833ea6360739a2fbd4646",
           "triangles": 1863
         }
       ],
@@ -10042,29 +10042,29 @@
         {
           "until_m": 40,
           "file": "hilton-san-francisco-union-square-0.glb",
-          "bytes": 1011420,
-          "sha256": "7705a72b573f3cb4f7ad1d5315f281718895aa2b0ad9411bb949565e7f9a042f",
-          "triangles": 34174
+          "bytes": 1315800,
+          "sha256": "63670314af45067f747fd620596354b38ef184d7fb11bf6e020d5a2997cd0fef",
+          "triangles": 39073
         },
         {
           "until_m": 200,
           "file": "hilton-san-francisco-union-square-1.glb",
-          "bytes": 864392,
-          "sha256": "7556911fed6eefb80b3cb5cce18e015cb5daad10f3f7dfc3904be37661374ef5",
-          "triangles": 29396
+          "bytes": 991280,
+          "sha256": "dc3e18317c2ca92b01c8b4de508d5717d393fe2c524213e3e3fbda78f6e0211d",
+          "triangles": 30780
         },
         {
           "until_m": 700,
           "file": "hilton-san-francisco-union-square-2.glb",
-          "bytes": 156044,
-          "sha256": "3d6940177a0f090ae12bc4aad0db0ef759cd7dd2b6d302a889f788f9cfcb8045",
-          "triangles": 8120
+          "bytes": 172964,
+          "sha256": "4c1811d54ca1debb9e54fedf337544ab088c70641912dba39d7e1567b288506c",
+          "triangles": 8650
         },
         {
           "until_m": 20000,
           "file": "hilton-san-francisco-union-square-3.glb",
-          "bytes": 64896,
-          "sha256": "9453c43ea45b5c3f6e3b794c89e6d73536313e9ddccee033786383954706b8f1",
+          "bytes": 66760,
+          "sha256": "fc1ccee226f6aa714e645fed14fae8eced756fd3a0552e6d2e908097684165a5",
           "triangles": 2074
         }
       ],
@@ -10077,7 +10077,7 @@
         ],
         [
           80.979,
-          93.605,
+          97.805,
           0.506
         ]
       ]
