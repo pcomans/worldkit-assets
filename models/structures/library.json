@@ -5926,8 +5926,8 @@
         {
           "until_m": 40,
           "file": "555-mission-street-0.glb",
-          "bytes": 3248240,
-          "sha256": "4299937288e68cad0b0c85955c88541012d60a95bc0e30629747c7bcb06fd3fa",
+          "bytes": 3260160,
+          "sha256": "18ef09e6c5ece3d5746acd08e0f125a7a09cab23d7a4234ed125436434079a9a",
           "triangles": 137090
         },
         {
@@ -8180,16 +8180,16 @@
         {
           "until_m": 40,
           "file": "580-california-street-0.glb",
-          "bytes": 1523312,
-          "sha256": "fb1acaae74764385df8233f051406554bf789d9bce0df1a281f204e987662305",
-          "triangles": 35032
+          "bytes": 1519680,
+          "sha256": "873346bcc660b49b2d5eb4fd1b5597bd17f567bd90632d2261cdef3a09fe1020",
+          "triangles": 34624
         },
         {
           "until_m": 200,
           "file": "580-california-street-1.glb",
-          "bytes": 1354880,
-          "sha256": "077fdfce16c1e73a702ff051aae17952807e186053981fa5b372f94c439fee59",
-          "triangles": 31469
+          "bytes": 1351248,
+          "sha256": "a3a27cc6c66c862a4c2ae60d0865e5b46ea943cc86212f983aa2c2baf0d5ac05",
+          "triangles": 31061
         },
         {
           "until_m": 700,
@@ -8621,9 +8621,9 @@
         {
           "until_m": 40,
           "file": "505-montgomery-street-0.glb",
-          "bytes": 2995392,
-          "sha256": "3bc204571af18b2422933ffa9299462d98fcee4be907cfdf0c69caba619c9ba2",
-          "triangles": 89656
+          "bytes": 3005688,
+          "sha256": "4d8d8e4a6c6cad5b7ca4b961a9af6f0ff7e32c6e6a8016f60a395f9b3c11144f",
+          "triangles": 89860
         },
         {
           "until_m": 200,
@@ -8670,16 +8670,16 @@
         {
           "until_m": 40,
           "file": "mckesson-plaza-0.glb",
-          "bytes": 2739316,
-          "sha256": "aea997ab39fa2bde9bce4b7b1c6ad185a95993bfdf4af9d462964fc077610c55",
-          "triangles": 81820
+          "bytes": 2689676,
+          "sha256": "3d480186f138e1c3f5aca5e6d839f5007fa35e722b32a16de6c2712b848b7724",
+          "triangles": 80380
         },
         {
           "until_m": 200,
           "file": "mckesson-plaza-1.glb",
-          "bytes": 1844340,
-          "sha256": "d9e0bf7299f05920d87f507f7bf19724f7d3d3d8d5fea53e4d505aaf3def224a",
-          "triangles": 51652
+          "bytes": 1794536,
+          "sha256": "7c652d61f202c5677e59705d9195db73686db81a43997726c2f94a843738afdf",
+          "triangles": 50212
         },
         {
           "until_m": 700,
@@ -8719,16 +8719,16 @@
         {
           "until_m": 40,
           "file": "50-california-street-0.glb",
-          "bytes": 2832136,
-          "sha256": "9015b5ec845e8a6fbc6036bd6e2f4250cc1de92c4f61cdc76b485825e54781fe",
-          "triangles": 85436
+          "bytes": 2851712,
+          "sha256": "5a15764a16644bc806d7409aeb22c99153dfd98d530ad300e8056f948fa22a86",
+          "triangles": 86364
         },
         {
           "until_m": 200,
           "file": "50-california-street-1.glb",
-          "bytes": 1633176,
-          "sha256": "98c970a03042d17712742941990a2f76470c936679ff05ee237b1e73e4e34fc3",
-          "triangles": 47024
+          "bytes": 1647384,
+          "sha256": "67f9334a6d20f0169c12c1eea3c708622cf797576d6c0c81aa67adac1a2ce480",
+          "triangles": 47636
         },
         {
           "until_m": 700,
@@ -9209,30 +9209,30 @@
         {
           "until_m": 40,
           "file": "44-montgomery-0.glb",
-          "bytes": 1165316,
-          "sha256": "135f157dd4ed1259faa30cf294c66791c125c64f9d2d55d2331dd3d9dac1d994",
-          "triangles": 33696
+          "bytes": 1191132,
+          "sha256": "21718c1586ce9ac81126d9fe244f8c77ade4030b6e8d43f0907f9ca0d469df8d",
+          "triangles": 33816
         },
         {
           "until_m": 200,
           "file": "44-montgomery-1.glb",
-          "bytes": 1020976,
-          "sha256": "4eeb028c4e6cdc7fe71093dd042808fd7f250cfa727b38c006c98c24370f4195",
-          "triangles": 28210
+          "bytes": 1046648,
+          "sha256": "36ea629595b10a67f6d625f47ffb46bd83fde28c7e12f1a6fc3e0dab26160a97",
+          "triangles": 28314
         },
         {
           "until_m": 700,
           "file": "44-montgomery-2.glb",
-          "bytes": 132212,
-          "sha256": "056ef54c163694c840c676a72195078acea3b4247780e8d3464fd5fc0dcfce96",
-          "triangles": 5675
+          "bytes": 132416,
+          "sha256": "18fbd08c2fdc61da38636e9ad703695072170867b76f60d7e81b37a08c4f4044",
+          "triangles": 5691
         },
         {
           "until_m": 20000,
           "file": "44-montgomery-3.glb",
-          "bytes": 69716,
-          "sha256": "c09d74daa68c44dcfafd4eb7a82325d5b0176015b544ac01f636cc235846d6be",
-          "triangles": 2139
+          "bytes": 69900,
+          "sha256": "058b2066ad64545311a807eb921af5dc1632f74bc2ec18fdb702181692b1b2f0",
+          "triangles": 2155
         }
       ],
       "collision": [],
