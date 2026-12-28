@@ -10728,16 +10728,16 @@
         {
           "until_m": 55,
           "file": "grace-cathedral-0.glb",
-          "bytes": 7610588,
-          "sha256": "19278a2aeff736ae2be884833de42ef58e5353d1e8d9b9e04f9b41d09186751d",
-          "triangles": 111752
+          "bytes": 8462892,
+          "sha256": "13b48d036702f0cbdcaf96a43d753d3404a1bb8f45807c5f5fbb9c520e698d5f",
+          "triangles": 123764
         },
         {
           "until_m": 215,
           "file": "grace-cathedral-1.glb",
-          "bytes": 3065564,
-          "sha256": "68c134b9932f3d004c17a2169ed0c60c5bc91ff43f556f437164687259dc1ca8",
-          "triangles": 43816
+          "bytes": 3307628,
+          "sha256": "0b911e2dc19d9e1910335687e1711b781adc87e5ffd5a7370d9308df0deea02a",
+          "triangles": 47172
         },
         {
           "until_m": 750,
