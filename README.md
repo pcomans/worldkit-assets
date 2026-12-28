@@ -44,7 +44,7 @@ we hold rights in it.
 | Folder | What you get |
 | --- | --- |
 | [`market/`](market) | Twelve counter goods in metres, with embedded textures. [Dimensions and triangle counts](market/catalog.json) and [exporter](studies/market-goods). |
-| [`blender/`](blender) | The original Blender files of the landmarks and street structures. [How they are set up](blender/README.md). The trees' Blender files are [a download of their own](https://github.com/pcomans/worldkit-assets/releases/tag/tree-blender-files-1), because some are too big for a Git repository. |
+| [`blender/`](blender) | The original Blender files of the landmarks, street structures and fire hydrants. [How they are set up](blender/README.md). The trees' Blender files are [a download of their own](https://github.com/pcomans/worldkit-assets/releases/tag/tree-blender-files-1), because some are too big for a Git repository. |
 | [`trees/`](trees) | 159 trees in 53 species and named hybrids, as GLB files in metres. [`models.json`](trees/models.json) lists each tree's height, crown and size. `unknown/` is a stand-in for trees of no known species. |
 | [`studies/`](studies) | The Blender generator that grows the Monterey cypresses, with its references and review renders. Its code is under the MIT license. |
 | [`models/structures/`](models/structures) | 102 San Francisco buildings (family `landmark`) and 20 fuel stations, bus shelters and other street structures, each with four distance levels. See the [source recipes](studies/structures). |
