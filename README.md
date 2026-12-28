@@ -14,7 +14,8 @@ species.*
 ## License and credit
 
 **The license is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).**
-It covers the models, their Blender files and the textures. You can use,
+It covers the models, their Blender files, the textures and the
+[Painted Ladies script](blender/README.md#make-your-own-victorian). You can use,
 change and sell work made with them, also commercially. In return, you must
 give credit. Copy this line:
 

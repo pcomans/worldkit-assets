@@ -4,6 +4,7 @@ The original Blender files of the models in [`models/structures/`](../models/str
 Each has the same name as its GLB files. Saved with Blender 5.3.
 
 - [`landmarks/`](landmarks): 102 San Francisco buildings
+- [`painted-ladies/`](painted-ladies): the script that makes the seven Painted Ladies, and new houses like them
 - [`structures/`](structures): fuel stations, bus shelters, bike docks and other street structures
 
 The trees' files are in [a release](https://github.com/pcomans/worldkit-assets/releases/tag/tree-blender-files-1).
@@ -18,6 +19,26 @@ have no Blender file. Their GLB files import into Blender.
   others in the Outliner.
 - A material is named after its texture in [`textures/swatches/`](../textures/swatches). The file
   holds a small copy of the color picture. That folder has the full size, with normal and roughness maps.
+
+## Make your own Victorian
+
+![Five colorful Victorian houses on a sloping street, each with different colors, porches and gables](painted-ladies/made-up-houses.jpg)
+
+*These five houses don't exist. They are settings of the script.*
+
+[`painted_ladies.py`](painted-ladies/painted_ladies.py) makes 710 to 722 Steiner Street. Porch, balcony,
+gable, attic window, garage door and colors are settings, listed at the top of the file. It needs Blender 5.3
+and no other files.
+
+1. Copy the entry `my-house` in `HOUSES`, give it a name, and change its settings.
+2. Run `blender --background --python painted_ladies.py -- my-house` with your name. It saves
+   `painted-lady-my-house.blend` in the current folder.
+
+Or open the script in Blender's Text Editor, set `HOUSE`, and press Run Script.
+
+The houses have plain colors. The names of the materials are those of the textures in
+[`textures/swatches/`](../textures/swatches), except for colors you add yourself. 722 on the corner has its own
+floor plan, so only its colors are settings. The credit below also goes with the houses you make.
 
 ## License and credit
 
