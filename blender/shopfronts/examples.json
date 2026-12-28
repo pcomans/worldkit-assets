@@ -1,0 +1,1199 @@
+[
+ {
+  "id": "tea",
+  "tags": {
+   "amenity": "cafe",
+   "cuisine": "bubble_tea"
+  },
+  "seed": 9,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ],
+  "choices": {
+   "paint": "colour",
+   "entry": "left",
+   "security": "clear",
+   "awning": "stripe",
+   "greenery": "planters",
+   "lighting": "spots"
+  }
+ },
+ {
+  "id": "pizza",
+  "tags": {
+   "amenity": "restaurant",
+   "cuisine": "pizza"
+  },
+  "seed": 10,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "apartments",
+  "tags": {
+   "building": "apartments"
+  },
+  "seed": 11,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    16,
+    0
+   ],
+   [
+    16,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 4,
+  "height_m": 14,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ],
+  "choices": {
+   "fire_escape": "yes",
+   "ornament": "ornate",
+   "wall_material": "brick",
+   "ground_frontage": "ordinary_windows",
+   "main_entrance": "portal"
+  }
+ },
+ {
+  "id": "thai",
+  "tags": {
+   "amenity": "restaurant",
+   "cuisine": "thai"
+  },
+  "seed": 12,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "indian",
+  "tags": {
+   "amenity": "restaurant",
+   "cuisine": "indian"
+  },
+  "seed": 13,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "cafe",
+  "tags": {
+   "amenity": "cafe"
+  },
+  "seed": 14,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "salon",
+  "tags": {
+   "shop": "hairdresser"
+  },
+  "seed": 15,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "grocery",
+  "tags": {
+   "shop": "convenience"
+  },
+  "seed": 16,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "market",
+  "tags": {
+   "shop": "supermarket"
+  },
+  "seed": 17,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "tags": {
+   "amenity": "bank"
+  },
+  "seed": 18,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "boutique",
+  "tags": {
+   "shop": "clothes"
+  },
+  "seed": 19,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "bar",
+  "tags": {
+   "amenity": "bar"
+  },
+  "seed": 20,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "laundry",
+  "tags": {
+   "shop": "laundry"
+  },
+  "seed": 21,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "bakery",
+  "tags": {
+   "shop": "bakery"
+  },
+  "seed": 22,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "gym",
+  "tags": {
+   "leisure": "fitness_centre"
+  },
+  "seed": 23,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "pharmacy",
+  "tags": {
+   "amenity": "pharmacy"
+  },
+  "seed": 24,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "store",
+  "tags": {
+   "shop": "yes"
+  },
+  "seed": 25,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "pickup",
+  "tags": {
+   "amenity": "fast_food"
+  },
+  "seed": 124,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ },
+ {
+  "id": "vacant",
+  "tags": {
+   "shop": "vacant"
+  },
+  "seed": 125,
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    10,
+    18
+   ],
+   [
+    0,
+    18
+   ]
+  ],
+  "front": 0,
+  "storeys": 2,
+  "height_m": 7.8,
+  "sides": [
+   {
+    "kind": "street",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "yard",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   },
+   {
+    "kind": "party",
+    "ground": [
+     0,
+     0
+    ],
+    "free_above_m": 0
+   }
+  ]
+ }
+]
