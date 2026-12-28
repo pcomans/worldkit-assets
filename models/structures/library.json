@@ -5730,29 +5730,29 @@
         {
           "until_m": 40,
           "file": "cathedral-of-saint-mary-of-the-assumption-0.glb",
-          "bytes": 3215612,
-          "sha256": "91cd6c5f2e5f8aa6c02e394bf7e247efc0a8a0f879f915a6c383c52d0d018cad",
-          "triangles": 73168
+          "bytes": 3217116,
+          "sha256": "65feb4291a913db9e52b55330f8a8013615b0be5fa876b18ffa1e899faf4bb58",
+          "triangles": 73208
         },
         {
           "until_m": 200,
           "file": "cathedral-of-saint-mary-of-the-assumption-1.glb",
-          "bytes": 1773224,
-          "sha256": "3ac68fc6408e1352a66b4cff7114d04503cac64e211569721c7cae5bbdf2efe0",
-          "triangles": 42136
+          "bytes": 1774608,
+          "sha256": "bee91dd292b78cd57086e7a5bbe5d879f20bdaf1995ad90bf0c1d5c67dd63187",
+          "triangles": 42168
         },
         {
           "until_m": 700,
           "file": "cathedral-of-saint-mary-of-the-assumption-2.glb",
-          "bytes": 146204,
-          "sha256": "9993373f22aa7e047cdcc87fab48ef001d950198ad87c516980d371e55cb6779",
+          "bytes": 146276,
+          "sha256": "ff7148981abdf918f2c93330313d4398d78aa07f94450fda7fe29eb7d4f98f63",
           "triangles": 6342
         },
         {
           "until_m": 20000,
           "file": "cathedral-of-saint-mary-of-the-assumption-3.glb",
-          "bytes": 71780,
-          "sha256": "f48c4ddb7d79dfeaf477b574e5d31db3c65f0ae46b071ea852b5ecb686a12a37",
+          "bytes": 71708,
+          "sha256": "445b0150a4980651c17029bf3b198afa6a4ffbdf7f50b35283aaf10f7e306882",
           "triangles": 2100
         }
       ],
