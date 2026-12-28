@@ -6661,9 +6661,9 @@
         {
           "until_m": 40,
           "file": "parc-55-hilton-hotel-0.glb",
-          "bytes": 7201332,
-          "sha256": "2817f9538712aed821d2e59c8a93c1e53c0880ca0b0c8841fcfdab9ddc49c0a7",
-          "triangles": 265518
+          "bytes": 7287384,
+          "sha256": "685f0f7414adf4e76cf9e97126e6acc1219d47fffb113806b5d8e2a39dbc55ec",
+          "triangles": 268226
         },
         {
           "until_m": 200,
