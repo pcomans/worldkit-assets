@@ -25,3 +25,28 @@ for (let i = 0; i < 4; i++) {
     }
   });
 }
+
+test("near surfaces share PBR images and drop detail at distance", () => {
+  for (let level = 0; level < 4; level++) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const images = doc.images ?? [];
+    assert.ok(images.length <= [27, 9, 0, 0][level]);
+    if (level > 1) continue;
+    const seen = new Set();
+    for (const {bufferView} of images) {
+      const {byteOffset, byteLength} = doc.bufferViews[bufferView];
+      const start = 28 + bytes.readUInt32LE(12) + byteOffset;
+      seen.add(bytes.subarray(start, start + byteLength).toString("base64"));
+    }
+    assert.equal(seen.size, images.length);
+    for (const p of doc.meshes[0].primitives) {
+      const m = doc.materials[p.material];
+      if (m.name.startsWith("letter")) continue;
+      const paint = m.pbrMetallicRoughness;
+      assert.ok(paint.baseColorTexture && Number.isInteger(p.attributes.TEXCOORD_0), m.name);
+      assert.equal(!!m.normalTexture, level === 0, m.name);
+      assert.equal(!!paint.metallicRoughnessTexture, level === 0, m.name);
+    }
+  }
+});

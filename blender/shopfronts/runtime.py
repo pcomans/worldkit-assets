@@ -1,5 +1,8 @@
 """Blender component library. Run with the harness checkout as the argument."""
-import json, subprocess, sys
+import json, sys
+from functools import cache
+from io import BytesIO
+from PIL import Image, ImageOps, ImageStat
 from pathlib import Path
 import bpy
 from fontTools.ttLib import TTFont
@@ -7,7 +10,7 @@ import apartments, parts
 
 root = Path(__file__).resolve().parent
 sys.path.insert(0, str(Path(sys.argv[1]) / "tools/lib"))
-from structure_export import write_glb, srgb
+from structure_export import Finish, write_glb, srgb
 
 out = root.parents[1] / "models/structures"
 shop = json.loads((root / "parts.json").read_text())
@@ -31,6 +34,64 @@ for paint, keys in [
     roles.update(dict.fromkeys(keys.split(),paint))
 
 
+def surface(key, color):
+    if key == "tile":
+        return "tile"
+    if key in ("slate", "plaster"):
+        return "mineral"
+    if key in ("chalk", "peach"):
+        return "wood_siding.1"
+    if key == "green" or key == "iron":
+        return "wood"
+    if key == "stripe3" or color in ("green", "rust"):
+        return "cloth"
+    if key.startswith("wood") and color == "slate":
+        return "wood"
+    return {"glass": "glass", "glazing": "glass", "oak": "wood",
+            "iron": "zinc", "brass": "zinc", "slate": "zinc",
+            "plaster": "mineral", "shade": "wood"}.get(color, "paint")
+
+
+@cache
+def swatch(name, level):
+    # All parts using a finish share these image bytes, including different paints.
+    folder = root.parents[1] / "textures/swatches" / (name if "." in name else "finish." + name)
+    tile = name == "tile"
+    repeat = 1.8 if tile else json.loads((folder / "texture.json").read_text())["tile_m"]
+    size = 96 if level else (512 if name in ("tile", "mineral", "wood", "wood_siding.1") else 256)
+
+    def read(channel, pixels):
+        path = root / f"tile.{channel}.png" if tile else folder / f"{channel}.png"
+        with Image.open(path) as image:
+            return image.convert("RGB").resize((pixels, pixels), Image.Resampling.LANCZOS)
+
+    def encode(image, fmt="PNG"):
+        buf = BytesIO()
+        image.save(buf, fmt, quality=91)
+        return buf.getvalue()
+
+    base = read("basecolor", size)
+    if not tile:
+        # Centre the fal swatch on a light neutral so the original paints keep
+        # their hue. Retain grain, water marks and irregular mineral deposits.
+        gray = ImageOps.grayscale(base)
+        mean = ImageStat.Stat(gray).mean[0]
+        contrast = {"mineral": 1.45, "wood": 1.8, "glass": 1}.get(name, 1.4)
+        base = gray.point(lambda x: 224 + (x - mean) * contrast).convert("RGB")
+    colour = encode(base, "JPEG")
+    if level:
+        return Finish(repeat, colour)
+    normal = read("normal", 256)
+    rough = read("roughness", 128).getchannel("R")
+    # glTF reads roughness from green and metallic from blue.
+    white = Image.new("L", rough.size, 255)
+    packed = Image.merge("RGB", (white, rough, white))
+    return Finish(repeat, colour, encode(normal), encode(packed))
+
+
+textures = {}
+
+
 def emit(key, groups, level):
     for role, vertices, faces in groups:
         if not faces:
@@ -44,6 +105,17 @@ def emit(key, groups, level):
             mat = bpy.data.materials.new(label)
             mat.diffuse_color = [srgb(c/255) for c in bytes.fromhex(paints[color])] + [0.15 if color == "glazing" else 1]
             mat.roughness = 0.24 if color in ("glass", "glazing") else 0.72
+            if level < 2 and not key.startswith("letter"):
+                name = surface(key, color)
+                textures[label] = swatch(name, level)
+                tint = [1.] * 3 if name == "tile" else [
+                    min(1., v / srgb(224/255)) for v in mat.diffuse_color[:3]]
+                mat.diffuse_color = tint + [mat.diffuse_color[3]]
+                mat.metallic = (0.72 if color == "brass" else 0.32) if name == "zinc" else 0.
+                if not level:
+                    mat.roughness = 1.
+            elif key == "tile":
+                mat.diffuse_color = [srgb(c/255) for c in (49, 94, 104)] + [1.]
         mesh = bpy.data.meshes.new(label)
         mesh.from_pydata(vertices, [], faces)
         mesh.update()
@@ -91,8 +163,7 @@ def level_file(level, reach):
             if key.startswith("stock-") and (not key.endswith("1") or key[6:-1] in {"bar", "cafe", "restaurant", "grocery", "bakery", "clothing"}):
                 emit(key, parts.make(key,shop[key],level),level)
         alphabet(level)
-    jpg = subprocess.check_output(["magick", str(root/"tile.basecolor.png"), "-resize","256x256","-strip","jpeg:-"])
-    model = write_glb(out / f"{name}-{level}.glb", list(bpy.context.scene.objects), {f"tile:chalk{level}": (1,jpg)})
+    model = write_glb(out / f"{name}-{level}.glb", list(bpy.context.scene.objects), textures)
     return dict(model,until_m=reach)
 
 

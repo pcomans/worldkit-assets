@@ -47,3 +47,9 @@ Run `python runtime.py "$WORLDKIT"` from this folder with the same environment p
 The player selects one library by camera distance to the lot. From near to far the limits are 35, 95, 220 and 2000 metres. Each component can span multiple material slots. The material name has the form `component:paintL` where the digit L identifies the original authored level. Each repeated part uses the same mesh and material handles. The front faces Blender -Y. Unit walls start at their lower left street corner and extend inward along +Y. The storefront inserts and apartment windows are centred at their sill.
 
 The neutral alphabet uses the shared Blender lettering helper with Open Sans SemiBold. Its character keys carry the Unicode scalar and advance in thousandths of an em. Names come from the map. No brand art, photographs or per-address textures are packed. The ceramic base uses the generated tile described in `tile.json`.
+
+### Shared surface maps
+
+The first two levels reuse the asset store’s fal PATINA swatches for grain, painted siding, mineral walls, paint, zinc, cloth and dusty glass, plus the glazed tile above. The exporter centres the luminance of tintable finishes before applying the component paint. Grout and glaze keep their original colour. Each image occurs once within its GLB, including when several components have the same finish.
+
+At 35 m and closer, the kit includes colour, tangent-space normal and roughness maps. Roughness is in the green channel and blue is white so the material’s metallic factor controls metalness. The next level uses a separate 96 px colour preview. The two farthest levels use constant colours. Lettering stays solid. The exporter projects faces in metres using the swatch repeat. The player adjusts the repeat on stretched unit boxes in quarter-octave increments so similar spans share geometry. The size of each placed building stays exact.
