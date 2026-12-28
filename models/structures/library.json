@@ -6073,23 +6073,23 @@
         {
           "until_m": 40,
           "file": "st-josephs-hospital-0.glb",
-          "bytes": 6448620,
-          "sha256": "8ac336be423b4d3a965549a068ff782b91df1ed3058231ab45b2b105b671cbbc",
-          "triangles": 179680
+          "bytes": 6310424,
+          "sha256": "cfe3e5dfb10bd4b097380eed47323123365fbf9937edeb82d30bcd45b63807cd",
+          "triangles": 175664
         },
         {
           "until_m": 200,
           "file": "st-josephs-hospital-1.glb",
-          "bytes": 2007772,
-          "sha256": "bc768e3b5e754c319cd261fe64aeb0bc5c7103b883673882fbc3ead663d469a3",
-          "triangles": 54320
+          "bytes": 1962200,
+          "sha256": "d2ffe6e986e4514287680304122d10bd34b3fbb615e527ce92ac66f0bcc91f19",
+          "triangles": 52944
         },
         {
           "until_m": 700,
           "file": "st-josephs-hospital-2.glb",
-          "bytes": 231784,
-          "sha256": "6514ff75e26b2f0c84a33a41b080e390b9ea44947d0edc475a622d14badf1234",
-          "triangles": 7832
+          "bytes": 224676,
+          "sha256": "fa718319795c766e46b818424274429563dd483f0ed42f13f6ee12c2de773087",
+          "triangles": 7552
         },
         {
           "until_m": 20000,
