@@ -10522,6 +10522,202 @@
           2.58
         ]
       ]
+    },
+    {
+      "name": "345-spear-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "345-spear-street-0.glb",
+          "bytes": 8647820,
+          "sha256": "72cf3c35bc1bd3bdad810501a96ced6331a8d02038da714d54d5b14f52a0b8af",
+          "triangles": 118348
+        },
+        {
+          "until_m": 200,
+          "file": "345-spear-street-1.glb",
+          "bytes": 3978608,
+          "sha256": "fccda2d6e6648b0a04c594bf71877cecdb8845dfd55e73d19ca3e62cd9a3030b",
+          "triangles": 52776
+        },
+        {
+          "until_m": 700,
+          "file": "345-spear-street-2.glb",
+          "bytes": 493216,
+          "sha256": "4ea2f9228569ea83f995cfbc8f8accd5e3a9b9c7f043872d6f448b8f2220fe2d",
+          "triangles": 8168
+        },
+        {
+          "until_m": 20000,
+          "file": "345-spear-street-3.glb",
+          "bytes": 150888,
+          "sha256": "42c3014cebdd033e4ae46a9ddce1f776c9c9dc8946aae39efd53372f51c9b1c8",
+          "triangles": 2480
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.245,
+          0.0,
+          -85.017
+        ],
+        [
+          97.192,
+          63.168,
+          0.745
+        ]
+      ]
+    },
+    {
+      "name": "treasure-island-building-1",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "treasure-island-building-1-0.glb",
+          "bytes": 7162472,
+          "sha256": "e01472b3f87fdf748f6971bbfbe63febbd67ffc4bcacd6893c07c98d51e693bd",
+          "triangles": 100642
+        },
+        {
+          "until_m": 200,
+          "file": "treasure-island-building-1-1.glb",
+          "bytes": 3651576,
+          "sha256": "feefc8d9286d49df7c16a9cce64fb83b5f851f9cbe01ccecb4f4c11cab9fe3b4",
+          "triangles": 50628
+        },
+        {
+          "until_m": 700,
+          "file": "treasure-island-building-1-2.glb",
+          "bytes": 470900,
+          "sha256": "ed5608f4024b03953a43d6ce255adf909c3c27dfa8e81a22d391a44241d089f7",
+          "triangles": 8260
+        },
+        {
+          "until_m": 20000,
+          "file": "treasure-island-building-1-3.glb",
+          "bytes": 136544,
+          "sha256": "59f91bbf9f259f68135126d4d8a17d81edf599d958c1b8707befce2faef2abd3",
+          "triangles": 2152
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.262,
+          0.0,
+          -64.466
+        ],
+        [
+          118.582,
+          32.16,
+          6.738
+        ]
+      ]
+    },
+    {
+      "name": "101-california-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "101-california-street-0.glb",
+          "bytes": 8435188,
+          "sha256": "d2a3dfb8c96d0fcffa1d7722482b7b52b64b2ec9c7c0c2bef494586eb706e120",
+          "triangles": 118682
+        },
+        {
+          "until_m": 200,
+          "file": "101-california-street-1.glb",
+          "bytes": 3747008,
+          "sha256": "40fc964493ccdf3b07fb85a268f9b860e3cf33a62dd55fd950371a441e7a82d9",
+          "triangles": 54940
+        },
+        {
+          "until_m": 700,
+          "file": "101-california-street-2.glb",
+          "bytes": 576124,
+          "sha256": "be8c7087fcedb14d85ecb5bf50110cf23c7708943f5886a37fc3584d086a36b7",
+          "triangles": 9950
+        },
+        {
+          "until_m": 20000,
+          "file": "101-california-street-3.glb",
+          "bytes": 129980,
+          "sha256": "03f4c710f98c2c0e73c4d697e7969765aa790283d5cf0ceae21e8915a0f19691",
+          "triangles": 2146
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.05,
+          0.0,
+          -84.441
+        ],
+        [
+          84.123,
+          185.755,
+          0.615
+        ]
+      ]
+    },
+    {
+      "name": "201-mission-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 40,
+          "file": "201-mission-street-0.glb",
+          "bytes": 5943644,
+          "sha256": "4a7355a0eae20baa033f3a6013ed51dcd95e80294794263a7a386b886568951b",
+          "triangles": 81202
+        },
+        {
+          "until_m": 200,
+          "file": "201-mission-street-1.glb",
+          "bytes": 3140860,
+          "sha256": "628cb8a5b2f1870046346c8fdca1fbf1e99878fb517283b363e487fc021bd4df",
+          "triangles": 45932
+        },
+        {
+          "until_m": 700,
+          "file": "201-mission-street-2.glb",
+          "bytes": 509744,
+          "sha256": "ea8a5313773dff42c5013e0ed475c4257a14defb9da529ac4688010ee0ea0d5b",
+          "triangles": 8452
+        },
+        {
+          "until_m": 20000,
+          "file": "201-mission-street-3.glb",
+          "bytes": 199044,
+          "sha256": "d256c043c8baac9b9508412a15904273df8d55992cf4e8ce7f579bddbb9f69cc",
+          "triangles": 2944
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.097,
+          0.0,
+          -54.678
+        ],
+        [
+          99.512,
+          135.683,
+          0.202
+        ]
+      ]
     }
   ]
 }
