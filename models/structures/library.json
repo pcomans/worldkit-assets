@@ -10867,6 +10867,55 @@
       ]
     },
     {
+      "name": "salesforce-transit-center",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 55,
+          "file": "salesforce-transit-center-0.glb",
+          "bytes": 23006332,
+          "sha256": "72c2533f2c898d8fe0e6a503e7bfe71c0b3efbe2265f3025b91581c8e6a4c4f7",
+          "triangles": 397640
+        },
+        {
+          "until_m": 215,
+          "file": "salesforce-transit-center-1.glb",
+          "bytes": 8539652,
+          "sha256": "0b00d2f60f43de87d56169a7d0a32ac55528c86bdd6f3b99e11f8f96a14cb83d",
+          "triangles": 126352
+        },
+        {
+          "until_m": 750,
+          "file": "salesforce-transit-center-2.glb",
+          "bytes": 1506960,
+          "sha256": "2b8bef1daa9fdadded8207f0ea6d9e63c9b4347fb83836ed2631b1ea353d21dc",
+          "triangles": 27396
+        },
+        {
+          "until_m": 20000,
+          "file": "salesforce-transit-center-3.glb",
+          "bytes": 714936,
+          "sha256": "c84845b1aee004bb88c2b16f0ceb63bba8be2300f3a4b5e528f42f076530b774",
+          "triangles": 13008
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -227.004,
+          0.162,
+          -387.842
+        ],
+        [
+          38.657,
+          50.848,
+          -1.219
+        ]
+      ]
+    },
+    {
       "name": "street-front",
       "config": {
         "family": "facade"
