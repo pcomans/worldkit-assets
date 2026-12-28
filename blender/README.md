@@ -3,7 +3,7 @@
 The original Blender files of the models in [`models/structures/`](../models/structures).
 Each has the same name as its GLB files. Saved with Blender 5.3.
 
-- [`landmarks/`](landmarks): 105 San Francisco buildings
+- [`landmarks/`](landmarks): 106 San Francisco buildings
 - [`painted-ladies/`](painted-ladies): the script that makes the seven Painted Ladies, and new houses like them
 - [`structures/`](structures): fuel stations, bus shelters, bike docks and other street structures
 - [`street-objects/`](street-objects): San Francisco's fire hydrants, the ordinary one and the
