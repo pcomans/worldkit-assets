@@ -6759,29 +6759,29 @@
         {
           "until_m": 40,
           "file": "hilton-san-francisco-financial-district-0.glb",
-          "bytes": 6826980,
-          "sha256": "feea4fd5434696d1dd360200f451515c4ec4e820e0c364f62895926786acc841",
+          "bytes": 6852956,
+          "sha256": "a90a1448599e0afe91cc0f5f7e7843215548f6e662c8992d13678340df3587ee",
           "triangles": 217120
         },
         {
           "until_m": 200,
           "file": "hilton-san-francisco-financial-district-1.glb",
-          "bytes": 1691120,
-          "sha256": "f815e8b4c96adce93e9a9d6efd594f8854ba70dd150067fa75aa3fed792e950b",
+          "bytes": 1693368,
+          "sha256": "42e154fdfcb3a722cfeb04aae7bc7061cc5befbbc7f96ddab3f561fc1ee2d1f7",
           "triangles": 49256
         },
         {
           "until_m": 700,
           "file": "hilton-san-francisco-financial-district-2.glb",
-          "bytes": 180288,
-          "sha256": "fecafa7816ce77758aad13537c580df2f54fec016b174cebda5ccebacec36229",
+          "bytes": 184248,
+          "sha256": "12efdee62a679759090ddb94f4eb88a596227a4ec49b2b0d0e74e180b15c58ac",
           "triangles": 7700
         },
         {
           "until_m": 20000,
           "file": "hilton-san-francisco-financial-district-3.glb",
-          "bytes": 43652,
-          "sha256": "328f2d81507b0a03d1569a32ea36abfd6802165709386153cc043cb9d4f4b393",
+          "bytes": 44532,
+          "sha256": "7020d9f16d0adf42a3dac5019cbbed93b7db0b0a23cd3b76ce703f2465e98e17",
           "triangles": 1680
         }
       ],
@@ -6789,12 +6789,12 @@
       "bounds_m": [
         [
           -16.813,
-          0.0,
+          -0.0,
           -77.872
         ],
         [
           22.64,
-          94.863,
+          98.513,
           0.151
         ]
       ]
@@ -7935,30 +7935,30 @@
         {
           "until_m": 40,
           "file": "650-california-street-0.glb",
-          "bytes": 1434948,
-          "sha256": "e4f075fb5453e5608f776e1c467cea208c4e339c653c4261a3d076920f7aca21",
-          "triangles": 37560
+          "bytes": 1430536,
+          "sha256": "9d58068fecfcdc801f6f039335721d0649aa6a8a593d9aafaff245cae7db71b3",
+          "triangles": 37608
         },
         {
           "until_m": 200,
           "file": "650-california-street-1.glb",
-          "bytes": 1243068,
-          "sha256": "d4b4edb03a66bd91a039703621937e85dcb7949e2df29a3e7ab6ec27bc7f1a1c",
-          "triangles": 33084
+          "bytes": 1241060,
+          "sha256": "dd92a0b2cc524c1cbe07feac5963f0edd64fb7ce4bff02cbef058e98752b91f4",
+          "triangles": 33132
         },
         {
           "until_m": 700,
           "file": "650-california-street-2.glb",
-          "bytes": 150100,
-          "sha256": "5fc9ac2e089d4553fac63f9bc940b56677e33cbf9d26d698eb4272b5c1d1165d",
-          "triangles": 6344
+          "bytes": 150500,
+          "sha256": "b5144efb3f81cd8bbb4fb49347633710e89602ece1594fb84303cf3427bea47e",
+          "triangles": 6392
         },
         {
           "until_m": 20000,
           "file": "650-california-street-3.glb",
-          "bytes": 80716,
-          "sha256": "f01afa30a047bd9b4cffa8ffd8586cd6b762d09fdc2e85a42531ff965286ae40",
-          "triangles": 2172
+          "bytes": 81512,
+          "sha256": "8f73be3eb8e1466a1ce7f7c758b763b6f0d3bb6505d53e1b3b1658f65fe397eb",
+          "triangles": 2220
         }
       ],
       "collision": [],
@@ -7969,8 +7969,8 @@
           -38.522
         ],
         [
-          42.695,
-          152.626,
+          43.487,
+          157.876,
           -0.098
         ]
       ]
@@ -8621,29 +8621,29 @@
         {
           "until_m": 40,
           "file": "505-montgomery-street-0.glb",
-          "bytes": 2896452,
-          "sha256": "5959a973b6e4e318c3f11727085230f07553c9bae0dea3d8116e24c664c8d0ba",
-          "triangles": 90232
+          "bytes": 2995392,
+          "sha256": "3bc204571af18b2422933ffa9299462d98fcee4be907cfdf0c69caba619c9ba2",
+          "triangles": 89656
         },
         {
           "until_m": 200,
           "file": "505-montgomery-street-1.glb",
-          "bytes": 1675836,
-          "sha256": "d6fcbc2bec14dc9cefa6f619f072559172d7b8d30b69f595b7cc3583c95e9498",
-          "triangles": 50902
+          "bytes": 1730216,
+          "sha256": "62f97efe9045efb45937b3b6a8767a41fb21ff7d2c022ee6a80f28ec7d8414d4",
+          "triangles": 50326
         },
         {
           "until_m": 700,
           "file": "505-montgomery-street-2.glb",
-          "bytes": 149728,
-          "sha256": "5647656ee43840dddafdde7ad3528a46ee28971e8ced7089b7021d00658531e6",
+          "bytes": 151784,
+          "sha256": "443bb30f926f94059a802353e9bd377d949877c72a0cb5b37b0006fa1ad16f59",
           "triangles": 7932
         },
         {
           "until_m": 20000,
           "file": "505-montgomery-street-3.glb",
-          "bytes": 47844,
-          "sha256": "955c76001b909aa2e07900a4cf85ee206021459efa46a3c03fb5bef8b758e241",
+          "bytes": 48104,
+          "sha256": "91757b9d71d11d1635dc51464c77c0c2198b50b420bd6ca6de1c1308065919ad",
           "triangles": 2190
         }
       ],
