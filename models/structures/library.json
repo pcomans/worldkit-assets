@@ -6073,42 +6073,42 @@
         {
           "until_m": 40,
           "file": "st-josephs-hospital-0.glb",
-          "bytes": 6431420,
-          "sha256": "2e6b02e95c1d51d501fd1c1a40da8cad1490053b7104e47517332a6f6e532c75",
-          "triangles": 179140
+          "bytes": 6448684,
+          "sha256": "0367f03a3a13f8c2154b1c41bdd82bb417c51ac3341fd560186dc45a226d5450",
+          "triangles": 179680
         },
         {
           "until_m": 200,
           "file": "st-josephs-hospital-1.glb",
-          "bytes": 1997916,
-          "sha256": "34e415f055b473a145035bcd1e7776027485d7d15d58b13287068e2416eb5c10",
-          "triangles": 54056
+          "bytes": 2007756,
+          "sha256": "1008267db29a0685edc1a168f25afe2421d45919b6b6408f0a95d73eed3ac03c",
+          "triangles": 54320
         },
         {
           "until_m": 700,
           "file": "st-josephs-hospital-2.glb",
-          "bytes": 229408,
-          "sha256": "d5830e1c8085706d4199d4a41cb3b52d5c76f87b823e850c48f79e1570b6db90",
-          "triangles": 7768
+          "bytes": 231776,
+          "sha256": "593832830d63f07ace7391206acb43f2beab3ac8f433141625feb9c9d2c2156f",
+          "triangles": 7832
         },
         {
           "until_m": 20000,
           "file": "st-josephs-hospital-3.glb",
-          "bytes": 98996,
-          "sha256": "5c3071bcc59a0bb27612d595ecaaf04437acb595c1d46c6fb6b978f0e2708893",
+          "bytes": 98984,
+          "sha256": "ce6cdaa7a43e30bc823d8dcfdd39639e13efafe57d1e4154b0c25aa092bdb398",
           "triangles": 3210
         }
       ],
       "collision": [],
       "bounds_m": [
         [
-          -2.68,
+          -2.698,
           0.0,
           -102.113
         ],
         [
           43.962,
-          45.119,
+          46.569,
           4.211
         ]
       ]
@@ -7151,29 +7151,29 @@
         {
           "until_m": 40,
           "file": "sf-masonic-auditorium-0.glb",
-          "bytes": 5346876,
-          "sha256": "c16294a6561f313e87471ba65d9932ccfdc511bbeaa58603e7db824ce971f71e",
+          "bytes": 5360680,
+          "sha256": "58d0764d2c56d668eddcd5d9ee1ad31503183bc2ffdd55a1cc55a915dd47000b",
           "triangles": 179388
         },
         {
           "until_m": 200,
           "file": "sf-masonic-auditorium-1.glb",
-          "bytes": 1534608,
-          "sha256": "b367346269936b1c83d430054718d8e1ba074be9daab01215721d06c088f2c36",
+          "bytes": 1540492,
+          "sha256": "5963bbca923234df8015cbda15c1075410fac5ca70835bc93a9e0716602aca3f",
           "triangles": 49492
         },
         {
           "until_m": 700,
           "file": "sf-masonic-auditorium-2.glb",
-          "bytes": 147392,
-          "sha256": "36ee57cd19200f00e5854cf52597f169e0703a98eaefa923cedc53dfbe5374bb",
+          "bytes": 148684,
+          "sha256": "9c7ffd4917f2e1fadfa1cf3d800a1c8c103697d3adf7af8470c0c3b156912c6a",
           "triangles": 5756
         },
         {
           "until_m": 20000,
           "file": "sf-masonic-auditorium-3.glb",
-          "bytes": 55864,
-          "sha256": "4278660ee788a8872933fffe01ca1ec2260080d5fa05df5e87d0c404cb8f58ea",
+          "bytes": 56272,
+          "sha256": "562545db2ebd3682b6fa0b2214feba045f0a9e31972ac4799aa94e2170f2e87e",
           "triangles": 1804
         }
       ],
@@ -7445,29 +7445,29 @@
         {
           "until_m": 40,
           "file": "mission-san-francisco-de-asis-w256442760-0.glb",
-          "bytes": 2042988,
-          "sha256": "e72a1fc52fd222889cf8ad3e629bd1c5e38bfdef8924ed8211d697fd29e4fe81",
+          "bytes": 2043460,
+          "sha256": "042d7c42e8bb238976af691e4ca1c598d9625983ff1c0f109aa6c70e7c7ddda5",
           "triangles": 33437
         },
         {
           "until_m": 200,
           "file": "mission-san-francisco-de-asis-w256442760-1.glb",
-          "bytes": 1686940,
-          "sha256": "24a7e10cee7d0caa1b1160c9b4d82118886ffd02bf3cb45f976e9ffd02117293",
+          "bytes": 1686980,
+          "sha256": "a6e11e5800bc227f63bb9d18737edca3c9b508c2a9734257afde733ee6e55c06",
           "triangles": 27329
         },
         {
           "until_m": 700,
           "file": "mission-san-francisco-de-asis-w256442760-2.glb",
-          "bytes": 336508,
-          "sha256": "528227386ec75f214179b7b32e06aad080528f9865fc57dd6d990d3ea5139113",
+          "bytes": 336052,
+          "sha256": "308ea0b28dedb91870e9d0b2f63d2e3df2f28f310e57f2913e7f8b95ccb4f74f",
           "triangles": 7851
         },
         {
           "until_m": 20000,
           "file": "mission-san-francisco-de-asis-w256442760-3.glb",
-          "bytes": 104496,
-          "sha256": "25a545877c47afdba3d944a614606562cb8270f11a9c0095edabc530c5ac0ca3",
+          "bytes": 104464,
+          "sha256": "81c08ef11a64f98466160dbad7f9137ebc3d2723542e89fed438a9389ddc904b",
           "triangles": 2149
         }
       ],
@@ -7494,30 +7494,30 @@
         {
           "until_m": 40,
           "file": "contemporary-jewish-museum-0.glb",
-          "bytes": 1749316,
-          "sha256": "449914033090bd5f022c474ddaa05fac0bf9b2d437cd536b9272819fc7259f96",
-          "triangles": 27392
+          "bytes": 1743920,
+          "sha256": "77a9d65c1e4c45ba6b43795daffa3bb78c431fdb7633abbeeddec9fe36e72b8e",
+          "triangles": 27340
         },
         {
           "until_m": 200,
           "file": "contemporary-jewish-museum-1.glb",
-          "bytes": 1332828,
-          "sha256": "381adc851c16dd2ec1ca4cfd98337d6413a482754ebc1705503ea235f85443f5",
-          "triangles": 19806
+          "bytes": 1328164,
+          "sha256": "a705233ea99ccb179160a5d47377a15a35c3d7c4fa08ae0c7057651894743a04",
+          "triangles": 19754
         },
         {
           "until_m": 700,
           "file": "contemporary-jewish-museum-2.glb",
-          "bytes": 274132,
-          "sha256": "7a98e021897b4d642dabbbc04a745ca62ec7e722c5da189126405a360796c71a",
-          "triangles": 6155
+          "bytes": 273940,
+          "sha256": "51b357618695529be53651ebade5efc1529e02eb2fcb9a9355874aa48771d397",
+          "triangles": 6179
         },
         {
           "until_m": 20000,
           "file": "contemporary-jewish-museum-3.glb",
-          "bytes": 74640,
-          "sha256": "dfc8ced96d462a88a99c49965af2f0966a8c7b971f85f60a5de904c062956171",
-          "triangles": 989
+          "bytes": 75448,
+          "sha256": "502de36633f0931599190b10ebb799254d21d7b09cdbc5cd026b43b17bb6b6e7",
+          "triangles": 1013
         }
       ],
       "collision": [],
@@ -7529,7 +7529,7 @@
         ],
         [
           27.311,
-          24.953,
+          27.453,
           2.129
         ]
       ]
@@ -7739,29 +7739,29 @@
         {
           "until_m": 40,
           "file": "mission-san-francisco-de-asis-w256442765-0.glb",
-          "bytes": 1469400,
-          "sha256": "3bde2e81fe87073c3cfe13920c461b92d7b4d1ddeaece9f682769c709ff23873",
+          "bytes": 1472312,
+          "sha256": "08514e4bee82a65ca2fe33ead2bd3dd754f6258f3536122a87c5bea32a6b0fab",
           "triangles": 31003
         },
         {
           "until_m": 200,
           "file": "mission-san-francisco-de-asis-w256442765-1.glb",
-          "bytes": 1242972,
-          "sha256": "03bf9e5f546e5028376f2da72f8c692dc6bf86c03ab650520c9f1612bc7e0def",
+          "bytes": 1245560,
+          "sha256": "28c0afd14824a98f1a194739bc1c1488501c9b691551e270b5faeeb7d76124bd",
           "triangles": 25088
         },
         {
           "until_m": 700,
           "file": "mission-san-francisco-de-asis-w256442765-2.glb",
-          "bytes": 197996,
-          "sha256": "cf673ee2af6a3c3bf3d6eb443433d33dec3dee37c7d815b52680bb4367b0cc34",
+          "bytes": 198308,
+          "sha256": "5062ecdab2346a9f33b0bc5a3f15eef88f3601f29821a6f310b1f843c92534a4",
           "triangles": 6218
         },
         {
           "until_m": 20000,
           "file": "mission-san-francisco-de-asis-w256442765-3.glb",
-          "bytes": 41880,
-          "sha256": "3e9882f1b3db907e87831c4084e053b62afca735567eee2595a01522f1189ab1",
+          "bytes": 42080,
+          "sha256": "d37c555dbe1758e28d81783ef6798241e86b3f416f688229e43e5126da87ad19",
           "triangles": 1306
         }
       ],
