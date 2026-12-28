@@ -14,7 +14,7 @@ shop = json.loads((root / "parts.json").read_text())
 house = json.loads((root / "apartments.json").read_text())
 name = "street-front"
 paints = dict(iron="292b2c", brass="c49552", plaster="b3aa99", slate="565f65",
-              chalk="e0ddcf", glass="374651", oak="885436", shade="423731",
+              chalk="e0ddcf", glass="374651", glazing="85a5b0", oak="885436", shade="423731",
               peach="ce896a", green="34635d", glow="ffe1a0", rust="873f33")
 roles = {}
 for paint, keys in [
@@ -24,24 +24,26 @@ for paint, keys in [
     ("glow","lamp glow light"),
     ("green","cloth leaf foliage plant green bottle fabric"),
     ("rust","seat red fruit tomato"),
-    ("brass","metal gold pin handle edge"),
+    ("brass","metal gold pin handle"),
     ("shade","back liner floor"),
     ("plaster","wall stone paper counter"),
 ]:
     roles.update(dict.fromkeys(keys.split(),paint))
 
 
-def emit(key, groups):
+def emit(key, groups, level):
     for role, vertices, faces in groups:
         if not faces:
             continue
         color = role if role in paints else roles.get(role, "iron")
+        if role == "edge":
+            color = "oak" if key.startswith("wood") else "slate"
         label = key + ":" + color + str(level)
         mat = bpy.data.materials.get(label)
         if mat is None:
             mat = bpy.data.materials.new(label)
-            mat.diffuse_color = [srgb(c/255) for c in bytes.fromhex(paints[color])] + [1]
-            mat.roughness = 0.24 if color == "glass" else 0.72
+            mat.diffuse_color = [srgb(c/255) for c in bytes.fromhex(paints[color])] + [0.15 if color == "glazing" else 1]
+            mat.roughness = 0.24 if color in ("glass", "glazing") else 0.72
         mesh = bpy.data.meshes.new(label)
         mesh.from_pydata(vertices, [], faces)
         mesh.update()
@@ -63,12 +65,10 @@ def alphabet(level):
             x, z = (g.xMin+g.xMax)/(2*em), (g.yMin+g.yMax)/(2*em)
             v, f = parts.ink(char, 1, 3 if not level else 1)
             advance = round(1000*font["hmtx"][glyph][0]/em)
-            emit(f"letter{ord(char)}-{advance}", [("chalk", [(x+a*height,-c*0.055,z+b*height) for a,b,c in v], f)])
+            emit(f"letter{ord(char)}-{advance}", [("chalk", [(x+a*height,-c*0.055,z+b*height) for a,b,c in v], f)],level)
 
 
-def level_file(index, reach):
-    global level
-    level = index
+def level_file(level, reach):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     # A unit of wall has its origin at the lower left corner of the front.
     for color in ["plaster","slate","chalk","iron","green","peach","tile"]:
@@ -76,20 +76,20 @@ def level_file(index, reach):
             continue
         m = parts.Mesh(level)
         m.box("chalk" if color == "tile" else color,0,1,0,1,0,1)
-        emit(color,m.finish())
+        emit(color,m.finish(),level)
     for key in ["baySolo","pair","trio","portal","crownLR","iron","stairR"]:
         if level == 3:
             continue
-        emit("landing" if key=="iron" else key, apartments.make(key,house[key],level))
+        emit("landing" if key=="iron" else key, apartments.make(key,house[key],level),level)
     for key in ["steel4-2","wood4-2","splay2","stripe3"]:
         if level < 3:
-            emit(key, parts.make(key,shop[key],level))
+            emit(key, parts.make(key,shop[key],level),level)
     if level < 2:
         if not level:
-            emit("gate", parts.make("gate4-2",shop["gate4-2"],level))
+            emit("gate", parts.make("gate4-2",shop["gate4-2"],level),level)
         for key in shop:
             if key.startswith("stock-") and not key.endswith("1"):
-                emit(key, parts.make(key,shop[key],level))
+                emit(key, parts.make(key,shop[key],level),level)
         alphabet(level)
     jpg = subprocess.check_output(["magick", str(root/"tile.basecolor.png"), "-resize","256x256","-strip","jpeg:-"])
     model = write_glb(out / f"{name}-{level}.glb", list(bpy.context.scene.objects), {f"tile:chalk{level}": (1,jpg)})
