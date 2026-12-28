@@ -79,14 +79,14 @@ class Mesh:
 
 
 @lru_cache(maxsize=256)
-def ink(body, spacing, resolution):
+def ink(body, spacing, resolution, font="OpenSans-SemiBold.ttf"):
     import bpy
     from export_building import lettering
 
     material = bpy.data.materials.get("Ink") or bpy.data.materials.new("Ink")
     ob = lettering(
         body,
-        font="~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf",
+        font=f"~/.worldkit-cache/fonts/{font}",
         material=material,
         height=1,
         depth=1,

@@ -124,10 +124,10 @@ def emit(key, groups, level):
         bpy.context.collection.objects.link(obj)
 
 
-def alphabet(level):
+def alphabet(level, face, filename):
     # The lettering helper centres visible ink. Restore the font baseline and
     # side bearings in em units. The player only needs the advance in 1/1000 em.
-    with TTFont(Path("~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf").expanduser()) as font:
+    with TTFont(Path(f"~/.worldkit-cache/fonts/{filename}").expanduser()) as font:
         em = font["head"].unitsPerEm
         for char in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉ":
             glyph = font.getBestCmap()[ord(char)]
@@ -135,9 +135,9 @@ def alphabet(level):
             g.recalcBounds(font["glyf"])
             height = (g.yMax-g.yMin)/em
             x, z = (g.xMin+g.xMax)/(2*em), (g.yMin+g.yMax)/(2*em)
-            v, f = parts.ink(char, 1, 3 if not level else 1)
+            v, f = parts.ink(char, 1, 3 if not level else 1, filename)
             advance = round(1000*font["hmtx"][glyph][0]/em)
-            emit(f"letter{ord(char)}-{advance}", [("chalk", [(x+a*height,-c*0.055,z+b*height) for a,b,c in v], f)],level)
+            emit(f"letter{face}-{ord(char)}-{advance}", [("chalk", [(x+a*height,-c*0.055,z+b*height) for a,b,c in v], f)],level)
 
 
 def level_file(level, reach):
@@ -162,7 +162,9 @@ def level_file(level, reach):
         for key in shop:
             if key.startswith("stock-") and (not key.endswith("1") or key[6:-1] in {"bar", "cafe", "restaurant", "grocery", "bakery", "clothing"}):
                 emit(key, parts.make(key,shop[key],level),level)
-        alphabet(level)
+        alphabet(level, "sans", "OpenSans-SemiBold.ttf")
+        alphabet(level, "slab", "Arvo-Bold.ttf")
+        alphabet(level, "narrow", "Anton-Regular.ttf")
     model = write_glb(out / f"{name}-{level}.glb", list(bpy.context.scene.objects), textures)
     return dict(model,until_m=reach)
 

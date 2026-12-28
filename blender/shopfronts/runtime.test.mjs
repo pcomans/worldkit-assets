@@ -50,3 +50,21 @@ test("near surfaces share PBR images and drop detail at distance", () => {
     }
   }
 });
+
+test("both sign levels carry three complete, distinct alphabets", () => {
+  for (const level of [0, 1]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const { materials } = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const letters = materials.filter(m => m.name.startsWith("letter"));
+    const advances = new Set();
+    for (const face of ["sans", "slab", "narrow"]) {
+      const glyphs = letters.filter(m => m.name.startsWith(`letter${face}-`));
+      const codes = glyphs.map(m => +m.name.split("-")[1]);
+      for (const ch of "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉ") {
+        assert.ok(codes.includes(ch.codePointAt(0)), face + " missing " + ch);
+      }
+      advances.add(glyphs.find(m => m.name.startsWith(`letter${face}-77-`)).name.split("-")[2]);
+    }
+    assert.equal(advances.size, 3);
+  }
+});

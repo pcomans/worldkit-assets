@@ -32,7 +32,7 @@ One input describes one building. Supply a single resolved tenant and frontage. 
 
 Level 0 is visible when the file opens. Switch collections to compare the same building at distance. The intended upper distances are 40, 120 and 400 m, followed by the last mesh. The GLBs are separate downloads. Loading distances are the responsibility of the engine.
 
-The tile set comes from fal PATINA. [tile.json](tile.json) records the prompt and seed. The other textured walls and roofs use the asset store's existing swatches. The script uses WorldKit's Blender lettering helper for all words, including small door notices. Missing glyphs stop the build. The typeface is [Open Sans](https://github.com/googlefonts/opensans), SemiBold version 3.003, cached as `~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf` (SHA-256 `4fe6f82d1d8a383c7cd40b9faf6e9b2f1b3c86065bcfd4d195cccdbc856aaaa0`). The font is not distributed here.
+The tile set comes from fal PATINA. [tile.json](tile.json) records the prompt and seed. The other textured walls and roofs use the asset store's existing swatches. The script uses WorldKit's Blender lettering helper for all words, including small door notices. Missing glyphs stop the build. The typeface is [Open Sans](https://github.com/googlefonts/opensans), SemiBold version 3.003, cached as `~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf` (SHA-256 `4a413711684a9dd564ef0f1c10cb62b5d9f7eb6df2cff962f5341a6ecd5f64ae`). The font is not distributed here.
 
 ## Credits
 
@@ -46,7 +46,14 @@ Run `python runtime.py "$WORLDKIT"` from this folder with the same environment p
 
 The player selects one library by camera distance to the lot. From near to far the limits are 35, 95, 220 and 2000 metres. Each component can span multiple material slots. The material name has the form `component:paintL` where the digit L identifies the original authored level. Each repeated part uses the same mesh and material handles. The front faces Blender -Y. Unit walls start at their lower left street corner and extend inward along +Y. The storefront inserts and apartment windows are centred at their sill.
 
-The neutral alphabet uses the shared Blender lettering helper with Open Sans SemiBold. Its character keys carry the Unicode scalar and advance in thousandths of an em. Names come from the map. No brand art, photographs or per-address textures are packed. The ceramic base uses the generated tile described in `tile.json`.
+The two closest levels use the shared Blender lettering helper. Alongside Open Sans SemiBold, cache these two files from Google Fonts in the same directory before export.
+
+| File | SHA-256 |
+| --- | --- |
+| [Arvo-Bold.ttf](https://github.com/google/fonts/blob/main/ofl/arvo/Arvo-Bold.ttf) | `6239b2edee762db0ab99343137c9ba15ae81fc843da2e76a0a395781748cc21f` |
+| [Anton-Regular.ttf](https://github.com/google/fonts/blob/main/ofl/anton/Anton-Regular.ttf) | `a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab` |
+
+The player chooses Open Sans (`sans`), Arvo (`slab`) or Anton (`narrow`) from the high byte of the building seed modulo three. Both levels share that choice. Each key, such as `lettersans-65-690`, gives the face, Unicode scalar and advance in thousandths of an em. Names come from the map. No brand art, photographs or per-address textures are packed. The ceramic base uses the generated tile described in `tile.json`.
 
 ### Shared surface maps
 
