@@ -10816,6 +10816,55 @@
           17.701
         ]
       ]
+    },
+    {
+      "name": "san-francisco-city-hall",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 55,
+          "file": "san-francisco-city-hall-0.glb",
+          "bytes": 5354676,
+          "sha256": "315bd52da18467aa20694eff614dcb7390ff2551e46a4ddc9fe100e04af59e61",
+          "triangles": 76300
+        },
+        {
+          "until_m": 215,
+          "file": "san-francisco-city-hall-1.glb",
+          "bytes": 2108116,
+          "sha256": "810af54fa529ea95eadb542d6773e3a938a59fbfe9bccda5039559b052b53c4d",
+          "triangles": 29532
+        },
+        {
+          "until_m": 750,
+          "file": "san-francisco-city-hall-2.glb",
+          "bytes": 953012,
+          "sha256": "652ca782752baf45709663b4d027a80e103bff0e97461979fc70a2c623e7a350",
+          "triangles": 16620
+        },
+        {
+          "until_m": 20000,
+          "file": "san-francisco-city-hall-3.glb",
+          "bytes": 172196,
+          "sha256": "0aefda5edd4b2b1be77b2d97cf782d2c74f7b6f9acfaec9a98a140c66da8e6b0",
+          "triangles": 3024
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -6.157,
+          0.0,
+          -96.003
+        ],
+        [
+          122.907,
+          93.16,
+          11.803
+        ]
+      ]
     }
   ]
 }
