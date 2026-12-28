@@ -6122,22 +6122,22 @@
         {
           "until_m": 40,
           "file": "st-vincent-de-paul-church-in-san-francisco-0.glb",
-          "bytes": 5044980,
-          "sha256": "f4712685ef0dd7b15535b3e053abbe5aca12b88cebbd8faa4a65e43afae16958",
+          "bytes": 5045068,
+          "sha256": "23a8462b607308e686ec68278276e58b2a2be5b226a8f0302340fa1cef73ea23",
           "triangles": 178752
         },
         {
           "until_m": 200,
           "file": "st-vincent-de-paul-church-in-san-francisco-1.glb",
-          "bytes": 1416372,
-          "sha256": "2651d00c23ff81aae0ee8390e75e61e163756d6de24be5f6ca5c6f86f1325dda",
+          "bytes": 1416484,
+          "sha256": "4e650ef5b5d97593a54bade6ab22f25066f418d1fee93dc466dbad59356d2f98",
           "triangles": 44100
         },
         {
           "until_m": 700,
           "file": "st-vincent-de-paul-church-in-san-francisco-2.glb",
-          "bytes": 221244,
-          "sha256": "2a2f3af35d48b9578b3fa07e50cd15a016b1a4d9ceb434b008ea7525c56c6f94",
+          "bytes": 221348,
+          "sha256": "e5480254efb861551fe4806af03cc50862a08c8edf5b0c99abb4be06f734d443",
           "triangles": 9248
         },
         {
@@ -8474,23 +8474,23 @@
         {
           "until_m": 40,
           "file": "california-pacific-medical-center-0.glb",
-          "bytes": 2272820,
-          "sha256": "4e1173820489ee4db5699e85890ad739529156192b7fcbc3c1851d465ef680b0",
-          "triangles": 78020
+          "bytes": 2301280,
+          "sha256": "bcee2c9feea9aec8105c2d92660440809338bb8e0f18a0f78aa9d7f9010944ce",
+          "triangles": 79056
         },
         {
           "until_m": 200,
           "file": "california-pacific-medical-center-1.glb",
-          "bytes": 1528084,
-          "sha256": "4fe567512938562e2f1d38a8503839a0e7ea56b356b5d19ca6ed9d0104cadc87",
-          "triangles": 49038
+          "bytes": 1542512,
+          "sha256": "338e9a713b4ba9bfef23a39b946c34552a531b0f41b722191ee9ff37ef58d610",
+          "triangles": 49545
         },
         {
           "until_m": 700,
           "file": "california-pacific-medical-center-2.glb",
-          "bytes": 179184,
-          "sha256": "4e9cd0f2fd5c23d4da2f20cf4eaec9aa10a1d09d1bf2a8c7ccff9e0b573e453f",
-          "triangles": 8434
+          "bytes": 179176,
+          "sha256": "151918770b022d9bbc474a0a59455760e92048fb60c9b4a38c8a820b2b1d990c",
+          "triangles": 8432
         },
         {
           "until_m": 20000,
