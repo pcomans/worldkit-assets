@@ -6955,30 +6955,30 @@
         {
           "until_m": 40,
           "file": "japan-center-san-francisco-0.glb",
-          "bytes": 5677904,
-          "sha256": "448cabd1866e567bdee56782ffa88cc02257764746171db2de9d5e9d56a444a0",
-          "triangles": 155300
+          "bytes": 5797684,
+          "sha256": "c3b1cef2a2382654a53fd7f0a23852d0dbc79967653db80ea26b2edef535ad3c",
+          "triangles": 156972
         },
         {
           "until_m": 200,
           "file": "japan-center-san-francisco-1.glb",
-          "bytes": 1780244,
-          "sha256": "2289ef9f2041cb71cd632649b76f7c9e04592204d8621975ef138b98b0ae6b96",
-          "triangles": 46052
+          "bytes": 1890968,
+          "sha256": "54692dd87c34cbbd621efc3f5a3a7812103d7b3ef34e782559a40521737561c9",
+          "triangles": 47828
         },
         {
           "until_m": 700,
           "file": "japan-center-san-francisco-2.glb",
-          "bytes": 190956,
-          "sha256": "d2be8811936336cc15ed72a87a432419fd1708885d5dff795f520c327556f37b",
-          "triangles": 6136
+          "bytes": 187840,
+          "sha256": "ad8b42a053f4a48d3f23d5f0d5a646d9ae7bb568c44274a7478ef82921b24d06",
+          "triangles": 5980
         },
         {
           "until_m": 20000,
           "file": "japan-center-san-francisco-3.glb",
-          "bytes": 83916,
-          "sha256": "9ed2dbe75c411b64d2cf32bcc7d6720fa3b0c0be95b4c958a324fbf62f0070c8",
-          "triangles": 2160
+          "bytes": 83488,
+          "sha256": "4ead3c26d0ae3607ff3a11f29f2805fc20aa9c38a8a8c9e9eb915524f858dc03",
+          "triangles": 2136
         }
       ],
       "collision": [],
@@ -7837,16 +7837,16 @@
         {
           "until_m": 40,
           "file": "fairmont-san-francisco-0.glb",
-          "bytes": 1916044,
-          "sha256": "c44fb13fbdc3507885b6eb0da02da108a343f16327e40f86e14f97762b4a6371",
-          "triangles": 39022
+          "bytes": 1914292,
+          "sha256": "859a58676b840342ea50185fc12815f6f3bdba4bcf55b344287c82e1559ae4de",
+          "triangles": 39127
         },
         {
           "until_m": 200,
           "file": "fairmont-san-francisco-1.glb",
-          "bytes": 1553264,
-          "sha256": "e05ffe36a21608a3b6e3aa33e250bcc0b168d9a637aaa06c916e36c09c59d4f2",
-          "triangles": 31026
+          "bytes": 1562040,
+          "sha256": "3202e8e778c06e0ea88b8efa59029ac3680c198baf8f6bbb39cc0161af09205d",
+          "triangles": 31264
         },
         {
           "until_m": 700,
@@ -7984,9 +7984,9 @@
         {
           "until_m": 40,
           "file": "the-summit-0.glb",
-          "bytes": 4808568,
-          "sha256": "4169d53f78908c3c43c742bca2623b8ccd7741f4867c11ffc16f9ebf47b991ef",
-          "triangles": 197248
+          "bytes": 4807692,
+          "sha256": "b82deb2039fa4c8f3f57a8a2ea663088ebb2590fe2267a297a20d9334ddb6157",
+          "triangles": 197224
         },
         {
           "until_m": 200,
