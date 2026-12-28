@@ -10718,6 +10718,55 @@
           0.202
         ]
       ]
+    },
+    {
+      "name": "grace-cathedral",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 55,
+          "file": "grace-cathedral-0.glb",
+          "bytes": 7610588,
+          "sha256": "19278a2aeff736ae2be884833de42ef58e5353d1e8d9b9e04f9b41d09186751d",
+          "triangles": 111752
+        },
+        {
+          "until_m": 215,
+          "file": "grace-cathedral-1.glb",
+          "bytes": 3065564,
+          "sha256": "68c134b9932f3d004c17a2169ed0c60c5bc91ff43f556f437164687259dc1ca8",
+          "triangles": 43816
+        },
+        {
+          "until_m": 750,
+          "file": "grace-cathedral-2.glb",
+          "bytes": 363808,
+          "sha256": "8459308d32bdc160fd743b3ffb4e34ffb5d4185601dbc70043d7c2b2ad44df9a",
+          "triangles": 6356
+        },
+        {
+          "until_m": 20000,
+          "file": "grace-cathedral-3.glb",
+          "bytes": 54548,
+          "sha256": "950be9c21cb02d87d9e59234ad25984cea4c278ab191d0ce124dee7869d3ad6d",
+          "triangles": 860
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -18.397,
+          0.0,
+          -100.93
+        ],
+        [
+          29.753,
+          84.46,
+          0.259
+        ]
+      ]
     }
   ]
 }
