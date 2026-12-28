@@ -15,6 +15,9 @@ for (let i = 0; i < 4; i++) {
     assert.equal(has("landing:"), i < 3);
     assert.equal(has("letter"), i < 2);
     assert.equal(has("stock-"), i < 2);
+    for (const key of ["bar1", "cafe1", "restaurant1", "grocery1", "bakery1", "clothing1"]) {
+      assert.equal(has("stock-" + key + ":"), i < 2, "second display for " + key);
+    }
     for (const frame of ["wood4-2", "steel4-2"]) {
       const glass = materials.filter(m => m.name.startsWith(frame + ":") && m.alphaMode === "BLEND");
       assert.equal(glass.length, i < 2 ? 1 : 0, "shallow display must be visible through " + frame);

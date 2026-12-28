@@ -88,7 +88,7 @@ def level_file(level, reach):
         if not level:
             emit("gate", parts.make("gate4-2",shop["gate4-2"],level),level)
         for key in shop:
-            if key.startswith("stock-") and not key.endswith("1"):
+            if key.startswith("stock-") and (not key.endswith("1") or key[6:-1] in {"bar", "cafe", "restaurant", "grocery", "bakery", "clothing"}):
                 emit(key, parts.make(key,shop[key],level),level)
         alphabet(level)
     jpg = subprocess.check_output(["magick", str(root/"tile.basecolor.png"), "-resize","256x256","-strip","jpeg:-"])
