@@ -6759,23 +6759,23 @@
         {
           "until_m": 40,
           "file": "hilton-san-francisco-financial-district-0.glb",
-          "bytes": 6852956,
-          "sha256": "a90a1448599e0afe91cc0f5f7e7843215548f6e662c8992d13678340df3587ee",
-          "triangles": 217120
+          "bytes": 7003364,
+          "sha256": "c0de6134224339c8b416423b14ebd18a38a3c5057ca4dbf7b064e6f821e8ce08",
+          "triangles": 221388
         },
         {
           "until_m": 200,
           "file": "hilton-san-francisco-financial-district-1.glb",
-          "bytes": 1693368,
-          "sha256": "42e154fdfcb3a722cfeb04aae7bc7061cc5befbbc7f96ddab3f561fc1ee2d1f7",
-          "triangles": 49256
+          "bytes": 1802512,
+          "sha256": "73385e680a6c57ab7c3755509be7dfeb71cbcaf29d185a53193807f6b5446f27",
+          "triangles": 52168
         },
         {
           "until_m": 700,
           "file": "hilton-san-francisco-financial-district-2.glb",
-          "bytes": 184248,
-          "sha256": "12efdee62a679759090ddb94f4eb88a596227a4ec49b2b0d0e74e180b15c58ac",
-          "triangles": 7700
+          "bytes": 197416,
+          "sha256": "f69cedc6a39f9c65a5a2181b9a04b8fce2d8f685cd6cf5ac21b43fed61a34193",
+          "triangles": 8188
         },
         {
           "until_m": 20000,
@@ -6955,30 +6955,30 @@
         {
           "until_m": 40,
           "file": "japan-center-san-francisco-0.glb",
-          "bytes": 5507412,
-          "sha256": "21d642847932621df66abbab70da54929ec208f0dfa1b95e9cecc24283e38ad6",
-          "triangles": 155300
+          "bytes": 5797684,
+          "sha256": "c3b1cef2a2382654a53fd7f0a23852d0dbc79967653db80ea26b2edef535ad3c",
+          "triangles": 156972
         },
         {
           "until_m": 200,
           "file": "japan-center-san-francisco-1.glb",
-          "bytes": 1730064,
-          "sha256": "8207a0d0619b4dfa1ea0022200b95d471d67f515fc367cb1c12402a8f1e2c92b",
-          "triangles": 46052
+          "bytes": 1890968,
+          "sha256": "54692dd87c34cbbd621efc3f5a3a7812103d7b3ef34e782559a40521737561c9",
+          "triangles": 47828
         },
         {
           "until_m": 700,
           "file": "japan-center-san-francisco-2.glb",
-          "bytes": 180388,
-          "sha256": "29c9b3e65ec1dad25b4656043680c1f48e7b52c5be0b89c8085b19938d989af9",
-          "triangles": 6136
+          "bytes": 187840,
+          "sha256": "ad8b42a053f4a48d3f23d5f0d5a646d9ae7bb568c44274a7478ef82921b24d06",
+          "triangles": 5980
         },
         {
           "until_m": 20000,
           "file": "japan-center-san-francisco-3.glb",
-          "bytes": 79908,
-          "sha256": "64e817411f1d74e64a5a3e18e59dafefbacdb535d524ec9aa8d77d1092bf58de",
-          "triangles": 2160
+          "bytes": 83488,
+          "sha256": "4ead3c26d0ae3607ff3a11f29f2805fc20aa9c38a8a8c9e9eb915524f858dc03",
+          "triangles": 2136
         }
       ],
       "collision": [],
@@ -6990,7 +6990,7 @@
         ],
         [
           57.37,
-          14.135,
+          16.235,
           1.218
         ]
       ]
@@ -7837,30 +7837,30 @@
         {
           "until_m": 40,
           "file": "fairmont-san-francisco-0.glb",
-          "bytes": 1882352,
-          "sha256": "850872a9bebd8b6ad86b25703c57f1befaa5c6157b32c3a8b973b07ea9496a86",
-          "triangles": 37814
+          "bytes": 1914292,
+          "sha256": "859a58676b840342ea50185fc12815f6f3bdba4bcf55b344287c82e1559ae4de",
+          "triangles": 39127
         },
         {
           "until_m": 200,
           "file": "fairmont-san-francisco-1.glb",
-          "bytes": 1517512,
-          "sha256": "8f3aa6997bb0fbdd0e4d3068ea1694586db9d998981c3f927a34fbb550576435",
-          "triangles": 29858
+          "bytes": 1562040,
+          "sha256": "3202e8e778c06e0ea88b8efa59029ac3680c198baf8f6bbb39cc0161af09205d",
+          "triangles": 31264
         },
         {
           "until_m": 700,
           "file": "fairmont-san-francisco-2.glb",
-          "bytes": 213236,
-          "sha256": "ff2659ff45a54a95b2ea2790e15c0f19aeca05f08a31783b158779e2c5b14428",
-          "triangles": 8296
+          "bytes": 224968,
+          "sha256": "a9d4eb53e841c309671d1023348bc65f10be866fb059efe8dcf15c48b36f479c",
+          "triangles": 8908
         },
         {
           "until_m": 20000,
           "file": "fairmont-san-francisco-3.glb",
-          "bytes": 72860,
-          "sha256": "89a81c04747cdd5bb2f3d16b86b0363d9223766b26715c58dc303992cbba2bfe",
-          "triangles": 2042
+          "bytes": 72780,
+          "sha256": "1ceb1ac71a764ef64be1221364628e28f08d196792241bbcb81b7c0a80a460b1",
+          "triangles": 2047
         }
       ],
       "collision": [],
@@ -7872,7 +7872,7 @@
         ],
         [
           55.237,
-          99.059,
+          113.059,
           1.407
         ]
       ]
@@ -7984,30 +7984,30 @@
         {
           "until_m": 40,
           "file": "the-summit-0.glb",
-          "bytes": 4767376,
-          "sha256": "0b5f4ce51c5faeecf8ad55cbc0b517dad886dcb52c95eb58dd5cf213538c68cf",
-          "triangles": 197112
+          "bytes": 4750020,
+          "sha256": "458f1e40d1afaff2c9e0a3fd144a412829e8616de756d3d49ca8d62ca6f82d97",
+          "triangles": 195664
         },
         {
           "until_m": 200,
           "file": "the-summit-1.glb",
-          "bytes": 1316796,
-          "sha256": "da9a32d31ec3aa20e00a57285a95ee77b0450ea5bddcde1b142c5bd5c56fa253",
-          "triangles": 45474
+          "bytes": 1341128,
+          "sha256": "b24ef5534ece23f8a516928604b715b170e929d2d7da533195de1b83dd3eaa98",
+          "triangles": 45610
         },
         {
           "until_m": 700,
           "file": "the-summit-2.glb",
-          "bytes": 182272,
-          "sha256": "b9a0ce5a8dc5699ecd066d409aff6b5706ebb52889991fb372d1a3108168959f",
-          "triangles": 7588
+          "bytes": 187528,
+          "sha256": "a078da274463de8164424213fb9139413a02fddbfd65985cf7bafa1b2702fb91",
+          "triangles": 7724
         },
         {
           "until_m": 20000,
           "file": "the-summit-3.glb",
-          "bytes": 71956,
-          "sha256": "1f76065b60742407e1d8f808fde7641e996db56ece2968adf91ddd1a0e271944",
-          "triangles": 2280
+          "bytes": 77036,
+          "sha256": "cb5046d33c270b327d46f7cb63a69a71b825f2d200e0ef8b783813a8b4c395c9",
+          "triangles": 2416
         }
       ],
       "collision": [],
@@ -8019,7 +8019,7 @@
         ],
         [
           37.735,
-          97.339,
+          99.459,
           0.092
         ]
       ]
@@ -8278,42 +8278,42 @@
         {
           "until_m": 40,
           "file": "macys-union-square-0.glb",
-          "bytes": 7699052,
-          "sha256": "afc9a97a5e24b557e68c11ee6c380bd2723bfca9f7dad9b2d3329ce85fe4db2a",
-          "triangles": 236632
+          "bytes": 7854876,
+          "sha256": "d80c3257fc869af371c3d90be7e1d3be50ef8cfa1af819d5e5873b2485a5377e",
+          "triangles": 233544
         },
         {
           "until_m": 200,
           "file": "macys-union-square-1.glb",
-          "bytes": 1787456,
-          "sha256": "c93dd0a0f5b86fff3864cc8ec4e531e61f87d15c0232afda3a383e42cfa768bc",
-          "triangles": 46616
+          "bytes": 1840812,
+          "sha256": "15bf9e39a4902db4e699d03ccf7797c5fe813599571337be81f68873aff0a583",
+          "triangles": 45748
         },
         {
           "until_m": 700,
           "file": "macys-union-square-2.glb",
-          "bytes": 232340,
-          "sha256": "d2372735538a477e2d097ad463e1a948b94f780a070bcdbd588ec72d35c13572",
+          "bytes": 240872,
+          "sha256": "45b35bbbebd3214bd34412538558a4eca440a2b7dd0a987809b87a413f264fd6",
           "triangles": 9200
         },
         {
           "until_m": 20000,
           "file": "macys-union-square-3.glb",
-          "bytes": 84036,
-          "sha256": "cdcd8305cf148d8f47ebc8d309f1b494f24b80759143c4e12d48f9297589da1e",
+          "bytes": 87228,
+          "sha256": "937f3d9cc18ea2f9624713418c3a2e8418bd9d497612aa2c08a34a33cb95c69d",
           "triangles": 3036
         }
       ],
       "collision": [],
       "bounds_m": [
         [
-          -1.673,
+          -1.696,
           0.0,
-          -103.785
+          -103.836
         ],
         [
-          84.55,
-          53.179,
+          84.602,
+          56.229,
           -0.0
         ]
       ]
@@ -8768,29 +8768,29 @@
         {
           "until_m": 40,
           "file": "pacific-gas-electric-building-0.glb",
-          "bytes": 1365416,
-          "sha256": "8d0a67824f6018c7d174c782505892ff7c98860906bf25f55c11ad7163fa37b3",
+          "bytes": 1364800,
+          "sha256": "5f936432c89e70cf677f01622571af396506bc7cd313adf4f7e285f3a72ac1c5",
           "triangles": 54810
         },
         {
           "until_m": 200,
           "file": "pacific-gas-electric-building-1.glb",
-          "bytes": 1210680,
-          "sha256": "9b0506308bac3cd4e400e53c920b04deb8dcebe229753de6dbb7449341564ddb",
+          "bytes": 1209592,
+          "sha256": "17000cd893aa4c05b38963769bc3c85e1a67a8ec320f890050aabc1446997194",
           "triangles": 48608
         },
         {
           "until_m": 700,
           "file": "pacific-gas-electric-building-2.glb",
-          "bytes": 136144,
-          "sha256": "0ef88b167cbf7d86a68fd331db6dd9c47a67e288f9fe5fe245dac34a2f9e0f10",
+          "bytes": 136136,
+          "sha256": "7b24119db8ee4590cc66409bbc8ba0f92228a9123ee45885711941c042cbd6a6",
           "triangles": 7902
         },
         {
           "until_m": 20000,
           "file": "pacific-gas-electric-building-3.glb",
-          "bytes": 43464,
-          "sha256": "b79bf2efda294610d1b9f6200bd6969e70043c58d32437ea5c864947fd0d66ba",
+          "bytes": 43416,
+          "sha256": "daa2b6b1784e84aa0baa66821e2727e5fe28d3346f91abf2a82a9f3d13e755a1",
           "triangles": 1970
         }
       ],
@@ -8798,12 +8798,12 @@
       "bounds_m": [
         [
           -2.6,
-          0.0,
+          -0.0,
           -59.37
         ],
         [
           40.7,
-          156.291,
+          158.441,
           0.22
         ]
       ]
@@ -9601,29 +9601,29 @@
         {
           "until_m": 40,
           "file": "mark-hopkins-hotel-0.glb",
-          "bytes": 2992712,
-          "sha256": "41f4164dc3e53cf48331acd89db1d1ad2a69db8cb87289e1d2271dde31f817fc",
+          "bytes": 2997272,
+          "sha256": "7806e7331f851359e368776e72b5e986fca0dbb883f9b9bb775ac656111eb3dd",
           "triangles": 91592
         },
         {
           "until_m": 200,
           "file": "mark-hopkins-hotel-1.glb",
-          "bytes": 1763188,
-          "sha256": "7377e4358b4f68e4f4820035dfaad91d27b86f4bf2998108b43695edfd9252dd",
+          "bytes": 1759280,
+          "sha256": "5c8f8dd1ff7ccf7314ff44e38aaadf99bad8aed7e8b497868f489907fe6c124f",
           "triangles": 53005
         },
         {
           "until_m": 700,
           "file": "mark-hopkins-hotel-2.glb",
-          "bytes": 190668,
-          "sha256": "397ee9cacd701aa0e3e3960fd4240238890144323d231e1246916deff9cc56b7",
+          "bytes": 190076,
+          "sha256": "0b47e0799d2757d860bc472932d4bebfcbead930e4751cb392efbb1c2835935a",
           "triangles": 7721
         },
         {
           "until_m": 20000,
           "file": "mark-hopkins-hotel-3.glb",
-          "bytes": 65224,
-          "sha256": "f8778ce3f31c46e2476c137a39b3af4bca90b3dcdbdd32f4ba50ec06a4e91ec7",
+          "bytes": 65040,
+          "sha256": "cb53448f0c7280b29256dda518c1fa010ad5f4cc6d224be5b381b5f3f476f4aa",
           "triangles": 2080
         }
       ],
@@ -9636,7 +9636,7 @@
         ],
         [
           41.296,
-          90.311,
+          97.811,
           0.439
         ]
       ]
