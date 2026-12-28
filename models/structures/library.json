@@ -6122,22 +6122,22 @@
         {
           "until_m": 40,
           "file": "st-vincent-de-paul-church-in-san-francisco-0.glb",
-          "bytes": 5045068,
-          "sha256": "23a8462b607308e686ec68278276e58b2a2be5b226a8f0302340fa1cef73ea23",
+          "bytes": 5045076,
+          "sha256": "163b2045625cc454c50821f796ae2f491d3b5f4f03062677bf532d71cddf0e47",
           "triangles": 178752
         },
         {
           "until_m": 200,
           "file": "st-vincent-de-paul-church-in-san-francisco-1.glb",
           "bytes": 1416484,
-          "sha256": "4e650ef5b5d97593a54bade6ab22f25066f418d1fee93dc466dbad59356d2f98",
+          "sha256": "571669b7fdfbe17686d87a9716a79ed4885ea1bf33e84f1841c76c2b47cdba3c",
           "triangles": 44100
         },
         {
           "until_m": 700,
           "file": "st-vincent-de-paul-church-in-san-francisco-2.glb",
           "bytes": 221348,
-          "sha256": "e5480254efb861551fe4806af03cc50862a08c8edf5b0c99abb4be06f734d443",
+          "sha256": "ce6d7e3df271a3f58b945d66705f90892b6a580b6462548366b80a3860eaa8a6",
           "triangles": 9248
         },
         {
@@ -6465,29 +6465,29 @@
         {
           "until_m": 40,
           "file": "phelan-building-0.glb",
-          "bytes": 10418380,
-          "sha256": "4e6d62a466afd601e20dda08d088406c81eb6464c66861479ce20079919f40f4",
+          "bytes": 10477308,
+          "sha256": "dbb8f4f7f8553a6fcad2ad7593d55eeaba9d10afac4595ace6ec49f5df17dc9c",
           "triangles": 294620
         },
         {
           "until_m": 200,
           "file": "phelan-building-1.glb",
-          "bytes": 1992036,
-          "sha256": "fae756c63d6353789baf12780ae2f6f7c4321d94fe5a137ee1378cdb9ddabfb1",
+          "bytes": 1994724,
+          "sha256": "4ff692f52042b4a0253418883068b8eea4a818ad451df33615ecfefdbfa8ced4",
           "triangles": 53608
         },
         {
           "until_m": 700,
           "file": "phelan-building-2.glb",
-          "bytes": 190544,
-          "sha256": "3df308d1b0bd45ce5a849879912958dd5126820d4fab1445f33a505d713a8576",
+          "bytes": 190708,
+          "sha256": "b83fd62896220dfc9eaf691ace355cd0da66331b0e045643efef1c8322b8a86a",
           "triangles": 7370
         },
         {
           "until_m": 20000,
           "file": "phelan-building-3.glb",
-          "bytes": 53308,
-          "sha256": "0188b3c81ff42bcd3148d3d25f80cee6b1abce43af44db999ae5ae5f21fb4bc6",
+          "bytes": 53380,
+          "sha256": "c3967666e1138fe8c5b08226edc7be405d4672b370e687868009e92efcb1f643",
           "triangles": 1690
         }
       ],
@@ -6514,29 +6514,29 @@
         {
           "until_m": 40,
           "file": "flood-building-0.glb",
-          "bytes": 9766116,
-          "sha256": "d84826afbd2f902cb8584d7d77b543e66d82ddbba1e1ed62c4a16c2a85c04198",
+          "bytes": 9925296,
+          "sha256": "411bf1c7d9550665125f252e41efd9639bdf0d0be4f7540ac894647a66470852",
           "triangles": 289000
         },
         {
           "until_m": 200,
           "file": "flood-building-1.glb",
-          "bytes": 1954716,
-          "sha256": "77230be0599f97e950f273f58b1fbe03e5951484823fd794f04a99ba790977f2",
+          "bytes": 1988120,
+          "sha256": "a4886223bc5523ae4a222202377781ac32293ced0ec99208e4ca24b1153ec37e",
           "triangles": 51468
         },
         {
           "until_m": 700,
           "file": "flood-building-2.glb",
-          "bytes": 207720,
-          "sha256": "2b6c88aaf9d2a5b1e56cd2c40ff45ccc1659593c279e619185406ba8f2a2c608",
+          "bytes": 208948,
+          "sha256": "1e8a66ad585880bb5776191114018472b55a304b986ca806a9d6d8f0f6155f95",
           "triangles": 9180
         },
         {
           "until_m": 20000,
           "file": "flood-building-3.glb",
-          "bytes": 79816,
-          "sha256": "79246e40d39b44219b01045befccd3b8e192523fa5db721018ec79e39f0b28b2",
+          "bytes": 80148,
+          "sha256": "11012ea7d8b9a4a2768334f8d0ce1c2f1c0b1dd0a18807d83e7ecc57c7e2e9fd",
           "triangles": 2638
         }
       ],
@@ -6661,29 +6661,29 @@
         {
           "until_m": 40,
           "file": "parc-55-hilton-hotel-0.glb",
-          "bytes": 6665388,
-          "sha256": "b882e69a1874e2dff535a61f876d8679d9235b8a115c4357c80197e4912f3d1a",
-          "triangles": 259322
+          "bytes": 7089592,
+          "sha256": "65bd57c901e83a17d7c458d87d34651426b9c36ffbfde5256506b14894bd0305",
+          "triangles": 263490
         },
         {
           "until_m": 200,
           "file": "parc-55-hilton-hotel-1.glb",
-          "bytes": 1695768,
-          "sha256": "ce7cddcf83a2c197227efd0472eace7d6364ee9e2739047d2b0eb4e6dd86b9ed",
-          "triangles": 55028
+          "bytes": 1843212,
+          "sha256": "f5697b9f39be63451e8dd2b17d3066b01739451541010575de6dfba470c41906",
+          "triangles": 58492
         },
         {
           "until_m": 700,
           "file": "parc-55-hilton-hotel-2.glb",
-          "bytes": 251488,
-          "sha256": "5f0fdbe3688e2166b8c593becd7a625a46767733dbb86c3efb303df76749c0c7",
-          "triangles": 13576
+          "bytes": 272964,
+          "sha256": "240a84c71f204c9b4c28ccf3c055e47b8cb9b96e9c8d505ad7ab60c2ffa0dd99",
+          "triangles": 14280
         },
         {
           "until_m": 20000,
           "file": "parc-55-hilton-hotel-3.glb",
-          "bytes": 62996,
-          "sha256": "ba2d5096e199bfb2b16c28ebadc650ace4935d5af24466536cc21548752d955b",
+          "bytes": 63984,
+          "sha256": "cf8246f6084a79e4995c72ebf0d14be9b31e048387eea48d4e9ea73d4152f77d",
           "triangles": 2620
         }
       ],
@@ -6691,12 +6691,12 @@
       "bounds_m": [
         [
           -2.03,
-          0.0,
+          -0.0,
           -55.368
         ],
         [
           83.888,
-          109.44,
+          111.9,
           0.054
         ]
       ]
@@ -7004,29 +7004,29 @@
         {
           "until_m": 40,
           "file": "201-folsom-street-0.glb",
-          "bytes": 7717032,
-          "sha256": "19d8ef42c027242dbe00b97af5cbd5b3de75d4fc5ce4865e54fc06b5d37241fd",
-          "triangles": 249704
+          "bytes": 8143204,
+          "sha256": "1933af518d23fdbe365e7248f13f85b448a4ceac370192ade6cd029fcbe31fb1",
+          "triangles": 252280
         },
         {
           "until_m": 200,
           "file": "201-folsom-street-1.glb",
-          "bytes": 1584388,
-          "sha256": "e453299eacd8fa0f1f43499afee1570dd49326a41a7d1544eb13c2d7b699a64f",
-          "triangles": 50640
+          "bytes": 1874608,
+          "sha256": "172fd713efc30329a8a84818eccb9b7ebcea7aa4df5546aa739f2e474f6e325c",
+          "triangles": 53216
         },
         {
           "until_m": 700,
           "file": "201-folsom-street-2.glb",
-          "bytes": 253272,
-          "sha256": "9567ac481254ffe3ac17b815b190dc2ebbda4aed5ad77cfc61c9b9e9ac04ad21",
+          "bytes": 256080,
+          "sha256": "ff959b23ea11daeed4f9731e77fdfba3e6a039973fe4cafdf176898565b7c7c0",
           "triangles": 9288
         },
         {
           "until_m": 20000,
           "file": "201-folsom-street-3.glb",
-          "bytes": 42020,
-          "sha256": "92064858a3847fcd244b76c2f5cf015cb5745cd3103ae9ef275c29988ae7081e",
+          "bytes": 42048,
+          "sha256": "096a9783bc9df38ca97095826dea7abe92f9da9156313d89a920af6bcd060ba9",
           "triangles": 1340
         }
       ],
@@ -8082,29 +8082,29 @@
         {
           "until_m": 40,
           "file": "the-canyon-0.glb",
-          "bytes": 6995124,
-          "sha256": "b5ad5fdee5bb5aa439effb3a0f8fe0d49f638d7048fea2914779ee95996bedb7",
+          "bytes": 7176524,
+          "sha256": "02fdd3b7e88da6c16e4d4a5175d3530d1f4b7a3904b9874866c97a023b58f2d3",
           "triangles": 246056
         },
         {
           "until_m": 200,
           "file": "the-canyon-1.glb",
-          "bytes": 1576740,
-          "sha256": "08ab904e2bf4e76ba06811721b9a24a506067b881a7b0a08b9664794a6f62763",
+          "bytes": 1620704,
+          "sha256": "a4ba1e4c32065470f567c9d2dd80ff2780435e28e82ecb532507cc49abf0f28e",
           "triangles": 48290
         },
         {
           "until_m": 700,
           "file": "the-canyon-2.glb",
-          "bytes": 151668,
-          "sha256": "ff9134187d8c69015d5602a463a379ec170716e5dcfd1a3b22d11ede5b89576e",
+          "bytes": 155680,
+          "sha256": "20aed71a03570e5ef1ce1a84dadcfc035197107bdcdbfad19a1e1273592d1969",
           "triangles": 7480
         },
         {
           "until_m": 20000,
           "file": "the-canyon-3.glb",
-          "bytes": 50784,
-          "sha256": "b962de1adf35a1daeb99a6a7c3f31577821d27004a9aa399b399820494d9b304",
+          "bytes": 51556,
+          "sha256": "33a116d4b2529bd1af50b8c3f283c801e1e7f609408d1cc4c9c69bd80b865737",
           "triangles": 2316
         }
       ],
@@ -9307,30 +9307,30 @@
         {
           "until_m": 40,
           "file": "one-sansome-street-0.glb",
-          "bytes": 1459952,
-          "sha256": "7614c1614023e3015718bfcbdbf15439b421f28326f011c483e2533bf88b3cdc",
-          "triangles": 35978
+          "bytes": 1625628,
+          "sha256": "2af392fa25ae7cfbf3bdeeafb5319c237f3dd3e9f5b6900ba93beb9dcd4c5e46",
+          "triangles": 37898
         },
         {
           "until_m": 200,
           "file": "one-sansome-street-1.glb",
-          "bytes": 1038600,
-          "sha256": "5d512253a00b9ad847af77734ae1ce4d5908f8c09df6745b2d9fe7eaef8b9ed4",
-          "triangles": 26923
+          "bytes": 1202424,
+          "sha256": "26ab87e953a32427d3916ffa8c39ee3c94c0b28f90d4fa378c5784b6b66bf6ae",
+          "triangles": 28843
         },
         {
           "until_m": 700,
           "file": "one-sansome-street-2.glb",
-          "bytes": 159040,
-          "sha256": "7157ddd093e9a58d2e1ddb30fc112681d1a410591e09490dc2832d1dd4708eef",
-          "triangles": 8127
+          "bytes": 221260,
+          "sha256": "b1a9a285d15135790242ab8e20eaff46426a63bb16d7722d8b759b597d588e70",
+          "triangles": 10047
         },
         {
           "until_m": 20000,
           "file": "one-sansome-street-3.glb",
-          "bytes": 56748,
-          "sha256": "341d3c3a933dd69c5637d1ef306401f9b0b28a524e89c6702e7156a201a0f5e2",
-          "triangles": 2233
+          "bytes": 75168,
+          "sha256": "c9a1ceb344118859481697a47ae0540b7a752427bdb3dde0fa1b36772fe839ad",
+          "triangles": 2713
         }
       ],
       "collision": [],
