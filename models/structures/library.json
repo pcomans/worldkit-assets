@@ -10630,15 +10630,15 @@
         {
           "until_m": 40,
           "file": "101-california-street-0.glb",
-          "bytes": 8470504,
-          "sha256": "99abce5283ec0b9807206660114652cf050b0b9015be1c405afae1acd87f1b09",
+          "bytes": 8470568,
+          "sha256": "839685b814d1ddbe9ef61c139f925a8fe05fb144258abf6b00f8285f0b3e2081",
           "triangles": 119162
         },
         {
           "until_m": 200,
           "file": "101-california-street-1.glb",
-          "bytes": 3782336,
-          "sha256": "95429a409a8d48ccb9adb0fb33c54ffc533c3ee1857c78bd9aa4311f6609b904",
+          "bytes": 3782400,
+          "sha256": "b8b4f0af963647c88e5437182573bad4cdafc3a274e7666fae369722c046897c",
           "triangles": 55420
         },
         {
