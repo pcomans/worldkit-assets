@@ -7151,29 +7151,29 @@
         {
           "until_m": 40,
           "file": "sf-masonic-auditorium-0.glb",
-          "bytes": 5361936,
-          "sha256": "6ee0e9affd623be4c30df115a0f26d64f3849babb1f2863fe5d91e840fb55674",
+          "bytes": 5361928,
+          "sha256": "860851f17f0645184bb0665d071de4771be3ce910b34c6f0da555253451c5449",
           "triangles": 179408
         },
         {
           "until_m": 200,
           "file": "sf-masonic-auditorium-1.glb",
           "bytes": 1540900,
-          "sha256": "612b5c312c43e48a8c2705bae35c9355d490cc9928a8c69e38f22e25ef4e069b",
+          "sha256": "9057e2bc52fb5fc991138dc0c1e1f0095e1ed4bc28d6828ded9f015ee35b3c07",
           "triangles": 49512
         },
         {
           "until_m": 700,
           "file": "sf-masonic-auditorium-2.glb",
           "bytes": 148852,
-          "sha256": "ca45fe04e526e9e3149fab324452712a022846e7a2f7dc53c4c7975de9587972",
+          "sha256": "87e28c63b5acdb8cfb76bca66c6cd5900bbf53d31ba567571fdcbc3011790bda",
           "triangles": 5776
         },
         {
           "until_m": 20000,
           "file": "sf-masonic-auditorium-3.glb",
           "bytes": 56544,
-          "sha256": "dff92f54dd2022314cc444e0fce54c5cde63f97337f4f59eea98b7269ec07385",
+          "sha256": "562edc8d6eb7916686c72ce0326ef96030c9043442b339cc17cd0d8e9f28c0df",
           "triangles": 1824
         }
       ],
