@@ -6955,16 +6955,16 @@
         {
           "until_m": 40,
           "file": "japan-center-san-francisco-0.glb",
-          "bytes": 5797684,
-          "sha256": "c3b1cef2a2382654a53fd7f0a23852d0dbc79967653db80ea26b2edef535ad3c",
-          "triangles": 156972
+          "bytes": 5832656,
+          "sha256": "6d31f0a9e6df576f3d53d6ff78b10180df22048e85ad5dc62e2990e2dd74eb18",
+          "triangles": 157892
         },
         {
           "until_m": 200,
           "file": "japan-center-san-francisco-1.glb",
-          "bytes": 1890968,
-          "sha256": "54692dd87c34cbbd621efc3f5a3a7812103d7b3ef34e782559a40521737561c9",
-          "triangles": 47828
+          "bytes": 1925184,
+          "sha256": "9bb0936c6f3bdcf2a67577b85e95aa1113914864f39f91baaafd63fdf7d9c791",
+          "triangles": 48748
         },
         {
           "until_m": 700,
@@ -8033,16 +8033,16 @@
         {
           "until_m": 40,
           "file": "san-francisco-marriott-marquis-0.glb",
-          "bytes": 1195556,
-          "sha256": "323c338ce22034a5a2e05c944eca8b10bd62ca02e9ac4e3b321da9e316a36615",
-          "triangles": 29739
+          "bytes": 1219700,
+          "sha256": "405eca4ff83ad598d3ea6d082e2f55fda40877ff629bdae65b4146d9765fc579",
+          "triangles": 30397
         },
         {
           "until_m": 200,
           "file": "san-francisco-marriott-marquis-1.glb",
-          "bytes": 919720,
-          "sha256": "41e47269722a973400d2f375285fc4bbad183a7e2442fdadf015710fffc7afdc",
-          "triangles": 22887
+          "bytes": 926724,
+          "sha256": "fed81df4939fc7d4fc4e4a5bc4cdc2712b0ceb5af943791cad6e3e7d87fde741",
+          "triangles": 23035
         },
         {
           "until_m": 700,
@@ -8523,30 +8523,30 @@
         {
           "until_m": 40,
           "file": "yerba-buena-center-for-the-arts-w24563077-0.glb",
-          "bytes": 970120,
-          "sha256": "771a4fa7a82bffb9b29aa3dcab054818cec5045ffec857a1b35cb2cc5e701b05",
-          "triangles": 26123
+          "bytes": 1076812,
+          "sha256": "badfd82b1114becfd92992ab3e39bb6d9162edc16ddffe1c403af0952ceec300",
+          "triangles": 29825
         },
         {
           "until_m": 200,
           "file": "yerba-buena-center-for-the-arts-w24563077-1.glb",
-          "bytes": 694956,
-          "sha256": "ce4d8fb1efa9b5e8c0b4fed8a1ff6f218a2485f982873372cc242d623e492681",
-          "triangles": 16760
+          "bytes": 801500,
+          "sha256": "06c55e9d81aac3c4b31cda8ff7922727248875a139a9afebf7294cda906a4399",
+          "triangles": 20462
         },
         {
           "until_m": 700,
           "file": "yerba-buena-center-for-the-arts-w24563077-2.glb",
-          "bytes": 192068,
-          "sha256": "11ebf3e0cbc385812a3d3d6e2379a3c78d56b2c3916d189e7d528b6b5b35c9e5",
-          "triangles": 7670
+          "bytes": 211512,
+          "sha256": "0d40b12a03981b849593828762108995dac7529a06ffb9d910fd13887f2c84c5",
+          "triangles": 8567
         },
         {
           "until_m": 20000,
           "file": "yerba-buena-center-for-the-arts-w24563077-3.glb",
-          "bytes": 73128,
-          "sha256": "7a38117ca69c474f618785a7152566074d1f52bba349c0ca3fc17e13cfb10ac9",
-          "triangles": 1946
+          "bytes": 73216,
+          "sha256": "42de544ec75638f448bdddad17f85036554c2923b16308243773e273b8429c4f",
+          "triangles": 1952
         }
       ],
       "collision": [],
@@ -9111,9 +9111,9 @@
         {
           "until_m": 40,
           "file": "ritz-carlton-club-and-residences-0.glb",
-          "bytes": 1872740,
-          "sha256": "60d685bb61cffcdc51774a52a4810639953b7bb273e8f2c37062ac03050ed1c9",
-          "triangles": 38183
+          "bytes": 1910788,
+          "sha256": "a08674d4042f4d2642357c3b2073b0b4bcb0163f8b84d975c17ecc89bd890bc9",
+          "triangles": 39325
         },
         {
           "until_m": 200,
@@ -9601,16 +9601,16 @@
         {
           "until_m": 40,
           "file": "mark-hopkins-hotel-0.glb",
-          "bytes": 2997272,
-          "sha256": "7806e7331f851359e368776e72b5e986fca0dbb883f9b9bb775ac656111eb3dd",
-          "triangles": 91592
+          "bytes": 3336580,
+          "sha256": "4fdc98be77b5bcb44a7d065c58a67faff6397244dfa4fc6e9106d633ef511cc1",
+          "triangles": 101020
         },
         {
           "until_m": 200,
           "file": "mark-hopkins-hotel-1.glb",
-          "bytes": 1759280,
-          "sha256": "5c8f8dd1ff7ccf7314ff44e38aaadf99bad8aed7e8b497868f489907fe6c124f",
-          "triangles": 53005
+          "bytes": 1968972,
+          "sha256": "6ebbd7e3ee437fb378237e90d5f7d52d40b51f61e0c26eadbba867b441f642f9",
+          "triangles": 59869
         },
         {
           "until_m": 700,
@@ -9993,9 +9993,9 @@
         {
           "until_m": 40,
           "file": "345-california-center-0.glb",
-          "bytes": 3038216,
-          "sha256": "7a84895f0bf7c7fabf02a40187a43457be84914e8079cd7077121bc85c8ed1d2",
-          "triangles": 87693
+          "bytes": 3039368,
+          "sha256": "d208274ab4d9b0d6c45cb5a9ad6952ade503b799d849d4ceecc54d4150ffa74b",
+          "triangles": 87694
         },
         {
           "until_m": 200,
@@ -10091,23 +10091,23 @@
         {
           "until_m": 40,
           "file": "w-san-francisco-0.glb",
-          "bytes": 3421212,
-          "sha256": "ca131d9e160553084d8746cbf5c8b3b105ed952e56ed1e3cd0509087fc7d4625",
-          "triangles": 89336
+          "bytes": 3423816,
+          "sha256": "489ad35b7bdf67c98f2f4e849c8f318a686408907c3166622d28732256190599",
+          "triangles": 89432
         },
         {
           "until_m": 200,
           "file": "w-san-francisco-1.glb",
-          "bytes": 2073460,
-          "sha256": "2bb2a5a7c4b44bfe9439d5e79e0b823874e1cdc0f7f5de27eb0bc863ec12a24e",
-          "triangles": 49610
+          "bytes": 2075472,
+          "sha256": "615a40b448d3b79c4d35b672fdd02896455f51bc9314db7df3401ecde3e0ae86",
+          "triangles": 49682
         },
         {
           "until_m": 700,
           "file": "w-san-francisco-2.glb",
-          "bytes": 195812,
-          "sha256": "dac7c59c261bd9d82116a30661cfa32f8ae50f2d08d513d374e53ba2c7c089a3",
-          "triangles": 7358
+          "bytes": 196284,
+          "sha256": "da91ee0dbcc8c1725b5c645e775a90c97cb2ec20347afc2a4a6e0359abd12637",
+          "triangles": 7382
         },
         {
           "until_m": 20000,
