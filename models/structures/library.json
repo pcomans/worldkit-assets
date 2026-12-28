@@ -7984,29 +7984,29 @@
         {
           "until_m": 40,
           "file": "the-summit-0.glb",
-          "bytes": 4807692,
-          "sha256": "b82deb2039fa4c8f3f57a8a2ea663088ebb2590fe2267a297a20d9334ddb6157",
-          "triangles": 197224
+          "bytes": 4750020,
+          "sha256": "458f1e40d1afaff2c9e0a3fd144a412829e8616de756d3d49ca8d62ca6f82d97",
+          "triangles": 195664
         },
         {
           "until_m": 200,
           "file": "the-summit-1.glb",
-          "bytes": 1341072,
-          "sha256": "bc1a227edfb400ef7af6405aed5ed1ce2f6270c64db6e5062815030ff63e02be",
+          "bytes": 1341128,
+          "sha256": "b24ef5534ece23f8a516928604b715b170e929d2d7da533195de1b83dd3eaa98",
           "triangles": 45610
         },
         {
           "until_m": 700,
           "file": "the-summit-2.glb",
-          "bytes": 187568,
-          "sha256": "6e4d625c422a9e36cae906d5a45502f758679d944720e0369b379f2da3b4047f",
+          "bytes": 187528,
+          "sha256": "a078da274463de8164424213fb9139413a02fddbfd65985cf7bafa1b2702fb91",
           "triangles": 7724
         },
         {
           "until_m": 20000,
           "file": "the-summit-3.glb",
-          "bytes": 77076,
-          "sha256": "63fbca81570e88609a04fc3e203c915b84583a3396316eb4b61aa428d77735ab",
+          "bytes": 77036,
+          "sha256": "cb5046d33c270b327d46f7cb63a69a71b825f2d200e0ef8b783813a8b4c395c9",
           "triangles": 2416
         }
       ],
@@ -9601,8 +9601,8 @@
         {
           "until_m": 40,
           "file": "mark-hopkins-hotel-0.glb",
-          "bytes": 2985184,
-          "sha256": "cddef50ba8a49ef1538807da940832ac4ce800cb75755e107fa89af0b73dc64e",
+          "bytes": 2997272,
+          "sha256": "7806e7331f851359e368776e72b5e986fca0dbb883f9b9bb775ac656111eb3dd",
           "triangles": 91592
         },
         {
