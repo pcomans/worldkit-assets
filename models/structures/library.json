@@ -10581,29 +10581,29 @@
         {
           "until_m": 40,
           "file": "treasure-island-building-1-0.glb",
-          "bytes": 3408772,
-          "sha256": "9de86afb3b4627ca34d8737efdde3d6d14a82b9ebcf118e49a5b66d827a7973f",
-          "triangles": 100798
+          "bytes": 3410032,
+          "sha256": "6cebaf8e2b068a0223e6e83611ce4e2729fb61657379421d8a1feb47b3acff3a",
+          "triangles": 100846
         },
         {
           "until_m": 200,
           "file": "treasure-island-building-1-1.glb",
-          "bytes": 1777920,
-          "sha256": "bf938a7cd12b63052b91be945f08ecc2b6c689f577b3d46a88bc1acff456db8d",
-          "triangles": 50772
+          "bytes": 1779156,
+          "sha256": "91e780be2a1be487496f5c2ee667ec8774b57da5467751881d0c6418a62c5706",
+          "triangles": 50820
         },
         {
           "until_m": 700,
           "file": "treasure-island-building-1-2.glb",
-          "bytes": 209696,
-          "sha256": "388845191e1cf9c9116045d8d4b7d0a0c909d6ec836d8a4afef518b4ac7e890b",
+          "bytes": 209704,
+          "sha256": "dd132f989d100015080128188e9d39e9e15f6e09a0077dd3f1344e544542152d",
           "triangles": 8056
         },
         {
           "until_m": 20000,
           "file": "treasure-island-building-1-3.glb",
-          "bytes": 77432,
-          "sha256": "d3579c74ff506572dbd194830d3618c1dd650a660da20d274ee9d8c5fbc766f5",
+          "bytes": 77444,
+          "sha256": "0e8fcda95ab55eb4a4ca32d3f969d427916a2e257d3a60373d4e0f135daa7fa8",
           "triangles": 2152
         }
       ],
