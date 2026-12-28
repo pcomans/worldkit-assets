@@ -359,26 +359,26 @@
    },
    {
     "file": "monterey_pine/1.glb",
-    "bytes": 7984208,
-    "sha256": "68396deb2da447b501325dc7b97cf1a20f0dc59677863c93dc15827e1e3e88c0",
+    "bytes": 8009684,
+    "sha256": "57216a4d0b5a3e6c97a8b8c8f19cb12d01a8600032ea351e65d5b29efecfa938",
     "seed": 2,
     "dbh_cm": 105.3,
     "height_m": 21.9,
     "crown_radius_m": 14.41,
     "trunk_radius_m": 0.527,
-    "bark_triangles": 39993,
+    "bark_triangles": 39991,
     "cards": 16682
    },
    {
     "file": "monterey_pine/2.glb",
-    "bytes": 8405636,
-    "sha256": "ab7b51d8cbd4231e33154284bfec1a4256f32261f5aad2750097615ad743bac0",
+    "bytes": 8414904,
+    "sha256": "cae2fa3e3ea41e7fb719088ed5cb76f5fabd981ce8beef619c8b67ea4a16e935",
     "seed": 3,
     "dbh_cm": 123.9,
     "height_m": 21.96,
     "crown_radius_m": 10.16,
     "trunk_radius_m": 0.62,
-    "bark_triangles": 40195,
+    "bark_triangles": 40159,
     "cards": 18832
    }
   ],
@@ -397,26 +397,26 @@
    },
    {
     "file": "monterey_cypress/1.glb",
-    "bytes": 8499968,
-    "sha256": "f61b53ecd9ec6e97a6be338d5367974a59cbf6c948bd13aacb5a288e161c2004",
+    "bytes": 8516356,
+    "sha256": "2db0e3d2e99e6dcc2fe8d06031bcfcf5d4f9e451338d5bf09d1427bfbc85ddcf",
     "seed": 2,
     "dbh_cm": 69.4,
     "height_m": 13.38,
     "crown_radius_m": 10.22,
     "trunk_radius_m": 0.347,
-    "bark_triangles": 39986,
+    "bark_triangles": 39993,
     "cards": 20111
    },
    {
     "file": "monterey_cypress/2.glb",
-    "bytes": 8374728,
-    "sha256": "ca3d963cd1e7b20b84cf25ea67710f88423e96d4c7d6c721e3458c5a0fd8392a",
+    "bytes": 8407040,
+    "sha256": "11689250d195f0869186d0657f81342d735cee1374027bc7b8d98ff35775eae7",
     "seed": 3,
     "dbh_cm": 122.9,
     "height_m": 18.47,
     "crown_radius_m": 11.14,
     "trunk_radius_m": 0.615,
-    "bark_triangles": 40325,
+    "bark_triangles": 39990,
     "cards": 22249
    }
   ],
@@ -1981,8 +1981,8 @@
   "blue_gum": [
    {
     "file": "blue_gum/0.glb",
-    "bytes": 4038700,
-    "sha256": "088f4e073fe258e3dbb0e6dc7346a2dce9fdd0c20733930beaddaaf9ddd9c229",
+    "bytes": 4011492,
+    "sha256": "6859b0f02707e55c8a4c2325f21dbc230640200450ec488c9c323801b0e3f97e",
     "seed": 1,
     "dbh_cm": 38.1,
     "height_m": 16.16,
@@ -1993,8 +1993,8 @@
    },
    {
     "file": "blue_gum/1.glb",
-    "bytes": 5252604,
-    "sha256": "859ec748fd5fa4f826d927422b86d2a2e26bf0eca9995ea78a25413723fdb882",
+    "bytes": 5200120,
+    "sha256": "96b416892923bbf105ddc84f423631ff5f0f2712db77c3ddadf72ea89d1645b2",
     "seed": 2,
     "dbh_cm": 63.5,
     "height_m": 22.09,
@@ -2005,14 +2005,14 @@
    },
    {
     "file": "blue_gum/2.glb",
-    "bytes": 9352604,
-    "sha256": "43b172ab9846738cb2c2aa3c8180ce1d4a42a210ec3cff5e7bd602fccf2a8aca",
+    "bytes": 9290708,
+    "sha256": "98f5d942b231fb595c7851149ef21ab3b376e582fe5903602e216f39b891fb85",
     "seed": 3,
     "dbh_cm": 116.8,
     "height_m": 32.26,
     "crown_radius_m": 14.29,
     "trunk_radius_m": 0.584,
-    "bark_triangles": 39994,
+    "bark_triangles": 39995,
     "cards": 22878
    }
   ],
