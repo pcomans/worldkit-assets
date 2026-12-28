@@ -6122,22 +6122,22 @@
         {
           "until_m": 40,
           "file": "st-vincent-de-paul-church-in-san-francisco-0.glb",
-          "bytes": 5045068,
-          "sha256": "23a8462b607308e686ec68278276e58b2a2be5b226a8f0302340fa1cef73ea23",
+          "bytes": 5045076,
+          "sha256": "163b2045625cc454c50821f796ae2f491d3b5f4f03062677bf532d71cddf0e47",
           "triangles": 178752
         },
         {
           "until_m": 200,
           "file": "st-vincent-de-paul-church-in-san-francisco-1.glb",
           "bytes": 1416484,
-          "sha256": "4e650ef5b5d97593a54bade6ab22f25066f418d1fee93dc466dbad59356d2f98",
+          "sha256": "571669b7fdfbe17686d87a9716a79ed4885ea1bf33e84f1841c76c2b47cdba3c",
           "triangles": 44100
         },
         {
           "until_m": 700,
           "file": "st-vincent-de-paul-church-in-san-francisco-2.glb",
           "bytes": 221348,
-          "sha256": "e5480254efb861551fe4806af03cc50862a08c8edf5b0c99abb4be06f734d443",
+          "sha256": "ce6d7e3df271a3f58b945d66705f90892b6a580b6462548366b80a3860eaa8a6",
           "triangles": 9248
         },
         {
