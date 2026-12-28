@@ -8572,29 +8572,29 @@
         {
           "until_m": 40,
           "file": "the-huntington-hotel-0.glb",
-          "bytes": 3005560,
-          "sha256": "7f9c1f06d7591411852bcfd8643f173e0f21ae89e85bdb444f5e703257659b54",
+          "bytes": 3005492,
+          "sha256": "ffec0ffc91f606f36441ad563b1459d9bb0acceb3a1fa08ff76b3f0bab1c7b9b",
           "triangles": 89512
         },
         {
           "until_m": 200,
           "file": "the-huntington-hotel-1.glb",
-          "bytes": 1772696,
-          "sha256": "d8ade6c2615b44f090615315ee31a76cf0f3e5c5ced3855cae12ad5c58973488",
+          "bytes": 1772604,
+          "sha256": "0ed7caad9d3ddfe7eb5cb270b12beec512b7c15b61807a20aa8a6aca8e4cc9aa",
           "triangles": 51076
         },
         {
           "until_m": 700,
           "file": "the-huntington-hotel-2.glb",
           "bytes": 194680,
-          "sha256": "d40ab24cf2b696c412da85eae01648a61ec79c1c4f6942145db0393b46766caa",
+          "sha256": "49a87610e12f7ed7cd8ba5d33743b7676493959614848b585d204090d1921b4c",
           "triangles": 8010
         },
         {
           "until_m": 20000,
           "file": "the-huntington-hotel-3.glb",
           "bytes": 64744,
-          "sha256": "443721afa8d990e00f50ccce45612beb38e017ebbb578b004cb42dea1d1ef5ad",
+          "sha256": "d617f07c90b57a10d21b7a5eef14359416065e738b4402c236faf97b9327f6c2",
           "triangles": 2092
         }
       ],
