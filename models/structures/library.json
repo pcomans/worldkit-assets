@@ -9209,23 +9209,23 @@
         {
           "until_m": 40,
           "file": "44-montgomery-0.glb",
-          "bytes": 1069664,
-          "sha256": "c1d9848b991fdd2b29b7af6e762a4edc3b9e3a8dd9fcac06514e024037b2b606",
-          "triangles": 31786
+          "bytes": 1165316,
+          "sha256": "135f157dd4ed1259faa30cf294c66791c125c64f9d2d55d2331dd3d9dac1d994",
+          "triangles": 33696
         },
         {
           "until_m": 200,
           "file": "44-montgomery-1.glb",
-          "bytes": 926212,
-          "sha256": "fac705fd3897c73a578563f1c1931d21d2a932fbf8f1c0fb38888c33d8d8b490",
-          "triangles": 26340
+          "bytes": 1020976,
+          "sha256": "4eeb028c4e6cdc7fe71093dd042808fd7f250cfa727b38c006c98c24370f4195",
+          "triangles": 28210
         },
         {
           "until_m": 700,
           "file": "44-montgomery-2.glb",
-          "bytes": 131948,
-          "sha256": "3092729e3eda47905b047f40e190532d028024dc1f42fd92f079ec6aca94c508",
-          "triangles": 5651
+          "bytes": 132212,
+          "sha256": "056ef54c163694c840c676a72195078acea3b4247780e8d3464fd5fc0dcfce96",
+          "triangles": 5675
         },
         {
           "until_m": 20000,
