@@ -5730,29 +5730,29 @@
         {
           "until_m": 40,
           "file": "cathedral-of-saint-mary-of-the-assumption-0.glb",
-          "bytes": 3214836,
-          "sha256": "945c4d64687d33aae4824cdb4291a3377ac744f919947e3379cae6e8b6f15a8d",
+          "bytes": 3215612,
+          "sha256": "91cd6c5f2e5f8aa6c02e394bf7e247efc0a8a0f879f915a6c383c52d0d018cad",
           "triangles": 73168
         },
         {
           "until_m": 200,
           "file": "cathedral-of-saint-mary-of-the-assumption-1.glb",
-          "bytes": 1771524,
-          "sha256": "d06d1b3354efe4cb90e26f374d572b0b2668e4a655caf8ac21a53cd181809935",
+          "bytes": 1773224,
+          "sha256": "3ac68fc6408e1352a66b4cff7114d04503cac64e211569721c7cae5bbdf2efe0",
           "triangles": 42136
         },
         {
           "until_m": 700,
           "file": "cathedral-of-saint-mary-of-the-assumption-2.glb",
-          "bytes": 144748,
-          "sha256": "b3c8bbc1c4c8fdec9ffa7ab9dda92c226e05f2663184010d592f6bc6e730ef99",
+          "bytes": 146204,
+          "sha256": "9993373f22aa7e047cdcc87fab48ef001d950198ad87c516980d371e55cb6779",
           "triangles": 6342
         },
         {
           "until_m": 20000,
           "file": "cathedral-of-saint-mary-of-the-assumption-3.glb",
-          "bytes": 71236,
-          "sha256": "8a6e7290b37712937525ac8e90f6b65a2048c8c62102d3ba4f919bc43e4fe5c3",
+          "bytes": 71780,
+          "sha256": "f48c4ddb7d79dfeaf477b574e5d31db3c65f0ae46b071ea852b5ecb686a12a37",
           "triangles": 2100
         }
       ],
@@ -7543,29 +7543,29 @@
         {
           "until_m": 40,
           "file": "mission-high-school-0.glb",
-          "bytes": 3155512,
-          "sha256": "dc4b0ce3c06f1b0e6cc9596b0b7f4a136ba59c03147a861c790ba1b7535f544d",
+          "bytes": 3161980,
+          "sha256": "a020e6cb1ce41161de5770c94355c1f2e8e011d94eea8b7767d751fa6e66322d",
           "triangles": 90180
         },
         {
           "until_m": 200,
           "file": "mission-high-school-1.glb",
-          "bytes": 1893656,
-          "sha256": "6d7885954e892ef5451f9390edbde6a7c0c6d63803f4742d34fc86e7f70eff7a",
+          "bytes": 1898192,
+          "sha256": "7adcafb303b79973b8d460e17c2898fb102199e8d0056c0e4c7e9cdcea103b6e",
           "triangles": 51334
         },
         {
           "until_m": 700,
           "file": "mission-high-school-2.glb",
-          "bytes": 193596,
-          "sha256": "4c790aad8ed1c943d5cab3f9029044bd08ee859fd951f5b270d339262306f337",
+          "bytes": 193988,
+          "sha256": "6122d1ed888cc4be3a9596e047733b7b0175f6aaeb9346004a4b2054f87901f9",
           "triangles": 7874
         },
         {
           "until_m": 20000,
           "file": "mission-high-school-3.glb",
-          "bytes": 69684,
-          "sha256": "ad2c6e2cfaa8996e3aa223bcd4f2b13211cf6378b8a557d6b48d2c23b2f0127f",
+          "bytes": 69740,
+          "sha256": "1420b0151fe9dbc089762b4fef34f9cc2d47b44729af4fc33187a8bf62d30cf7",
           "triangles": 2000
         }
       ],
@@ -7788,29 +7788,29 @@
         {
           "until_m": 40,
           "file": "ucsf-health-st-marys-hospital-0.glb",
-          "bytes": 2893864,
-          "sha256": "e0ca39e99fa0e5d7cb9aaf6ced1da52f2369d06a32d22a5fdb2e14ec91b58482",
+          "bytes": 2892904,
+          "sha256": "9235dd46849be96c1c270f912bc1836fbebbaf097c5f8ad04e50b0f38cedec1b",
           "triangles": 89864
         },
         {
           "until_m": 200,
           "file": "ucsf-health-st-marys-hospital-1.glb",
-          "bytes": 1559412,
-          "sha256": "ec56e1e46eb2ce2c6aab8e0c810c052db110c6536cbeb25dfc036b111ff747b5",
+          "bytes": 1557988,
+          "sha256": "1a7e9aa3bb85269b69ceeadd910a98e766b07cb6e51a4fb04d3b4b65aac60520",
           "triangles": 49040
         },
         {
           "until_m": 700,
           "file": "ucsf-health-st-marys-hospital-2.glb",
-          "bytes": 193804,
-          "sha256": "09fa7d9e38342c0125dc28832b78160c2cf2ddc5defad7bc50c034f2a2f32490",
+          "bytes": 193728,
+          "sha256": "986a12e51cdc03043cfcce75e44a6ee6cd0a7575f2f5a11bc9b1585311c89d61",
           "triangles": 8006
         },
         {
           "until_m": 20000,
           "file": "ucsf-health-st-marys-hospital-3.glb",
-          "bytes": 71792,
-          "sha256": "1d57c41a88d4ef30ee64aea7ef0f330c094b6ad7d54f31230cb09c61040d97b0",
+          "bytes": 71768,
+          "sha256": "3fd4b90e934c747674fbc3e5432b5343c2c82a05ff7733b0945f68757bea5b27",
           "triangles": 2024
         }
       ],
@@ -8474,22 +8474,22 @@
         {
           "until_m": 40,
           "file": "california-pacific-medical-center-0.glb",
-          "bytes": 2272828,
-          "sha256": "010bd0ca43c2b50ddf2d62f7dfd2d41172049cbead10f6b188d54cb8cbb28756",
+          "bytes": 2272820,
+          "sha256": "4e1173820489ee4db5699e85890ad739529156192b7fcbc3c1851d465ef680b0",
           "triangles": 78020
         },
         {
           "until_m": 200,
           "file": "california-pacific-medical-center-1.glb",
-          "bytes": 1528100,
-          "sha256": "27eedb0639e20cde702c346c60c9ba7dbc99b8ce3de7f3deddb61f645615d081",
+          "bytes": 1528084,
+          "sha256": "4fe567512938562e2f1d38a8503839a0e7ea56b356b5d19ca6ed9d0104cadc87",
           "triangles": 49038
         },
         {
           "until_m": 700,
           "file": "california-pacific-medical-center-2.glb",
           "bytes": 179184,
-          "sha256": "100f5644b4eec0cfc4627ec9d7a5db690cbec4c0811f42b2d5bb2e175176806a",
+          "sha256": "4e9cd0f2fd5c23d4da2f20cf4eaec9aa10a1d09d1bf2a8c7ccff9e0b573e453f",
           "triangles": 8434
         },
         {
