@@ -10918,7 +10918,8 @@
     {
       "name": "street-front",
       "config": {
-        "family": "facade"
+        "family": "facade",
+        "layout": 1
       },
       "lods": [
         {

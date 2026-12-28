@@ -2,6 +2,11 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 
+test("a library refresh must preserve the agreed layout version", () => {
+  const { variants } = JSON.parse(readFileSync(new URL("../../models/structures/library.json", import.meta.url)));
+  assert.deepEqual(variants.find(v => v.name === "street-front").config, { family: "facade", layout: 1 });
+});
+
 for (let i = 0; i < 4; i++) {
   test(`shared components at distance level ${i}`, () => {
     const bytes = readFileSync(new URL(`../../models/structures/street-front-${i}.glb`, import.meta.url));

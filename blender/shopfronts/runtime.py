@@ -173,5 +173,5 @@ lods = [level_file(i,reach) for i,reach in enumerate([35,95,220,2000])]
 path = out / "library.json"
 catalogue = json.loads(path.read_text())
 catalogue["variants"] = [v for v in catalogue["variants"] if v["name"] != name]
-catalogue["variants"].append(dict(name=name,config=dict(family="facade"),lods=lods,collision=[]))
+catalogue["variants"].append(dict(name=name,config=dict(family="facade",layout=1),lods=lods,collision=[]))
 path.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False)+"\n")
