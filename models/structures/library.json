@@ -6661,23 +6661,23 @@
         {
           "until_m": 40,
           "file": "parc-55-hilton-hotel-0.glb",
-          "bytes": 7287384,
-          "sha256": "685f0f7414adf4e76cf9e97126e6acc1219d47fffb113806b5d8e2a39dbc55ec",
-          "triangles": 268226
+          "bytes": 7089592,
+          "sha256": "65bd57c901e83a17d7c458d87d34651426b9c36ffbfde5256506b14894bd0305",
+          "triangles": 263490
         },
         {
           "until_m": 200,
           "file": "parc-55-hilton-hotel-1.glb",
-          "bytes": 1895068,
-          "sha256": "62d941eb4faafe69f8c41c3c9377f02476f2b42fe1c1f81f738f2975e4c69c2a",
-          "triangles": 59316
+          "bytes": 1843212,
+          "sha256": "f5697b9f39be63451e8dd2b17d3066b01739451541010575de6dfba470c41906",
+          "triangles": 58492
         },
         {
           "until_m": 700,
           "file": "parc-55-hilton-hotel-2.glb",
-          "bytes": 260840,
-          "sha256": "f76b884ccdb19d10f8703564966a0d248694681dc9da46ee4f7cd0b291e82cf5",
-          "triangles": 13576
+          "bytes": 272964,
+          "sha256": "240a84c71f204c9b4c28ccf3c055e47b8cb9b96e9c8d505ad7ab60c2ffa0dd99",
+          "triangles": 14280
         },
         {
           "until_m": 20000,
