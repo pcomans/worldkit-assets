@@ -39,3 +39,11 @@ The tile set comes from fal PATINA. [tile.json](tile.json) records the prompt an
 Original Blender family designs by the WorldKit project, adapted from its apartment and shopfront studies. All lots in the download are fictional. The new glazed ceramic material was generated with fal PATINA. No reference photographs or font files are embedded.
 
 3D assets by Philipp Comans (https://worldkit.build), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Give credit and indicate changes. See [license and attribution](../../README.md).
+
+## Runtime family
+
+Run `python runtime.py "$WORLDKIT"` from this folder with the same environment plus Pillow and the harness with the packed structure writer. The command regenerates four shared GLBs under `models/structures` and registers one `street-front` variant in the catalogue. The example downloads remain stand-alone Blender studies.
+
+The player selects one library by camera distance to the lot. From near to far the limits are 35, 95, 220 and 2000 metres. Each component can span multiple material slots. The material name has the form `component:paintL` where the digit L identifies the original authored level. Each repeated part uses the same mesh and material handles. The front faces Blender -Y. Unit walls start at their lower left street corner and extend inward along +Y. The storefront inserts and apartment windows are centred at their sill.
+
+The neutral alphabet uses the shared Blender lettering helper with Open Sans SemiBold. Its character keys carry the Unicode scalar and advance in thousandths of an em. Names come from the map. No brand art, photographs or per-address textures are packed. The ceramic base uses the generated tile described in `tile.json`.

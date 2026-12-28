@@ -10865,6 +10865,43 @@
           11.803
         ]
       ]
+    },
+    {
+      "name": "street-front",
+      "config": {
+        "family": "facade"
+      },
+      "lods": [
+        {
+          "file": "street-front-0.glb",
+          "bytes": 1183116,
+          "sha256": "8ba4eb7fc11f03f56ba613c0ccf3c104c287847387026bab52e96bc8f77502dc",
+          "triangles": 38468,
+          "until_m": 35
+        },
+        {
+          "file": "street-front-1.glb",
+          "bytes": 589656,
+          "sha256": "adfaf7d45955b2208bf3fa5dbcda539cb0b18a34bd1501bfaf13709d704dcc6f",
+          "triangles": 14198,
+          "until_m": 95
+        },
+        {
+          "file": "street-front-2.glb",
+          "bytes": 73172,
+          "sha256": "84f2404518b753f0b262cd1ec6464142aa504d5e55181555e95e464f054bd1e6",
+          "triangles": 230,
+          "until_m": 220
+        },
+        {
+          "file": "street-front-3.glb",
+          "bytes": 8404,
+          "sha256": "5c37d1ec12836d61a8db378a34754d085b012cfc8c70494ca11fbed34ac6deb5",
+          "triangles": 72,
+          "until_m": 2000
+        }
+      ],
+      "collision": []
     }
   ]
 }

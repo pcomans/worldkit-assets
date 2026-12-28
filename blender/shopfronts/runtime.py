@@ -1,0 +1,104 @@
+"""Blender component library. Run with the harness checkout as the argument."""
+import json, subprocess, sys
+from pathlib import Path
+import bpy
+from fontTools.ttLib import TTFont
+import apartments, parts
+
+root = Path(__file__).resolve().parent
+sys.path.insert(0, str(Path(sys.argv[1]) / "tools/lib"))
+from structure_export import write_glb, srgb
+
+out = root.parents[1] / "models/structures"
+shop = json.loads((root / "parts.json").read_text())
+house = json.loads((root / "apartments.json").read_text())
+name = "street-front"
+paints = dict(iron="292b2c", brass="c49552", plaster="b3aa99", slate="565f65",
+              chalk="e0ddcf", glass="374651", oak="885436", shade="423731",
+              peach="ce896a", green="34635d", glow="ffe1a0", rust="873f33")
+roles = {}
+for paint, keys in [
+    ("glass","lobbyGlass doorShade farGlass transom glass distant pane glazing window shade"),
+    ("chalk","ink sill cornice cream bay trim sash hood surround white lintel panel stripe"),
+    ("oak","wood bread crust shelf"),
+    ("glow","lamp glow light"),
+    ("green","cloth leaf foliage plant green bottle fabric"),
+    ("rust","seat red fruit tomato"),
+    ("brass","metal gold pin handle edge"),
+    ("shade","back liner floor"),
+    ("plaster","wall stone paper counter"),
+]:
+    roles.update(dict.fromkeys(keys.split(),paint))
+
+
+def emit(key, groups):
+    for role, vertices, faces in groups:
+        if not faces:
+            continue
+        color = role if role in paints else roles.get(role, "iron")
+        label = key + ":" + color + str(level)
+        mat = bpy.data.materials.get(label)
+        if mat is None:
+            mat = bpy.data.materials.new(label)
+            mat.diffuse_color = [srgb(c/255) for c in bytes.fromhex(paints[color])] + [1]
+            mat.roughness = 0.24 if color == "glass" else 0.72
+        mesh = bpy.data.meshes.new(label)
+        mesh.from_pydata(vertices, [], faces)
+        mesh.update()
+        mesh.materials.append(mat)
+        obj = bpy.data.objects.new(label, mesh)
+        bpy.context.collection.objects.link(obj)
+
+
+def alphabet(level):
+    # The lettering helper centres visible ink. Restore the font baseline and
+    # side bearings in em units. The player only needs the advance in 1/1000 em.
+    with TTFont(Path("~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf").expanduser()) as font:
+        em = font["head"].unitsPerEm
+        for char in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉ":
+            glyph = font.getBestCmap()[ord(char)]
+            g = font["glyf"][glyph]
+            g.recalcBounds(font["glyf"])
+            height = (g.yMax-g.yMin)/em
+            x, z = (g.xMin+g.xMax)/(2*em), (g.yMin+g.yMax)/(2*em)
+            v, f = parts.ink(char, 1, 3 if not level else 1)
+            advance = round(1000*font["hmtx"][glyph][0]/em)
+            emit(f"letter{ord(char)}-{advance}", [("chalk", [(x+a*height,-c*0.055,z+b*height) for a,b,c in v], f)])
+
+
+def level_file(index, reach):
+    global level
+    level = index
+    bpy.ops.wm.read_factory_settings(use_empty=True)
+    # A unit of wall has its origin at the lower left corner of the front.
+    for color in ["plaster","slate","chalk","iron","green","peach","tile"]:
+        if level==3 and color=="tile":
+            continue
+        m = parts.Mesh(level)
+        m.box("chalk" if color == "tile" else color,0,1,0,1,0,1)
+        emit(color,m.finish())
+    for key in ["baySolo","pair","trio","portal","crownLR","iron","stairR"]:
+        if level == 3:
+            continue
+        emit("landing" if key=="iron" else key, apartments.make(key,house[key],level))
+    for key in ["steel4-2","wood4-2","splay2","stripe3"]:
+        if level < 3:
+            emit(key, parts.make(key,shop[key],level))
+    if level < 2:
+        if not level:
+            emit("gate", parts.make("gate4-2",shop["gate4-2"],level))
+        for key in shop:
+            if key.startswith("stock-") and not key.endswith("1"):
+                emit(key, parts.make(key,shop[key],level))
+        alphabet(level)
+    jpg = subprocess.check_output(["magick", str(root/"tile.basecolor.png"), "-resize","256x256","-strip","jpeg:-"])
+    model = write_glb(out / f"{name}-{level}.glb", list(bpy.context.scene.objects), {f"tile:chalk{level}": (1,jpg)})
+    return dict(model,until_m=reach)
+
+
+lods = [level_file(i,reach) for i,reach in enumerate([35,95,220,2000])]
+path = out / "library.json"
+catalogue = json.loads(path.read_text())
+catalogue["variants"] = [v for v in catalogue["variants"] if v["name"] != name]
+catalogue["variants"].append(dict(name=name,config=dict(family="facade"),lods=lods,collision=[]))
+path.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False)+"\n")
