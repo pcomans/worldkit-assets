@@ -5730,29 +5730,29 @@
         {
           "until_m": 40,
           "file": "cathedral-of-saint-mary-of-the-assumption-0.glb",
-          "bytes": 3422240,
-          "sha256": "655b81a053bc032b1d5155303597727a27e5b72cc9bab0b9cdd6c227a8e266fb",
+          "bytes": 3470824,
+          "sha256": "dec09188a620c1609e5e098c5955cb371ac58dbf0e810b17b0aaca478eb98903",
           "triangles": 79312
         },
         {
           "until_m": 200,
           "file": "cathedral-of-saint-mary-of-the-assumption-1.glb",
-          "bytes": 1864868,
-          "sha256": "5c2dbe08e785c1e8b7662b78d36e13a50cfa094c0e7609318712ff9e82950fb9",
+          "bytes": 1902924,
+          "sha256": "f7970b6731d9a3536b09acd62cf7dbfb9d16861e0adf2dacbfe0bd94e501ee61",
           "triangles": 46040
         },
         {
           "until_m": 700,
           "file": "cathedral-of-saint-mary-of-the-assumption-2.glb",
-          "bytes": 178824,
-          "sha256": "b44db5b3ce32d5a2a986b693ee2060c4364580b2e5d75034bd87149a5c67d42b",
+          "bytes": 190328,
+          "sha256": "06ce7895535e1a609480d876ef1e4c95d910951a2983de902143457c5ac7d48c",
           "triangles": 8002
         },
         {
           "until_m": 20000,
           "file": "cathedral-of-saint-mary-of-the-assumption-3.glb",
-          "bytes": 70776,
-          "sha256": "4afe7f4d14c4fa656fe19bbfd7eeb00a23092533d22f06b2f787fbf37465ca92",
+          "bytes": 72912,
+          "sha256": "615b253cc974017a11845b7ea9f727524bb71b4a5511964b312e2d80efbc42ab",
           "triangles": 2236
         }
       ],
@@ -5765,7 +5765,7 @@
         ],
         [
           37.115,
-          84.6,
+          87.8,
           0.035
         ]
       ]
@@ -9503,8 +9503,8 @@
         {
           "until_m": 40,
           "file": "old-saint-marys-cathedral-0.glb",
-          "bytes": 1522804,
-          "sha256": "09592183edf288d1cdf8354eb59a10f5a696dc610a265f7fa680488c62f56fad",
+          "bytes": 1523068,
+          "sha256": "ed1c09dab1499983da625d8cfd44d084f1e86cd65967639a6f33c34d7ba39f35",
           "triangles": 33767
         },
         {
@@ -9748,29 +9748,29 @@
         {
           "until_m": 40,
           "file": "san-francisco-cable-car-museum-0.glb",
-          "bytes": 1597464,
-          "sha256": "f1f4ef4a501d1ece31c14587bb949deecfe76131c31ea7aed70a2e06d449820b",
+          "bytes": 1599320,
+          "sha256": "6613d863ca3e9e7d02e2add650f5b829501be00b2bb6e89430a64678cfd9d26d",
           "triangles": 32691
         },
         {
           "until_m": 200,
           "file": "san-francisco-cable-car-museum-1.glb",
-          "bytes": 1285192,
-          "sha256": "fb10309b40fc5fec40295f6f67d9af566c1eb40b61be3db091acfd6bc82ebc19",
+          "bytes": 1287008,
+          "sha256": "a0fa139b2abac2a96992f4a54b4f715d0ed7e599523619da2cb38d6448186617",
           "triangles": 25914
         },
         {
           "until_m": 700,
           "file": "san-francisco-cable-car-museum-2.glb",
-          "bytes": 182076,
-          "sha256": "821fb0d5cb0287c96533c93bbddcc6c901e575a283aa87efa58681ccc6bfd52d",
+          "bytes": 182404,
+          "sha256": "5160743ffb7c9934723b83964438e0d39f7327d45c71eac1e39a8326c4c84dc9",
           "triangles": 6282
         },
         {
           "until_m": 20000,
           "file": "san-francisco-cable-car-museum-3.glb",
           "bytes": 73596,
-          "sha256": "bca6c6f4ff40eaa9eadfb2c2f1397800263b0adfbe387400c7c714ebb9624aae",
+          "sha256": "b38f954262b1036980bec2ff8298c12cb36d0a3c2e2c825b2ccb83dd3a546bca",
           "triangles": 1721
         }
       ],
@@ -9797,29 +9797,29 @@
         {
           "until_m": 40,
           "file": "westin-st-francis-0.glb",
-          "bytes": 2847000,
-          "sha256": "74e56399c3660bd344625048911cb3f6360348eb6545268533f48d82f67e3906",
+          "bytes": 2846576,
+          "sha256": "fbf9fd961b7ba7cd0155d01b1dad6149ef9a87657ed09aae2febec4f5cc42050",
           "triangles": 90834
         },
         {
           "until_m": 200,
           "file": "westin-st-francis-1.glb",
-          "bytes": 1571076,
-          "sha256": "4499b3bcb93596b4c113e136e2e9fe50e4a0cf67e0fa91f2652efde0d289d10f",
+          "bytes": 1570996,
+          "sha256": "06361188dd48932b3054143c040d90b46878f3cfc22cccbc204a8990bea07378",
           "triangles": 50628
         },
         {
           "until_m": 700,
           "file": "westin-st-francis-2.glb",
-          "bytes": 161016,
-          "sha256": "bc60affc4467e661c58221c93724edc54feff1fcf91dfe57b6f432316996a11a",
+          "bytes": 161024,
+          "sha256": "dee90fc5cb02efed4c997dcac8ee065a96eb588c31535c9718756ff13cc78d01",
           "triangles": 7238
         },
         {
           "until_m": 20000,
           "file": "westin-st-francis-3.glb",
-          "bytes": 66864,
-          "sha256": "f86d9533222d5acf505f9e8bf5a24f0c11ac7f90a7d9abc1ed4ed52612ae0d8e",
+          "bytes": 66880,
+          "sha256": "8cfcf42dd952ea16f6531b4ff17a8e792d2f2cadd410f154d0a381c15cbccd77",
           "triangles": 2156
         }
       ],
