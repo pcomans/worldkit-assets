@@ -10767,6 +10767,55 @@
           0.259
         ]
       ]
+    },
+    {
+      "name": "555-california-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 55,
+          "file": "555-california-street-0.glb",
+          "bytes": 7120940,
+          "sha256": "d8883a67589e8be431124740a02bbb3f1f881b4d1fcde315753149209ad2460c",
+          "triangles": 105336
+        },
+        {
+          "until_m": 235,
+          "file": "555-california-street-1.glb",
+          "bytes": 2521240,
+          "sha256": "058f713b145c0403cb5cb56ae45870dc061aaa9713232b48780d3966c2b778b2",
+          "triangles": 35912
+        },
+        {
+          "until_m": 850,
+          "file": "555-california-street-2.glb",
+          "bytes": 474360,
+          "sha256": "6d82e2a26618d7dcc7c6096cafa70eca1872ddeb670d94c147256e6682dd79b7",
+          "triangles": 8184
+        },
+        {
+          "until_m": 20000,
+          "file": "555-california-street-3.glb",
+          "bytes": 131440,
+          "sha256": "1bc8aff8a32a7e88cd8a9a5cd255da0ea5210a2c0dafeeeccfe8484626b258c2",
+          "triangles": 2204
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -3.263,
+          0.0,
+          -72.566
+        ],
+        [
+          74.657,
+          249.0,
+          17.701
+        ]
+      ]
     }
   ]
 }
