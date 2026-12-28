@@ -6759,22 +6759,22 @@
         {
           "until_m": 40,
           "file": "hilton-san-francisco-financial-district-0.glb",
-          "bytes": 6848284,
-          "sha256": "fd4eb66eeead72249e55a6237be6ebf642ef72c8a46c6e2683268cabde594406",
+          "bytes": 6852956,
+          "sha256": "a90a1448599e0afe91cc0f5f7e7843215548f6e662c8992d13678340df3587ee",
           "triangles": 217120
         },
         {
           "until_m": 200,
           "file": "hilton-san-francisco-financial-district-1.glb",
-          "bytes": 1691936,
-          "sha256": "abddad98d7d62bdd8925c995ec46bce8725f11d1ffb8e2365467f371fff175b1",
+          "bytes": 1693368,
+          "sha256": "42e154fdfcb3a722cfeb04aae7bc7061cc5befbbc7f96ddab3f561fc1ee2d1f7",
           "triangles": 49256
         },
         {
           "until_m": 700,
           "file": "hilton-san-francisco-financial-district-2.glb",
-          "bytes": 182992,
-          "sha256": "7d0f37a8278743e73f48c0f409ca669e7f4bce67835b47d03b7300f0f12a3d70",
+          "bytes": 184248,
+          "sha256": "12efdee62a679759090ddb94f4eb88a596227a4ec49b2b0d0e74e180b15c58ac",
           "triangles": 7700
         },
         {
