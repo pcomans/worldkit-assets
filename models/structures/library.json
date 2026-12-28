@@ -7837,16 +7837,16 @@
         {
           "until_m": 40,
           "file": "fairmont-san-francisco-0.glb",
-          "bytes": 1917164,
-          "sha256": "62791115b5e4b171e8ac0404f644e80c9a44572e0e42ef8f588f0ac624f6edf3",
-          "triangles": 39073
+          "bytes": 1916044,
+          "sha256": "c44fb13fbdc3507885b6eb0da02da108a343f16327e40f86e14f97762b4a6371",
+          "triangles": 39022
         },
         {
           "until_m": 200,
           "file": "fairmont-san-francisco-1.glb",
-          "bytes": 1555504,
-          "sha256": "e91183fcc41c05d46cc059d4088794f96159b43e79c3fd2a75a3e0fb5c233ed4",
-          "triangles": 31097
+          "bytes": 1553264,
+          "sha256": "e05ffe36a21608a3b6e3aa33e250bcc0b168d9a637aaa06c916e36c09c59d4f2",
+          "triangles": 31026
         },
         {
           "until_m": 700,
@@ -7984,29 +7984,29 @@
         {
           "until_m": 40,
           "file": "the-summit-0.glb",
-          "bytes": 4808696,
-          "sha256": "a9f0bf37991031edc0d71e2a9a5807e45d4a267d63e855dda57b4a6df98135b6",
+          "bytes": 4808568,
+          "sha256": "4169d53f78908c3c43c742bca2623b8ccd7741f4867c11ffc16f9ebf47b991ef",
           "triangles": 197248
         },
         {
           "until_m": 200,
           "file": "the-summit-1.glb",
-          "bytes": 1341184,
-          "sha256": "42dd2e9fdbfb1a4777068f9e6295e0b515ed7988939626c2c46fe79a1344309b",
+          "bytes": 1341072,
+          "sha256": "bc1a227edfb400ef7af6405aed5ed1ce2f6270c64db6e5062815030ff63e02be",
           "triangles": 45610
         },
         {
           "until_m": 700,
           "file": "the-summit-2.glb",
-          "bytes": 187648,
-          "sha256": "bd618359abca2c8d63a53856c8fe59a97002bd4302245a02349b1a21dcefe44d",
+          "bytes": 187568,
+          "sha256": "6e4d625c422a9e36cae906d5a45502f758679d944720e0369b379f2da3b4047f",
           "triangles": 7724
         },
         {
           "until_m": 20000,
           "file": "the-summit-3.glb",
-          "bytes": 77156,
-          "sha256": "f2602e9a57be39ae506c6d4dd257f394c1d9fbe226b042d715b38f9bb3f1c5a4",
+          "bytes": 77076,
+          "sha256": "63fbca81570e88609a04fc3e203c915b84583a3396316eb4b61aa428d77735ab",
           "triangles": 2416
         }
       ],
