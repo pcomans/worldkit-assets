@@ -5730,29 +5730,29 @@
         {
           "until_m": 40,
           "file": "cathedral-of-saint-mary-of-the-assumption-0.glb",
-          "bytes": 3400356,
-          "sha256": "98bba203915ffbd63845c266c78aa9e16b3b2d9290b682151b04ee20cacf5f8c",
+          "bytes": 3422240,
+          "sha256": "655b81a053bc032b1d5155303597727a27e5b72cc9bab0b9cdd6c227a8e266fb",
           "triangles": 79312
         },
         {
           "until_m": 200,
           "file": "cathedral-of-saint-mary-of-the-assumption-1.glb",
-          "bytes": 1846520,
-          "sha256": "5bb3ae0a0970d68667dc5c9f21ed4f71f977653a5b464e324c427cbbb997534a",
+          "bytes": 1864868,
+          "sha256": "5c2dbe08e785c1e8b7662b78d36e13a50cfa094c0e7609318712ff9e82950fb9",
           "triangles": 46040
         },
         {
           "until_m": 700,
           "file": "cathedral-of-saint-mary-of-the-assumption-2.glb",
-          "bytes": 177800,
-          "sha256": "9a8a7ef1c6d6ab9bc433390ad50642689ff93b2bd561c6624229c2c7b23f3767",
+          "bytes": 178824,
+          "sha256": "b44db5b3ce32d5a2a986b693ee2060c4364580b2e5d75034bd87149a5c67d42b",
           "triangles": 8002
         },
         {
           "until_m": 20000,
           "file": "cathedral-of-saint-mary-of-the-assumption-3.glb",
-          "bytes": 69100,
-          "sha256": "0f2134b4cfa6219e2de164f38683af3ed3331ec4c0b9fead89f3b9bcd9242ee1",
+          "bytes": 70776,
+          "sha256": "4afe7f4d14c4fa656fe19bbfd7eeb00a23092533d22f06b2f787fbf37465ca92",
           "triangles": 2236
         }
       ],
@@ -5760,12 +5760,12 @@
       "bounds_m": [
         [
           -93.43,
-          0.0,
+          -0.0,
           -106.635
         ],
         [
           37.115,
-          79.5,
+          84.6,
           0.035
         ]
       ]
@@ -8572,29 +8572,29 @@
         {
           "until_m": 40,
           "file": "the-huntington-hotel-0.glb",
-          "bytes": 3010664,
-          "sha256": "3adc7d04c8290a3f20b335b69589feefbc674bb92104ed57e129287ce8c46562",
+          "bytes": 3005560,
+          "sha256": "7f9c1f06d7591411852bcfd8643f173e0f21ae89e85bdb444f5e703257659b54",
           "triangles": 89512
         },
         {
           "until_m": 200,
           "file": "the-huntington-hotel-1.glb",
-          "bytes": 1772652,
-          "sha256": "60e36463cc5b5a1d1d3fb492b3e5fafa5ee05031b8eaeda124070ddd3e97c190",
+          "bytes": 1772696,
+          "sha256": "d8ade6c2615b44f090615315ee31a76cf0f3e5c5ced3855cae12ad5c58973488",
           "triangles": 51076
         },
         {
           "until_m": 700,
           "file": "the-huntington-hotel-2.glb",
-          "bytes": 194576,
-          "sha256": "7e7243fc2dcec98330d6cc525457efb9cba445be59fab44b2ea3f199c122868b",
+          "bytes": 194680,
+          "sha256": "d40ab24cf2b696c412da85eae01648a61ec79c1c4f6942145db0393b46766caa",
           "triangles": 8010
         },
         {
           "until_m": 20000,
           "file": "the-huntington-hotel-3.glb",
-          "bytes": 64752,
-          "sha256": "9a928966b38305248adb1d42403e131ed0302bb5261b1f42488c31acda10a029",
+          "bytes": 64744,
+          "sha256": "443721afa8d990e00f50ccce45612beb38e017ebbb578b004cb42dea1d1ef5ad",
           "triangles": 2092
         }
       ],
@@ -8607,7 +8607,7 @@
         ],
         [
           43.817,
-          63.919,
+          69.019,
           1.297
         ]
       ]
@@ -9503,29 +9503,29 @@
         {
           "until_m": 40,
           "file": "old-saint-marys-cathedral-0.glb",
-          "bytes": 1526936,
-          "sha256": "0aa8f342b07db19cbf004f4be01df3a83d5ee566fdbe060f496db96f2b23d871",
+          "bytes": 1522804,
+          "sha256": "09592183edf288d1cdf8354eb59a10f5a696dc610a265f7fa680488c62f56fad",
           "triangles": 33767
         },
         {
           "until_m": 200,
           "file": "old-saint-marys-cathedral-1.glb",
-          "bytes": 1210436,
-          "sha256": "d2b0d5988fc6f764cf299d9b48b286d1114b67265fb24a4e6b5132ff05d27ae1",
+          "bytes": 1207184,
+          "sha256": "87e9502b148d17b35b81546b9585c21b2c3f111e47e453e7b599cd7084c8fd16",
           "triangles": 25724
         },
         {
           "until_m": 700,
           "file": "old-saint-marys-cathedral-2.glb",
-          "bytes": 191228,
-          "sha256": "25edb4ebf22f7be5d20edb1a7b5a3e56e8f8cd0a4817a2dd201d18a57d27f02f",
+          "bytes": 189956,
+          "sha256": "1d08123121b9ff322bef919045d9f4d07459d23a3a100184fb9b3b57467347f9",
           "triangles": 6992
         },
         {
           "until_m": 20000,
           "file": "old-saint-marys-cathedral-3.glb",
-          "bytes": 64004,
-          "sha256": "9c5837e0e8d1b58a76ce683ff58702dcb25e17e88adee3d0caa26b263bbab52e",
+          "bytes": 63872,
+          "sha256": "c1f4fd28cd1956b45501297c53a6587d1fe797f1d1ca46a1d7431db283cd243d",
           "triangles": 1666
         }
       ],
@@ -9538,7 +9538,7 @@
         ],
         [
           49.88,
-          30.709,
+          36.959,
           0.312
         ]
       ]
@@ -9748,29 +9748,29 @@
         {
           "until_m": 40,
           "file": "san-francisco-cable-car-museum-0.glb",
-          "bytes": 1579096,
-          "sha256": "6106d15d1cd0a9a38d8d43cd62afd3e19108b4a7e16f9d7b5a8ad532611e9d24",
+          "bytes": 1597464,
+          "sha256": "f1f4ef4a501d1ece31c14587bb949deecfe76131c31ea7aed70a2e06d449820b",
           "triangles": 32691
         },
         {
           "until_m": 200,
           "file": "san-francisco-cable-car-museum-1.glb",
-          "bytes": 1266100,
-          "sha256": "7226f249760337d7d2656bd2d261d9178f5932967c1e957b466b4cc42b48e6fb",
+          "bytes": 1285192,
+          "sha256": "fb10309b40fc5fec40295f6f67d9af566c1eb40b61be3db091acfd6bc82ebc19",
           "triangles": 25914
         },
         {
           "until_m": 700,
           "file": "san-francisco-cable-car-museum-2.glb",
-          "bytes": 176260,
-          "sha256": "8a6d63a0b70c406232b5de859052272ac5e2be89a8236b0eabd267297bb3a6b7",
+          "bytes": 182076,
+          "sha256": "821fb0d5cb0287c96533c93bbddcc6c901e575a283aa87efa58681ccc6bfd52d",
           "triangles": 6282
         },
         {
           "until_m": 20000,
           "file": "san-francisco-cable-car-museum-3.glb",
-          "bytes": 73272,
-          "sha256": "e1f46278efbfc0f80b187533da591348f554295a77c499250ef39bb5d361b66c",
+          "bytes": 73596,
+          "sha256": "bca6c6f4ff40eaa9eadfb2c2f1397800263b0adfbe387400c7c714ebb9624aae",
           "triangles": 1721
         }
       ],
@@ -9797,29 +9797,29 @@
         {
           "until_m": 40,
           "file": "westin-st-francis-0.glb",
-          "bytes": 2723076,
-          "sha256": "fe58ee0df04e087200fa7e8202c801957efc97cb2a7a9accb57bf5d1d4ea3a7d",
-          "triangles": 91346
+          "bytes": 2847000,
+          "sha256": "74e56399c3660bd344625048911cb3f6360348eb6545268533f48d82f67e3906",
+          "triangles": 90834
         },
         {
           "until_m": 200,
           "file": "westin-st-francis-1.glb",
-          "bytes": 1545740,
-          "sha256": "0824acde53edc8b8d585aed58d2d81d2e80cc7f5bd7d0a68f14ff1d65749c528",
+          "bytes": 1571076,
+          "sha256": "4499b3bcb93596b4c113e136e2e9fe50e4a0cf67e0fa91f2652efde0d289d10f",
           "triangles": 50628
         },
         {
           "until_m": 700,
           "file": "westin-st-francis-2.glb",
-          "bytes": 158452,
-          "sha256": "63d1d9590c042324a8670aa269e5c6c342abba71eb226b75cf1989b2a25254e7",
+          "bytes": 161016,
+          "sha256": "bc60affc4467e661c58221c93724edc54feff1fcf91dfe57b6f432316996a11a",
           "triangles": 7238
         },
         {
           "until_m": 20000,
           "file": "westin-st-francis-3.glb",
-          "bytes": 65632,
-          "sha256": "ce176b5bfec5d6fea0f81f4723e2a0905a88b45ddddcb2ced2d2d4786ea0e56b",
+          "bytes": 66864,
+          "sha256": "f86d9533222d5acf505f9e8bf5a24f0c11ac7f90a7d9abc1ed4ed52612ae0d8e",
           "triangles": 2156
         }
       ],
@@ -9827,12 +9827,12 @@
       "bounds_m": [
         [
           -1.382,
-          0.0,
+          -0.0,
           -93.747
         ],
         [
           85.407,
-          121.483,
+          126.783,
           0.119
         ]
       ]
