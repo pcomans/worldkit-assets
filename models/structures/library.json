@@ -11037,29 +11037,29 @@
         {
           "until_m": 55,
           "file": "salesforce-transit-center-0.glb",
-          "bytes": 8320468,
-          "sha256": "988167bb15af97aadec88c244a574156d495b4c61bafd6bb9db320774eb4efb9",
-          "triangles": 227092
+          "bytes": 9340976,
+          "sha256": "04ae8751dcc7105bf97eca60af7347b064b08766e93f0398d31d0d8bf1fef56c",
+          "triangles": 251928
         },
         {
           "until_m": 215,
           "file": "salesforce-transit-center-1.glb",
-          "bytes": 3392216,
-          "sha256": "7c5719035832d519d43e515f5ab845e2c8bed29625ce253ccc649f2725a96e52",
-          "triangles": 92812
+          "bytes": 4279276,
+          "sha256": "c9290f2b0fd3fe0300edf31c51e8284b1bbc16f2049c9823b8951540a1bebcaa",
+          "triangles": 113028
         },
         {
           "until_m": 750,
           "file": "salesforce-transit-center-2.glb",
-          "bytes": 572120,
-          "sha256": "83631d96213101aa5591e3a0ac81810546fcd2254b0bb3865aeeb5f9b42706b0",
-          "triangles": 20124
+          "bytes": 970200,
+          "sha256": "c19ac5d54866d0f0879595cb7a0221298f550c560f31c5292b53d5450b788698",
+          "triangles": 30628
         },
         {
           "until_m": 20000,
           "file": "salesforce-transit-center-3.glb",
-          "bytes": 274968,
-          "sha256": "fe2c2b1d405956ac1034f35baab5ed28ca763881c0dc8a37f18995a238897b7c",
+          "bytes": 274972,
+          "sha256": "bf0c4030fcc1ef786b472f40cb224f88d7fa2b7bab3477178d5bf65da817b255",
           "triangles": 9192
         }
       ],
