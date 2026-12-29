@@ -737,8 +737,8 @@ def register(m):
         m.slab("wine", 0.431, 0.581, 0.98, 0.158, 0.075, 0.002)
 
 
-def pastry_case(m):
-    # Counter-height, curved sneeze guard with two trays. The frame is an
+def chilled_case(m):
+    # Counter-height cabinet with a curved sneeze guard. The frame is an
     # extrusion following the same profile as the glass.
     counter_base(m, 0.78)
     profile = [(0.213, 0.773), (0.213, 1.051), (0.24, 1.157), (0.313, 1.254), (0.45, 1.295), (0.806, 1.295)]
@@ -749,6 +749,10 @@ def pastry_case(m):
     for (a, b), (c, d) in zip(profile, profile[1:]):
         m.quad("glazing", (-0.575, a, b), (0.575, a, b), (0.575, c, d), (-0.575, c, d))
     m.slab("silver", 0, 0.728, 1.283, 1.164, 0.173, 0.027)
+
+
+def pastry_case(m):
+    chilled_case(m)
     for row, z in enumerate((0.812, 1.061)):
         y = 0.512 + row * 0.055
         m.slab("slate", 0, y, z - 0.026, 1.16, 0.404, 0.026)
@@ -806,6 +810,220 @@ def drinks_fridge(m):
     )
 
 
+def window_ledge(m):
+    """Two places at the glass, with a low stretcher for bags and feet."""
+    edge(m, "walnut", 0, 0, 1.676, 0.454, 0.034, [(0.966, 0.014), (0.977, 0), (1.023, 0), (1.032, 0.008)])
+    for x in [-0.689, 0.689]:
+        # Braced cast shoe, bolted down at the back of the ledge.
+        edge(m, "iron", x, -0.106, 0.123, 0.189, 0.024, [(0, 0), (0.024, 0.009)])
+        m.rail("iron", (x, -0.13, 0.023), (x, -0.13, 0.983), 0.031, 6 if m.L else 10)
+        m.slab("iron", x, -0.009, 0.927, 0.058, 0.387, 0.045)
+        m.rail("iron", (x, -0.13, 0.647), (x, 0.148, 0.944), 0.02, 5 if m.L else 8)
+        m.rail("iron", (x, -0.13, 0.276), (x, 0.123, 0.301), 0.021, 6)
+        if not m.L:
+            spun(m, "brass", [(0.039, 0.037), (0.082, 0.037)], 12, x, -0.13)
+            m.slab("slate", x, 0.029, 0.025, 0.04, 0.066, 0.012)
+    m.rail("brass", (-0.729, 0.124, 0.297), (0.729, 0.124, 0.297), 0.021, 6 if m.L else 10)
+
+
+def counter_stool(m):
+    """A pressed seat on four splayed legs with a curved steel foot ring."""
+    spun(m, "walnut", [(0.69, 0.153), (0.719, 0.184), (0.756, 0.184), (0.764, 0.17), (0.757, 0.13)], 24)
+    for i in range(4):
+        a = TAU * (i + 0.5) / 4
+        x, y = cos(a), sin(a)
+        spun(m, "iron", [(0, 0.021), (0.028, 0.022)], 9, 0.249 * x, 0.249 * y)
+        m.rail(
+            "walnut",
+            (x * 0.249, y * 0.249, 0.019),
+            (x * 0.117, y * 0.117, 0.712),
+            0.016,
+            5 if m.L else 8,
+            0.026,
+        )
+    # Rolled band, open at its centre.
+    spun(
+        m,
+        "brass",
+        [(0.249, 0.204), (0.249, 0.216), (0.273, 0.216), (0.273, 0.204), (0.249, 0.204)],
+        24,
+        caps=False,
+    )
+
+
+def cold_cup(m):
+    """A single sealed drink on a customer's ledge."""
+    spun(m, "linen", [(0, 0.033), (0.01, 0.037), (0.152, 0.048)], 16)
+    spun(m, "frost", [(0.151, 0.048), (0.157, 0.052), (0.167, 0.05), (0.17, 0.045)], 16)
+    m.rail("jade", (0, 0, 0.169), (0.016, -0.017, 0.247), 0.006, 6)
+    for i in range(12):
+        x, y = 0.034 * cos(TAU * i / 12), 0.034 * sin(TAU * i / 12)
+        z = 0.015 + 0.009 * (i % 2)
+        spun(m, "soil", [(z - 0.007, 0.005), (z, 0.007), (z + 0.006, 0.004)], 7, x, y)
+
+
+def napkins(m):
+    """Paper napkins under a spring clip, and a crock of wrapped straws."""
+    edge(m, "iron", -0.058, 0, 0.214, 0.154, 0.016, [(0, 0), (0.126, 0), (0.142, 0.011)])
+    edge(m, "silver", -0.058, 0, 0.185, 0.079, 0.024, [(0.142, 0), (0.147, 0.003)])
+    m.slab("linen", -0.039, -0.008, 0.146, 0.122, 0.033, 0.049)
+    spun(m, "stoneware", [(0, 0.051), (0.021, 0.054), (0.126, 0.054), (0.137, 0.06)], 12, 0.122, 0)
+    for i in range(9):
+        a = TAU * i / 9
+        r = 0.038 + i % 2 * 0.023
+        m.rail(
+            "parchment" if i % 3 else "chalk",
+            (0.122 + 0.018 * cos(a), 0.018 * sin(a), 0.129),
+            (0.122 + r * cos(a), r * sin(a), 0.234 + (i % 4) * 0.011),
+            0.009,
+            5,
+        )
+
+
+def ice_cream_case(m):
+    """A dipping cabinet. Flavours stay inside the refrigerated well."""
+    chilled_case(m)
+    m.slab("slate", 0, 0.5, 0.78, 1.155, 0.551, 0.062)
+    for j in range(2):
+        y, z = 0.375 + 0.249 * j, 0.842 + 0.054 * j
+        if j:
+            m.slab("iron", 0, y, z - 0.054, 1.14, 0.243, 0.054)
+        for i in range(5):
+            x = (i - 2) * 0.223
+            edge(m, "silver", x, y, 0.216, 0.231, 0.025, [(z, 0.012), (z + 0.046, 0)])
+            color = ("linen", "oxhide", "chalk", "peach", "lichen", "honey", "walnut")[(i + 3 * j) % 7]
+            edge(
+                m,
+                color,
+                x,
+                y,
+                0.188,
+                0.216,
+                0.049,
+                [(z + 0.043, 0), (z + 0.069 + 0.007 * ((j + i) % 3), 0.028)],
+            )
+            if not m.L:
+                m.slab("parchment", x, y - 0.119, z + 0.017, 0.111, 0.009, 0.047)
+
+
+def cone_stand(m):
+    # Nested cones sit in a round stand above the staff side of the guard.
+    m.slab("walnut", 0, 0, 0, 0.349, 0.127, 0.023)
+    for i in range(3):
+        h = 0.192 - (i % 2) * 0.048
+        x = -0.121 + i * 0.121
+        spun(m, "silver", [(0.023, 0.038), (0.08, 0.043)], 10, x, 0)
+        spun(m, "ochre", [(0.077, 0.034), (h - 0.046, 0.049), (h, 0.051)], 12, x, 0)
+        if not m.L:
+            for r in range(3):
+                z = h - r * 0.018
+                spun(m, "peach", [(z - 0.007, 0.052), (z, 0.052)], 10, x, 0, False)
+
+
+def paper_cups(m, x, y, height, count):
+    """Nested sleeves on the machine, or ready for takeaway on a counter."""
+    top = height + 0.086 + count * 0.014
+    spun(m, "chalk", [(height, 0.034), (height + 0.086, 0.046), (top, 0.047)], 12, x, y)
+    if not m.L:
+        for j in range(count):
+            h = top - 0.014 * j
+            spun(m, "linen", [(h - 0.005, 0.048), (h, 0.048)], 12, x, y, False)
+
+
+def espresso_bar(m):
+    """An enamel two-group machine, steam wand and a burr grinder."""
+    counter_base(m, 0.902)
+    edge(m, "slate", -0.148, 0.506, 0.778, 0.553, 0.06, [(0.902, 0.012), (0.929, 0), (0.98, 0)])
+    edge(m, "silver", -0.145, 0.683, 0.704, 0.206, 0.046, [(0.976, 0), (1.35, 0)])
+    edge(m, "wine", -0.15, 0.526, 0.767, 0.506, 0.074, [(1.221, 0.029), (1.263, 0), (1.413, 0), (1.45, 0.034)])
+    m.slab("silver", -0.151, 0.272, 1.286, 0.627, 0.021, 0.063)
+    for x in (-0.341, -0.047):
+        spun(m, "silver", [(1.153, 0.052), (1.163, 0.082), (1.229, 0.083)], 14, x, 0.411)
+        m.rail("iron", (x, 0.376, 1.17), (x + 0.094, 0.218, 1.165), 0.021, 7)
+        spun(m, "chalk", [(0.98, 0.031), (1.039, 0.053), (1.061, 0.054)], 12, x, 0.406)
+        if not m.L:
+            m.rail("iron", (x, 0.281, 1.316), (x, 0.253, 1.316), 0.044, 12)
+            m.rail("parchment", (x, 0.25, 1.316), (x, 0.247, 1.316), 0.035, 12)
+            m.rail("iron", (x, 0.245, 1.317), (x + 0.018, 0.245, 1.332), 0.003, 5)
+    bend(
+        m,
+        "silver",
+        [(0.137, 0.43, 1.23), (0.16, 0.43, 1.155), (0.221, 0.43, 1.11), (0.221, 0.43, 1.031)],
+        0.009,
+    )
+    for i in range(4):
+        paper_cups(m, -0.41 + i * 0.157, 0.497, 1.45, i % 2 + 1)
+    spun(m, "iron", [(0.902, 0.122), (0.957, 0.133), (1.21, 0.095), (1.308, 0.121)], 16, 0.389, 0.574)
+    spun(m, "bottle", [(1.307, 0.055), (1.385, 0.141), (1.559, 0.15)], 16, 0.389, 0.574)
+    spun(m, "slate", [(1.559, 0.155), (1.58, 0.151)], 16, 0.389, 0.574)
+    m.rail("silver", (0.389, 0.527, 1.265), (0.389, 0.382, 1.192), 0.038, 8, 0.025)
+
+
+def brew_bar(m):
+    """Two insulated urns and a cup sealer with film threaded over the head."""
+    counter_base(m, 0.902)
+    for i, x in enumerate((-0.437, -0.127)):
+        spun(m, "iron", [(0.902, 0.117), (0.94, 0.136), (1.125, 0.106)], 16, x, 0.584)
+        spun(m, ("silver", "frost")[i], [(1.122, 0.13), (1.501, 0.139)], 20, x, 0.584)
+        spun(m, "iron", [(1.49, 0.144), (1.513, 0.143), (1.535, 0.084)], 16, x, 0.584)
+        m.rail("silver", (x, 0.481, 1.159), (x, 0.366, 1.159), 0.019, 7)
+        m.rail("iron", (x, 0.37, 1.122), (x, 0.37, 1.176), 0.02, 6)
+        if not m.L:
+            bend(
+                m,
+                "iron",
+                [
+                    (x - 0.045, 0.59, 1.53),
+                    (x - 0.045, 0.59, 1.579),
+                    (x + 0.045, 0.59, 1.579),
+                    (x + 0.045, 0.59, 1.53),
+                ],
+                0.011,
+            )
+            m.slab("parchment", x, 0.447, 1.28, 0.127, 0.014, 0.068)
+            m.slab("wine", x, 0.375, 1.165, 0.042, 0.02, 0.063)
+    edge(m, "slate", 0.329, 0.546, 0.323, 0.427, 0.029, [(0.902, 0.014), (0.931, 0), (0.982, 0)])
+    edge(m, "jade", 0.329, 0.68, 0.29, 0.159, 0.028, [(0.964, 0), (1.41, 0)])
+    edge(m, "jade", 0.329, 0.548, 0.309, 0.426, 0.043, [(1.224, 0), (1.395, 0), (1.413, 0.017)])
+    m.slab("glass", 0.318, 0.334, 1.269, 0.181, 0.012, 0.072)
+    spun(m, "silver", [(0.979, 0.083), (1.01, 0.081)], 12, 0.33, 0.438)
+    for x, radius in [(0.247, 0.079), (0.443, 0.044)]:
+        m.slab("silver", x, 0.599, 1.411, 0.025, 0.096, 0.132)
+        m.rail("linen", (x, 0.422, 1.518), (x, 0.543, 1.518), radius, 8 if m.L else 16)
+        m.rail("iron", (x, 0.407, 1.518), (x, 0.59, 1.518), 0.023, 7)
+    paper_cups(m, 0.063, 0.343, 0.902, 6)
+
+
+def juice_bar(m):
+    """A pair of lidded blenders. Keep the fruit in a shallow work tray."""
+    counter_base(m, 0.902)
+    for j, x in enumerate([-0.437, -0.149]):
+        edge(m, "slate", x, 0.552, 0.243, 0.306, 0.044, [(0.902, 0), (0.948, 0), (1.067, 0.022)])
+        m.slab("iron", x, 0.404, 0.939, 0.147, 0.037, 0.074)
+        h = 1.409 - 0.055 * j
+        edge(m, "frost", x, 0.548, 0.202, 0.206, 0.05, [(1.066, 0.039), (h, 0)])
+        edge(m, "iron", x, 0.548, 0.216, 0.217, 0.036, [(h, 0), (h + 0.04, 0.005)])
+        spun(m, "slate", [(h + 0.04, 0.051), (h + 0.067, 0.041)], 10, x, 0.548)
+        bend(
+            m,
+            "silver",
+            [
+                (x + 0.09, 0.546, h - 0.028),
+                (x + 0.141, 0.546, h - 0.058),
+                (x + 0.128, 0.546, 1.158),
+                (x + 0.072, 0.546, 1.143),
+            ],
+            0.017,
+        )
+    edge(m, "stoneware", 0.315, 0.491, 0.449, 0.289, 0.057, [(0.902, 0.037), (0.963, 0)])
+    for i in range(7 if not m.L else 4):
+        x = 0.153 + 0.104 * (i % 4) + 0.042 * (i // 4)
+        y = 0.44 + 0.098 * (i // 4)
+        spun(m, ("sage", "honey", "ochre")[i % 3], [(0.956, 0.029), (0.997, 0.052), (1.044, 0.027)], 10, x, y)
+    paper_cups(m, 0.405, 0.716, 0.902, 8)
+    paper_cups(m, 0.27, 0.716, 0.902, 4)
+
+
 def models(level):
     objects = {
         "roomHost": host,
@@ -820,6 +1038,13 @@ def models(level):
         "roomRack": rack,
         "roomHandoff": handoff,
         "roomCase": pastry_case,
+        "roomDip": ice_cream_case,
+        "roomCones": cone_stand,
+        "roomLedge": window_ledge,
+        "roomPerch": counter_stool,
+        "roomInfuser": brew_bar,
+        "roomEspresso": espresso_bar,
+        "stock-juice": juice_bar,
         "roomCooler": drinks_fridge,
         "stock-orders": register,
         "roomPendant": pendant,
@@ -830,6 +1055,8 @@ def models(level):
     }
     if level == 0:
         objects.update(
+            roomStraws=napkins,
+            roomColdCup=cold_cup,
             roomCaddy=caddy,
             roomTumbler=tumbler,
             roomBottle=bottle,
@@ -842,9 +1069,9 @@ def models(level):
         m = parts.Mesh(level)
         draw(m)
         # Only stock inserts use the shop window as their datum. The loose
-        # case and fridge pivot on their own footprints, flush with the register.
-        if name in ("roomCase", "roomCooler"):
-            center = 0.506 if name == "roomCase" else 0.407
+        # counters pivot on their own footprints, flush with the register.
+        if name in ("roomCase", "roomCooler", "roomInfuser", "roomDip", "roomEspresso"):
+            center = 0.407 if name == "roomCooler" else 0.506
             for vertices, _ in m.groups.values():
                 vertices[:] = [(x, y - center, z) for x, y, z in vertices]
         yield name, m.finish()

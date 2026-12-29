@@ -103,9 +103,16 @@ shelf are loose pieces, each centred on its own footprint. This lets the
 player put a till beside a deli case or a drinks cooler, or leave an aisle
 for orders without setting tables. The mat belongs just inside the door.
 
+The espresso machine, tea brewer and cup sealer stand on the work side
+of a café counter. The juice blender uses the same window datum as the
+register. The dipping cases join end to end at a pitch of 1.203 m. A
+separate cone stand sits on one case at 1.31 m. The window ledge has a
+1.032 m top. Keep the stools separate so they can turn towards the street.
+
 Only the closest level has table service, water tumblers, a condiment
-caddy, coffee cups, wine bottles, flowers and small paper notices. The
-notices have no invented hours, prices or business marks. The two farthest
+caddy, coffee cups, cold drinks, straws, wine bottles, flowers and small
+paper notices. The notices have no invented hours, prices or business
+marks. The two farthest
 levels show the facade alone. A private venue has double doors, screening and a
 programme case or paper bills. No performance equipment sits in the window.
 
@@ -142,6 +149,14 @@ with TTFont("wqy-zenhei.ttc", fontNumber=0, recalcTimestamp=False) as font:
 For Bengali, cache [Noto Sans Bengali Regular 2.002](https://github.com/notofonts/noto-fonts/blob/main/hinted/ttf/NotoSansBengali/NotoSansBengali-Regular.ttf)
 as `NotoSansBengali-Regular.ttf` in the same folder. Its SHA-256 is
 `6300c5370cd688b0641343de4c786de6d412bb6c578d129dae75e93a0322dcab`.
+
+The last face is `DroidSansFallbackFull.ttf` from the Android Droid
+fallback fonts (Debian package `fonts-droid-fallback`, SHA-256
+`acb6440a713d880a13a21b468ba7cd43f5a2b2934972e51be791c880730777b8`).
+Cache it beside the other faces for half-width Japanese punctuation.
+The close exports use the harness writer’s 16-bit fractional grid for
+surface normals and texture coordinates. All glyph positions, advances
+and triangle order retain their modelling precision.
 
 To extend the shared alphabet, pipe one or more map extracts through
 [sign-characters.mjs](sign-characters.mjs) before running the exporter.

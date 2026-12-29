@@ -176,6 +176,15 @@ test("lamps and shelf lights retain warm emission in the two display levels", ()
 test("potted plants and furniture are independently placeable, with contact datums in metres", () => {
   const objects = {
     "stock-orders": [1.19, 1.42, 0.95],
+    roomLedge: [0.98, 1.10, 0.87],
+    roomPerch: [0.70, 0.92, 0.32],
+    roomDip: [1.24, 1.32, 0.73],
+    roomCones: [0.18, 0.28, 0.19],
+    roomInfuser: [1.41, 1.76, 0.72],
+    roomEspresso: [1.38, 1.76, 0.72],
+    "stock-juice": [1.38, 1.76, 0.98],
+    roomStraws: [0.17, 0.33, 0.24],
+    roomColdCup: [0.19, 0.31, 0.11],
     roomCase: [1.2, 1.46, 0.76],
     roomCooler: [1.8, 2.02, 0.78],
     roomHandoff: [1.23, 1.56, 0.77],
@@ -206,7 +215,7 @@ test("potted plants and furniture are independently placeable, with contact datu
     const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
     for (const [key, [low, high, radius]] of Object.entries(objects)) {
       const parts = doc.meshes[0].primitives.filter((p) => doc.materials[p.material].name.startsWith(key + ":"));
-      const limit = ["roomService", "roomCup", "roomPosy", "roomBottle", "roomCaddy", "roomTumbler", "roomNotice"].includes(key) ? 1 : 2;
+      const limit = ["roomStraws", "roomColdCup", "roomService", "roomCup", "roomPosy", "roomBottle", "roomCaddy", "roomTumbler", "roomNotice"].includes(key) ? 1 : 2;
       assert.equal(parts.length > 0, level < limit, key + " L" + level);
       if (!parts.length) continue;
       const points = parts.map((p) => doc.accessors[p.attributes.POSITION]);
