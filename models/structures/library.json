@@ -12682,6 +12682,153 @@
           0.41
         ]
       ]
+    },
+    {
+      "name": "golden-gateway-4",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 42,
+          "file": "golden-gateway-4-0.glb",
+          "bytes": 1307696,
+          "sha256": "fe9c4f07e8524bb16023e63aaca793722bde1dd8b9436453501b8a3e0e6f538a",
+          "triangles": 52028
+        },
+        {
+          "until_m": 155,
+          "file": "golden-gateway-4-1.glb",
+          "bytes": 816896,
+          "sha256": "a08d5d5024379df00892d6ffcc7ae39fc088bee803b7c81a50a1bf32ef99bea9",
+          "triangles": 30432
+        },
+        {
+          "until_m": 500,
+          "file": "golden-gateway-4-2.glb",
+          "bytes": 140096,
+          "sha256": "c147fcd43f23ef0a4fc1787021bcdf9d4bedb4f4428f09fae091c0ba91470406",
+          "triangles": 5976
+        },
+        {
+          "until_m": 20000,
+          "file": "golden-gateway-4-3.glb",
+          "bytes": 22688,
+          "sha256": "4fa88256a582ec5f235d51841cf4f8f4392b2e4bc9a610d08cd54d480f98ec49",
+          "triangles": 1000
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.898,
+          0.0,
+          -84.176
+        ],
+        [
+          84.256,
+          19.886,
+          1.426
+        ]
+      ]
+    },
+    {
+      "name": "golden-gateway-6",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 42,
+          "file": "golden-gateway-6-0.glb",
+          "bytes": 1301956,
+          "sha256": "3c5dc87a48cccef5dd49849412f475c14855ddf8071dd727292bae054a4989d6",
+          "triangles": 51956
+        },
+        {
+          "until_m": 155,
+          "file": "golden-gateway-6-1.glb",
+          "bytes": 798212,
+          "sha256": "bb8635ea052b92235c46aafe7f2a3c176cf6db19d7077b88021ef0980e72fb5b",
+          "triangles": 29792
+        },
+        {
+          "until_m": 500,
+          "file": "golden-gateway-6-2.glb",
+          "bytes": 114760,
+          "sha256": "195dcc77746ec64261c93ad2963feeea6576f7689e527e40bd6a8bccb7419b42",
+          "triangles": 4736
+        },
+        {
+          "until_m": 20000,
+          "file": "golden-gateway-6-3.glb",
+          "bytes": 19912,
+          "sha256": "b8b58e141b7e3d42383e9b0764da9f2a4b97dadcf1f48427ef4bdad98a7288bd",
+          "triangles": 860
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.048,
+          0.0,
+          -83.588
+        ],
+        [
+          84.17,
+          19.94,
+          0.646
+        ]
+      ]
+    },
+    {
+      "name": "golden-gateway-5",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 42,
+          "file": "golden-gateway-5-0.glb",
+          "bytes": 1317252,
+          "sha256": "fbdd49f38938e5f30b46d47bcdf511f1b81532c7037aab601188a270a7cd18f3",
+          "triangles": 53140
+        },
+        {
+          "until_m": 155,
+          "file": "golden-gateway-5-1.glb",
+          "bytes": 789420,
+          "sha256": "aeae10077edf00040f504214914fa28aa49f7d2106c9de3357b8a8f7ed7c0a99",
+          "triangles": 29924
+        },
+        {
+          "until_m": 500,
+          "file": "golden-gateway-5-2.glb",
+          "bytes": 107900,
+          "sha256": "99223bcb41ed1c82a1168ed39bc53dcd92a7dfca86e5d7500990d4bb1e3e3dcc",
+          "triangles": 4456
+        },
+        {
+          "until_m": 20000,
+          "file": "golden-gateway-5-3.glb",
+          "bytes": 17704,
+          "sha256": "efa6fbcb2f148038d375726a1f13c1b29fbcc33f27d5a9de833bdd3fd5ba7c09",
+          "triangles": 748
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.923,
+          0.0,
+          -85.256
+        ],
+        [
+          83.748,
+          19.94,
+          0.977
+        ]
+      ]
     }
   ]
 }
