@@ -11429,16 +11429,16 @@
       "lods": [
         {
           "file": "street-front-0.glb",
-          "bytes": 9631976,
-          "sha256": "8c4be3f17e7dd94f5779e0cd1deadcd4bb337ae6deeb40cb41d464d5541a4c16",
-          "triangles": 273511,
+          "bytes": 9971132,
+          "sha256": "67d0af5705bc51649496f91df595f3d82870c5a37a04e0708f6c290729eeede3",
+          "triangles": 284812,
           "until_m": 35
         },
         {
           "file": "street-front-1.glb",
-          "bytes": 3893368,
-          "sha256": "5220da930233054dbfcc6bfd082832b4f0c0e32eb69d5d54bb33a2d6512e1a2a",
-          "triangles": 113472,
+          "bytes": 4232476,
+          "sha256": "d204b8decdc0e7c2de7f2b59e85b24add6d61ba0109d2f1aef6a96cfb382c7cd",
+          "triangles": 124773,
           "until_m": 95
         },
         {

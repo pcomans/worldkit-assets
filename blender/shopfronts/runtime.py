@@ -3,11 +3,13 @@
 import json, sys
 from functools import cache
 from io import BytesIO
+from tempfile import TemporaryDirectory
 from PIL import Image, ImageOps, ImageStat
 from pathlib import Path
 import bpy
 import numpy as np
 from fontTools.ttLib import TTFont
+from sign_shape import compound_face
 import apartments, parts, elevation, merchandise, interiors
 
 root = Path(__file__).resolve().parent
@@ -254,7 +256,7 @@ def emit(key, groups, level):
         batched = (
             color not in independent
             and (level in (1, 2) or (close and len(finishes[finish_group(key, color)]) > 1))
-            and not key.startswith("letter")
+            and not key.startswith(("letter", "cluster-"))
             and key not in paints
             and key not in ("tile", "roofL", "roofR")
         )
@@ -262,7 +264,7 @@ def emit(key, groups, level):
         # for frames, masonry details and the insides of the rooms.
         tint = "d7d4cd" if key == "plaster" else paints[color]
         paint = [srgb(c / 255) for c in bytes.fromhex(tint)]
-        if level < 2 and not key.startswith("letter"):
+        if level < 2 and not key.startswith(("letter", "cluster-")):
             paint = [1.0] * 3 if key == "tile" else [min(1.0, v / srgb(224 / 255)) for v in paint]
         elif key == "tile":
             paint = [srgb(c / 255) for c in (49, 94, 104)]
@@ -282,7 +284,7 @@ def emit(key, groups, level):
             if color == "glow":
                 mat["emissiveFactor"] = [0.92, 0.55, 0.19]
             mat.roughness = 0.24 if not batched and color in ("glass", "glazing") else 0.72
-            if level < 2 and not key.startswith("letter"):
+            if level < 2 and not key.startswith(("letter", "cluster-")):
                 name = "paint" if batched and not close else surface(key, color)
                 textures[label] = swatch(name, level, key.startswith("board"))
                 mat.metallic = (0.72 if color == "brass" else 0.32) if name == "zinc" else 0.0
@@ -310,21 +312,24 @@ FONT_DIR = Path("~/.worldkit-cache/fonts").expanduser()
 
 @cache
 def extra_letters():
-    # The authoring input is an unordered vocabulary of individual characters.
-    # It contains neither phrases nor business identifiers.
-    codes = json.loads((root / "sign-characters.json").read_text())
+    # The authoring input contains individual graphemes, never names.
+    sequences = json.loads((root / "sign-characters.json").read_text())
+    if not all(isinstance(row, list) and row for row in sequences):
+        raise ValueError("sign-characters.json expects one code point array per grapheme")
+    codes = list(map(tuple, sequences))
     if codes != sorted(set(codes)):
-        raise ValueError("expected unique sorted character codes")
-    missing = set(codes) - set(map(ord, CORE))
+        raise ValueError("expected unique sorted character sequences")
+    missing = set(codes) - {(ord(c),) for c in CORE}
     assignments = {}
-    for filename in [*FONTS.values(), "WenQuanYiZenHei.ttf"]:
+    for filename in [*FONTS.values(), "WenQuanYiZenHei.ttf", "NotoSansBengali-Regular.ttf"]:
         with TTFont(FONT_DIR / filename, lazy=True) as font:
-            supported = missing.intersection(font.getBestCmap())
+            cmap = font.getBestCmap()
+            supported = sorted(seq for seq in missing if all(n in cmap for n in seq))
             if supported:
-                assignments[filename] = "".join(map(chr, sorted(supported)))
+                assignments[filename] = ["".join(map(chr, seq)) for seq in supported]
                 missing.difference_update(supported)
     if missing:
-        raise ValueError(f"no sign font for character codes {sorted(missing)}")
+        raise ValueError(f"no sign font for character sequences {sorted(missing)}")
     return assignments
 
 
@@ -336,7 +341,7 @@ def printed(char, filename):
     return vertices, [f for f in faces if all(vertices[i][2] > 0.99 for i in f)]
 
 
-def alphabet(level, face, filename, chars=CORE):
+def alphabet(level, face, filename, chars=CORE, joined=None):
     # The lettering helper centres visible ink. Restore the font baseline and
     # side bearings in em units. The player only needs the advance in 1/1000 em.
     with TTFont(FONT_DIR / filename) as font:
@@ -360,8 +365,9 @@ def alphabet(level, face, filename, chars=CORE):
             # The same four solid paints serve all glyphs. Sampling them here
             # keeps the palette in the file without another copy of the text.
             ink = ("chalk", "iron", "wine", "honey")[ord(char) % 4]
+            key = "cluster-" + ".".join(str(ord(c)) for c in joined) if joined else f"letter{face}-{ord(char)}"
             emit(
-                f"letter{face}-{ord(char)}-{advance}",
+                f"{key}-{advance}",
                 [(ink, [(x + a * height, -c * 0.055, z + b * height) for a, b, c in v], f)],
                 level,
             )
@@ -482,8 +488,12 @@ def level_file(level, reach):
             emit(key, groups, level)
         for face, filename in FONTS.items():
             alphabet(level, face, filename)
-        for filename, chars in extra_letters().items():
-            alphabet(level, "shared", filename, chars)
+        for filename, glyphs in extra_letters().items():
+            alphabet(level, "shared", filename, [s for s in glyphs if len(s) == 1])
+            for s in glyphs:
+                if len(s) > 1:
+                    font = compound_face(FONT_DIR / filename, s, Path(temp))
+                    alphabet(level, "shared", font, s[0], joined=s)
     for obj in pending:
         bpy.context.collection.objects.link(obj)
     pending.clear()
@@ -491,7 +501,8 @@ def level_file(level, reach):
     return dict(model, until_m=reach)
 
 
-lods = [level_file(i, reach) for i, reach in enumerate([35, 95, 220, 2000])]
+with TemporaryDirectory() as temp:
+    lods = [level_file(i, reach) for i, reach in enumerate([35, 95, 220, 2000])]
 path = out / "library.json"
 catalogue = json.loads(path.read_text())
 catalogue["variants"] = [v for v in catalogue["variants"] if v["name"] != name]

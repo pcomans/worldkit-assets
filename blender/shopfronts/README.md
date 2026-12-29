@@ -106,7 +106,7 @@ material through linear vertex colours. Display glass, lights, canvas
 and lettering keep independent materials. The distant street window
 bank replaces individual displays beyond 95 m.
 
-Run `python runtime.py "$WORLDKIT"` from this folder with the same environment plus Pillow and the harness with the packed structure writer. The command regenerates four shared GLBs under `models/structures` and registers one `street-front` variant in the catalogue. The example downloads remain stand-alone Blender studies.
+Run `python runtime.py "$WORLDKIT"` from this folder with the same environment plus Pillow, uharfbuzz 0.57.0 and the harness with the packed structure writer. The command regenerates four shared GLBs under `models/structures` and registers one `street-front` variant in the catalogue. The example downloads remain stand-alone Blender studies.
 
 This layout supports multiple entrances and display windows around an irregular footprint. The two unit right triangles in `elevation.py` cover a mapped roof triangle when scaled about the foot of its altitude. This keeps roof holes open. Window wells and doors use their own street elevations. `merchandise.py` supplies the product and fitting inserts that supplement the original shop catalogue. A display name describes a reusable group of objects. The map and game decide which groups to put behind each pane. No business name or logo is part of these inserts.
 
@@ -130,7 +130,27 @@ with TTFont("wqy-zenhei.ttc", fontNumber=0, recalcTimestamp=False) as font:
     font.save(Path.home()/".worldkit-cache/fonts/WenQuanYiZenHei.ttf")
 ```
 
-To extend the shared alphabet, pipe map extracts through [sign-characters.mjs](sign-characters.mjs) before running the exporter. Review the result and the per-file size check before committing. The output is a sorted union of Unicode numbers with the current inventory. No names, coordinates or feature identifiers are saved. The exporter stops on an unsupported glyph.
+For Bengali, cache [Noto Sans Bengali Regular 2.002](https://github.com/notofonts/noto-fonts/blob/main/hinted/ttf/NotoSansBengali/NotoSansBengali-Regular.ttf)
+as `NotoSansBengali-Regular.ttf` in the same folder. Its SHA-256 is
+`6300c5370cd688b0641343de4c786de6d412bb6c578d129dae75e93a0322dcab`.
+
+To extend the shared alphabet, pipe one or more map extracts through
+[sign-characters.mjs](sign-characters.mjs) before running the exporter.
+The file stores a sorted array of Unicode code point arrays, one per
+extended grapheme cluster. Every addition preserves the existing inventory.
+The collector normalizes the display text to NFC and leaves the mapped
+name unchanged. Spaces and directional controls require no outlines.
+No names, coordinates or feature identifiers enter the alphabet.
+
+HarfBuzz positions the components of each joined grapheme in one font.
+[sign_shape.py](sign_shape.py) puts the resulting outline in a temporary
+font for the same Blender lettering helper. A `cluster-` piece has one
+advance and a dotted sequence of scalar values. Each occurrence on any
+sign reuses that piece. No fonts are shipped. The exporter stops on a
+missing shape or an oversize model. A player that understands these pieces
+is required before publishing a world that uses them in names. Joining
+and direction changes *between* graphemes, such as cursive Arabic runs,
+are outside this implementation.
 
 ```sh
 osmium export --geometry-types point,polygon -f geojsonseq "$OSM" | node sign-characters.mjs "$WORLDKIT" > "$OUTPUT/codes.json"

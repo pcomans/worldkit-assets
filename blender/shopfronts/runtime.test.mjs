@@ -50,7 +50,7 @@ test("near surfaces share PBR images and drop detail at distance", () => {
     assert.equal(seen.size, images.length);
     for (const p of doc.meshes[0].primitives) {
       const m = doc.materials[p.material];
-      if (m.name.startsWith("letter")) continue;
+      if (/^(letter|cluster-)/u.test(m.name)) continue;
       const paint = m.pbrMetallicRoughness;
       assert.ok(paint.baseColorTexture && Number.isInteger(p.attributes.TEXCOORD_0), m.name);
       assert.equal(!!m.normalTexture, level === 0, m.name);
@@ -326,21 +326,47 @@ test("specialty inserts fit a single shelf bay behind the glass", () => {
   }
 });
 
-test("the same supplemental glyphs are shared across typefaces at both sign levels", () => {
-  const symbols = JSON.parse(readFileSync(new URL("./sign-characters.json", import.meta.url)));
-  assert.deepEqual(
-    symbols,
-    [...new Set(symbols)].sort((a, b) => a - b),
-  );
-  for (const c of "小店ñ") assert.ok(symbols.includes(c.codePointAt(0)));
+test("shared lettering keeps the printed shape of a joined syllable at both sign levels", () => {
+  const syllable = "স্তু";
+  const sequence = [...syllable].map(c => c.codePointAt(0)).join(".");
   for (const level of [0, 1]) {
     const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
     const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
-    const glyphs = doc.materials.filter((m) => m.name.startsWith("letter")).map((m) => m.name.split("-"));
+    const ids = doc.materials.flatMap((m, i) => m.name.startsWith("cluster-" + sequence + "-") ? [i] : []);
+    assert.equal(ids.length, 1, "one reusable mesh for " + syllable);
+    const part = doc.meshes[0].primitives[ids[0]];
+    assert.ok(doc.accessors[part.indices].count > 30);
+  }
+});
+
+test("the same supplemental glyphs are shared across typefaces at both sign levels", () => {
+  const symbols = JSON.parse(readFileSync(new URL("./sign-characters.json", import.meta.url)));
+  const segmenter = new Intl.Segmenter("und", { granularity: "grapheme" });
+  const alphabet = new Set();
+  for (const seq of symbols) {
+    const glyph = String.fromCodePoint(...seq);
+    assert.equal(glyph.normalize("NFC"), glyph);
+    assert.equal([...segmenter.segment(glyph)].length, 1, glyph);
+    assert.ok(!alphabet.has(glyph), "duplicate " + glyph);
+    alphabet.add(glyph);
+  }
+  for (const c of ["小", "店", "ñ", "স্তু"]) assert.ok(alphabet.has(c), c);
+  for (const level of [0, 1]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
     const counts = new Map();
-    for (const [face, n] of glyphs) counts.set(+n, (counts.get(+n) ?? 0) + 1);
-    for (const n of symbols) assert.ok([1, 3].includes(counts.get(n)), String.fromCodePoint(n));
-    assert.equal(counts.get("店".codePointAt(0)), 1);
+    for (const m of doc.materials) {
+      if (!/^(letter|cluster-)/u.test(m.name)) continue;
+      const [face, code, width] = m.name.split(":")[0].split("-");
+      const seq = code.split(".").map(Number);
+      assert.equal(face === "cluster", seq.length > 1);
+      assert.ok(+width > 0);
+      const glyph = String.fromCodePoint(...seq);
+      counts.set(glyph, (counts.get(glyph) ?? 0) + 1);
+    }
+    for (const glyph of alphabet) assert.ok([1, 3].includes(counts.get(glyph)), glyph);
+    assert.equal(counts.get("店"), 1);
+    assert.equal(counts.get("স্তু"), 1);
   }
 });
 
