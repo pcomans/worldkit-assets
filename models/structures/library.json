@@ -11086,29 +11086,29 @@
         {
           "until_m": 55,
           "file": "181-fremont-0.glb",
-          "bytes": 1159100,
-          "sha256": "db087f48abf9e620dd5db27d48ec5b8bce0e7f4be7f4997bf3158a39bddf9e17",
-          "triangles": 35936
+          "bytes": 1175948,
+          "sha256": "cb984f6cd1a6e73820019636d0af7799f79bf4b09135111567fb8f393c164d1d",
+          "triangles": 36656
         },
         {
           "until_m": 215,
           "file": "181-fremont-1.glb",
-          "bytes": 780440,
-          "sha256": "abcea2b73e43587f1bf51ea31c976f60166a66c5a134c93d32abc58d410a673b",
-          "triangles": 22308
+          "bytes": 787780,
+          "sha256": "abfc523a93cb4ae66c299643f7593203efa7b03d200ee5877a3df84bcef22b6e",
+          "triangles": 22668
         },
         {
           "until_m": 750,
           "file": "181-fremont-2.glb",
-          "bytes": 180380,
-          "sha256": "dd3c10699af86b23fb090b05032c525203a1694ac993857e433aaea1b2139d04",
+          "bytes": 177824,
+          "sha256": "0418470e55cf759ce5649f2c41cf24c62d2168128e041f9bc35a5a7267b98da2",
           "triangles": 6716
         },
         {
           "until_m": 20000,
           "file": "181-fremont-3.glb",
-          "bytes": 71060,
-          "sha256": "bbf83963e53c2d474f1d18cfe33e4299b1b7df2d71162621e1e405dee1121666",
+          "bytes": 69788,
+          "sha256": "d92cfaccb4113556df1742a3a55df04c2f36cfd335297b98293c7c9d2d2edf79",
           "triangles": 2348
         }
       ],
@@ -11116,12 +11116,12 @@
       "bounds_m": [
         [
           0.071,
-          0.003,
+          0.002,
           -40.579
         ],
         [
           35.914,
-          244.397,
+          244.398,
           0.019
         ]
       ]
@@ -11184,30 +11184,30 @@
         {
           "until_m": 55,
           "file": "park-tower-at-transbay-0.glb",
-          "bytes": 1326768,
-          "sha256": "2110742064ca3678e500e3284eb4ebade5527f5ef99c7a115d44f924108e0927",
-          "triangles": 47608
+          "bytes": 1443240,
+          "sha256": "121baa16a6fae9dae9794a448354fe7ff2bb9ae3388e135106d6ea3fc7a8f40f",
+          "triangles": 52316
         },
         {
           "until_m": 215,
           "file": "park-tower-at-transbay-1.glb",
-          "bytes": 950544,
-          "sha256": "38f089c5fbc20639ed9d7885cf243d40c078bb574c97d2e2ee625ef2e9ab85ec",
-          "triangles": 31480
+          "bytes": 966344,
+          "sha256": "1cacf7099f7ec35705b16e0258b3ba3d22506e358cad67d65f95cc53695f0fcb",
+          "triangles": 31612
         },
         {
           "until_m": 750,
           "file": "park-tower-at-transbay-2.glb",
-          "bytes": 193764,
-          "sha256": "76e453cf71b9e4f73b7f114db5e4bad6ea97e48e68282d84b82dc88a2b17f7c1",
-          "triangles": 9004
+          "bytes": 199060,
+          "sha256": "e940d0f306983182243e5be0c5bb095808b4065748295c91536fb2905a455af7",
+          "triangles": 9136
         },
         {
           "until_m": 20000,
           "file": "park-tower-at-transbay-3.glb",
-          "bytes": 53288,
-          "sha256": "09483ec65b44789922a2eb8449a31802c554be8fb753f1413af8e356d132f0ac",
-          "triangles": 2104
+          "bytes": 59688,
+          "sha256": "6268756ee7eab19a30665767e80f8cac52e437ba56891ee19a872f387f8dc7c3",
+          "triangles": 2236
         }
       ],
       "collision": [],
@@ -11218,9 +11218,9 @@
           -55.802
         ],
         [
-          54.676,
+          54.675,
           181.826,
-          -0.174
+          -0.06
         ]
       ]
     }
