@@ -44,7 +44,7 @@ Original Blender family designs by the WorldKit project, adapted from its apartm
 
 Run `python runtime.py "$WORLDKIT"` from this folder with the same environment plus Pillow and the harness with the packed structure writer. The command regenerates four shared GLBs under `models/structures` and registers one `street-front` variant in the catalogue. The example downloads remain stand-alone Blender studies.
 
-Layout 2 supports multiple entrances and display windows around an irregular footprint. The two unit right triangles in `elevation.py` cover a mapped roof triangle when scaled about the foot of its altitude. This keeps roof holes open. Window wells and doors use their own street elevations. `merchandise.py` supplies the product and fitting inserts that supplement the original shop catalogue. A display name describes a reusable group of objects. The map and game decide which groups to put behind each pane. No business name or logo is part of these inserts.
+Layout 3 supports multiple entrances and display windows around an irregular footprint. The two unit right triangles in `elevation.py` cover a mapped roof triangle when scaled about the foot of its altitude. This keeps roof holes open. Window wells and doors use their own street elevations. `merchandise.py` supplies the product and fitting inserts that supplement the original shop catalogue. A display name describes a reusable group of objects. The map and game decide which groups to put behind each pane. No business name or logo is part of these inserts.
 
 The player selects one library by camera distance to the lot. From near to far the limits are 35, 95, 220 and 2000 metres. Each component can span multiple material slots. The material name has the form `component:paintL` where the digit L identifies the original authored level. Each repeated part uses the same mesh and material handles. The front faces Blender -Y. Unit walls start at their lower left street corner and extend inward along +Y. The storefront inserts and apartment windows are centred at their sill.
 
@@ -55,7 +55,27 @@ The two closest levels use the shared Blender lettering helper. Alongside Open S
 | [Arvo-Bold.ttf](https://github.com/google/fonts/blob/main/ofl/arvo/Arvo-Bold.ttf) | `6239b2edee762db0ab99343137c9ba15ae81fc843da2e76a0a395781748cc21f` |
 | [Anton-Regular.ttf](https://github.com/google/fonts/blob/main/ofl/anton/Anton-Regular.ttf) | `a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab` |
 
-The player chooses Open Sans (`sans`), Arvo (`slab`) or Anton (`narrow`) from the high byte of the building seed modulo three. Both levels share that choice. Each key, such as `lettersans-65-690`, gives the face, Unicode scalar and advance in thousandths of an em. Names come from the map. No brand art, photographs or per-address textures are packed. The ceramic base uses the generated tile described in `tile.json`.
+The player chooses Open Sans (`sans`), Arvo (`slab`) or Anton (`narrow`) from the high byte of each tenant seed modulo three. Both levels share that choice. Each key, such as `lettersans-65-690`, gives the face, Unicode scalar and advance in thousandths of an em. Names come from the map. No brand art, photographs or per-address textures are packed. The ceramic base uses the generated tile described in `tile.json`.
+
+The two sign levels also carry a shared set of individual characters outside these three alphabets. They use the first typeface covering each character, then WenQuanYi Zen Hei for additional scripts. The source is face 0 of the WenQuanYi Zen Hei collection (SHA-256 `79c18ebe7b811951e8311bad7103ebeae8c337ed9988ea69e8a78a66cfe029b9`). Save the following font in the same cache as the other faces. Its SHA-256 is `1bbcaef30e66219dbbe2d8e361a60825fa9a0f017777167d3333a8e946a0d4b0`.
+
+```py
+from fontTools.ttLib import TTFont
+from pathlib import Path
+with TTFont("wqy-zenhei.ttc", fontNumber=0, recalcTimestamp=False) as font:
+    font.save(Path.home()/".worldkit-cache/fonts/WenQuanYiZenHei.ttf")
+```
+
+To extend the shared alphabet, pipe map extracts through [sign-characters.mjs](sign-characters.mjs) before running the exporter. Review the result and the per-file size check before committing. The output is a sorted union of Unicode numbers with the current inventory. No names, coordinates or feature identifiers are saved. The exporter stops on an unsupported glyph.
+
+```sh
+osmium export --geometry-types point,polygon -f geojsonseq "$OSM" | node sign-characters.mjs "$WORLDKIT" > "$OUTPUT/codes.json"
+cp "$OUTPUT/codes.json" sign-characters.json
+python runtime.py "$WORLDKIT"
+node --test runtime.test.mjs family.test.mjs levels.test.mjs
+```
+
+A shared entrance has a glazed leaf, a brass directory and display windows. A shop mapped upstairs keeps its own window opening, glass and furnishings. The directory lists tenants that have no street window. Business fixtures and lettering are present at the two nearest levels, with fine print on the directory at the nearest level only.
 
 ### Shared surface maps
 

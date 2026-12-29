@@ -4,7 +4,7 @@ import test from "node:test";
 
 test("a library refresh must preserve the agreed layout version", () => {
   const { variants } = JSON.parse(readFileSync(new URL("../../models/structures/library.json", import.meta.url)));
-  assert.deepEqual(variants.find(v => v.name === "street-front").config, { family: "facade", layout: 2 });
+  assert.deepEqual(variants.find((v) => v.name === "street-front").config, { family: "facade", layout: 3 });
 });
 
 for (let i = 0; i < 4; i++) {
@@ -13,9 +13,9 @@ for (let i = 0; i < 4; i++) {
     const { materials, meshes } = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
     assert.equal(meshes.length, 1);
     assert.equal(meshes[0].primitives.length, materials.length);
-    assert.equal(new Set(materials.map(m => m.name)).size, materials.length);
-    assert.ok(materials.every(m => m.name.endsWith(String(i))));
-    const has = key => materials.some(m => m.name.startsWith(key));
+    assert.equal(new Set(materials.map((m) => m.name)).size, materials.length);
+    assert.ok(materials.every((m) => m.name.endsWith(String(i))));
+    const has = (key) => materials.some((m) => m.name.startsWith(key));
     assert.ok(has("iron:"));
     assert.equal(has("landing:"), i < 3);
     assert.equal(has("letter"), i < 2);
@@ -24,7 +24,7 @@ for (let i = 0; i < 4; i++) {
       assert.equal(has("stock-" + key + ":"), i < 2, "second display for " + key);
     }
     for (const frame of ["wood4-2", "steel4-2"]) {
-      const glass = materials.filter(m => m.name.startsWith(frame + ":") && m.alphaMode === "BLEND");
+      const glass = materials.filter((m) => m.name.startsWith(frame + ":") && m.alphaMode === "BLEND");
       assert.equal(glass.length, i < 2 ? 1 : 0, "shallow display must be visible through " + frame);
       for (const pane of glass) assert.ok(pane.pbrMetallicRoughness.baseColorFactor[3] < 0.3);
     }
@@ -39,8 +39,8 @@ test("near surfaces share PBR images and drop detail at distance", () => {
     assert.ok(images.length <= [30, 10, 0, 0][level]);
     if (level > 1) continue;
     const seen = new Set();
-    for (const {bufferView} of images) {
-      const {byteOffset, byteLength} = doc.bufferViews[bufferView];
+    for (const { bufferView } of images) {
+      const { byteOffset, byteLength } = doc.bufferViews[bufferView];
       const start = 28 + bytes.readUInt32LE(12) + byteOffset;
       seen.add(bytes.subarray(start, start + byteLength).toString("base64"));
     }
@@ -60,39 +60,43 @@ test("both sign levels carry three complete, distinct alphabets", () => {
   for (const level of [0, 1]) {
     const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
     const { materials } = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
-    const letters = materials.filter(m => m.name.startsWith("letter"));
+    const letters = materials.filter((m) => m.name.startsWith("letter"));
     const advances = new Set();
     for (const face of ["sans", "slab", "narrow"]) {
-      const glyphs = letters.filter(m => m.name.startsWith(`letter${face}-`));
-      const codes = glyphs.map(m => +m.name.split("-")[1]);
+      const glyphs = letters.filter((m) => m.name.startsWith(`letter${face}-`));
+      const codes = glyphs.map((m) => +m.name.split("-")[1]);
       for (const ch of "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉè()/:#@%") {
         assert.ok(codes.includes(ch.codePointAt(0)), face + " missing " + ch);
       }
-      advances.add(glyphs.find(m => m.name.startsWith(`letter${face}-77-`)).name.split("-")[2]);
+      advances.add(glyphs.find((m) => m.name.startsWith(`letter${face}-77-`)).name.split("-")[2]);
     }
     assert.equal(advances.size, 3);
   }
 });
 
 test("a single small kit covers nonrectangular roofs, stepped shopfronts and merchandise", () => {
-  const goods = "dim_sum noodles sushi pastries tea produce fresh bottles shoes jewels accessories books flowers plants phones workbench reception nails salon glasses";
-  for (const level of [0,1,2,3]) {
-    const bytes=readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
-    assert.ok(bytes.length <= 10*1024*1024);
-    const doc=JSON.parse(bytes.subarray(20,20+bytes.readUInt32LE(12)));
-    const parts=new Set(doc.materials.map(m=>m.name.split(":")[0]));
-    for (const part of ["roofL","roofR","brick","ochre","wine","indigo","jade"]) assert.ok(parts.has(part), part);
-    for (const part of ["roller","awning","hood","wide4-2","fanlight","blind","sash"]) assert.equal(parts.has(part),level<3,part);
-    for (const part of ["menu","pot","blade-cafe","blade-bakery", ...goods.split(" ").map(t=>"stock-"+t)]) {
-      assert.equal(parts.has(part), level<2, part);
+  const goods =
+    "dim_sum noodles sushi pastries tea produce fresh bottles shoes jewels accessories books flowers plants phones workbench reception nails salon glasses";
+  for (const level of [0, 1, 2, 3]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    assert.ok(bytes.length <= 10 * 1024 * 1024);
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const parts = new Set(doc.materials.map((m) => m.name.split(":")[0]));
+    for (const part of ["roofL", "roofR", "brick", "ochre", "wine", "indigo", "jade"]) assert.ok(parts.has(part), part);
+    for (const part of ["roller", "awning", "hood", "wide4-2", "fanlight", "blind", "sash"])
+      assert.equal(parts.has(part), level < 3, part);
+    for (const part of ["menu", "pot", "blade-cafe", "blade-bakery", ...goods.split(" ").map((t) => "stock-" + t)]) {
+      assert.equal(parts.has(part), level < 2, part);
     }
-    if (level===0) {
+    if (level === 0) {
       // Changing a tag should change the visible model, not just its label.
-      const seen=new Set();
+      const seen = new Set();
       for (const type of goods.split(" ")) {
-        const pieces=doc.meshes[0].primitives.filter(p=>doc.materials[p.material].name.startsWith("stock-"+type+":"));
-        const counts=pieces.map(p=>doc.accessors[p.indices].count).join(",");
-        assert.ok(!seen.has(counts),type);
+        const pieces = doc.meshes[0].primitives.filter((p) =>
+          doc.materials[p.material].name.startsWith("stock-" + type + ":"),
+        );
+        const counts = pieces.map((p) => doc.accessors[p.indices].count).join(",");
+        assert.ok(!seen.has(counts), type);
         seen.add(counts);
       }
     }
@@ -103,18 +107,28 @@ test("shopfront trim, cloth and ink can change colour without another copy of ea
   for (const level of [0, 1, 2]) {
     const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
     const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
-    const parts = new Set(doc.materials.map(m => m.name.split(":")[0]));
-    for (const key of ["canvas", "vermilion", "midnight", "seafoam", "parchment", "marquee", "shadePair", "shadeTrio", "lightDoor"]) {
+    const parts = new Set(doc.materials.map((m) => m.name.split(":")[0]));
+    for (const key of [
+      "canvas",
+      "vermilion",
+      "midnight",
+      "seafoam",
+      "parchment",
+      "marquee",
+      "shadePair",
+      "shadeTrio",
+      "lightDoor",
+    ]) {
       assert.ok(parts.has(key), key);
     }
     const pigments = new Set();
     for (const key of ["canvas", "vermilion", "midnight", "seafoam", "parchment"]) {
-      const [material] = doc.materials.filter(m => m.name.startsWith(key + ":"));
+      const [material] = doc.materials.filter((m) => m.name.startsWith(key + ":"));
       pigments.add(material.pbrMetallicRoughness.baseColorFactor.join(","));
     }
     assert.equal(pigments.size, 5);
     for (const key of ["stripe3", "hood", "awning"]) {
-      assert.equal(doc.materials.filter(m => m.name === key + ":canvas" + level).length, 1, key);
+      assert.equal(doc.materials.filter((m) => m.name === key + ":canvas" + level).length, 1, key);
     }
     for (const key of ["backCafe", "backShop", "backStudio", "backDining"]) {
       assert.equal(parts.has(key), level < 2, key);
@@ -123,15 +137,95 @@ test("shopfront trim, cloth and ink can change colour without another copy of ea
 });
 
 test("lamps and shelf lights retain warm emission in the two display levels", () => {
-  for (const level of [0,1]) {
+  for (const level of [0, 1]) {
     const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
     const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
-    const lamps = doc.materials.filter(m => m.name.endsWith(":glow" + level));
+    const lamps = doc.materials.filter((m) => m.name.endsWith(":glow" + level));
     assert.ok(lamps.length > 2);
     for (const light of lamps) {
-      const [r,g,b] = light.emissiveFactor ?? [];
+      const [r, g, b] = light.emissiveFactor ?? [];
       assert.ok(r > g && g > b && b > 0 && r <= 1, light.name);
     }
-    assert.ok(doc.materials.every(m => !m.emissiveFactor || lamps.includes(m)));
+    assert.ok(doc.materials.every((m) => !m.emissiveFactor || lamps.includes(m)));
+  }
+});
+
+test("specialty inserts fit a single shelf bay behind the glass", () => {
+  const keys =
+    "banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers".split(
+      " ",
+    );
+  for (const level of [0, 1, 2]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    for (const key of keys) {
+      const pieces = doc.meshes[0].primitives.filter((p) =>
+        doc.materials[p.material].name.startsWith("stock-" + key + ":"),
+      );
+      assert.equal(pieces.length > 0, level < 2, key);
+      for (const p of pieces) {
+        const { min, max } = doc.accessors[p.attributes.POSITION];
+        assert.ok(
+          min[0] >= -0.62 &&
+            max[0] <= 0.62 &&
+            min[1] >= -0.001 &&
+            max[1] <= 2.16 &&
+            min[2] >= -1.115 &&
+            max[2] <= -0.08,
+          key + " outside display well " + JSON.stringify([min, max]),
+        );
+      }
+    }
+  }
+});
+
+test("the same supplemental glyphs are shared across typefaces at both sign levels", () => {
+  const symbols = JSON.parse(readFileSync(new URL("./sign-characters.json", import.meta.url)));
+  assert.deepEqual(
+    symbols,
+    [...new Set(symbols)].sort((a, b) => a - b),
+  );
+  for (const c of "小店ñ") assert.ok(symbols.includes(c.codePointAt(0)));
+  for (const level of [0, 1]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const glyphs = doc.materials.filter((m) => m.name.startsWith("letter")).map((m) => m.name.split("-"));
+    const counts = new Map();
+    for (const [face, n] of glyphs) counts.set(+n, (counts.get(+n) ?? 0) + 1);
+    for (const n of symbols) assert.ok([1, 3].includes(counts.get(n)), String.fromCodePoint(n));
+    assert.equal(counts.get("店".codePointAt(0)), 1);
+  }
+});
+
+test("shared entries and furnished upstairs openings keep their joinery and transparent glazing", () => {
+  for (let i = 0; i < 4; i++) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${i}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    for (const key of [
+      "directory",
+      "suiteWell",
+      "suiteSash",
+      "suitePair",
+      "suiteTrio",
+      "suiteBay",
+      "bayDrapes",
+      "bayBlind",
+      "signRail",
+    ]) {
+      const materials = doc.materials.filter((m) => m.name.startsWith(key + ":"));
+      assert.equal(materials.length > 0, i < 2, key);
+    }
+    if (i >= 2) continue;
+    for (const key of ["shallow2", "splay2", "lightDoor", "suiteSash", "suitePair", "suiteTrio", "suiteBay"]) {
+      const panes = doc.materials.filter((m) => m.name === key + ":glazing" + i);
+      assert.equal(panes.length, 1, key);
+      assert.equal(panes[0].alphaMode, "BLEND", key);
+      assert.ok(panes[0].pbrMetallicRoughness.baseColorFactor[3] < 0.3, key);
+    }
+    for (const key of ["shallow2", "splay2", "lightDoor", "suiteWell"]) {
+      const prims = doc.meshes[0].primitives.filter((p) => doc.materials[p.material].name.startsWith(key + ":"));
+      const depth = Math.min(...prims.map((p) => doc.accessors[p.attributes.POSITION].min[2]));
+      assert.ok(depth < -1.15 && depth >= -1.35, key + " depth " + depth);
+    }
   }
 });

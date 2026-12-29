@@ -234,11 +234,12 @@ def entry(m, c):
             m.pane("transom", a, b, -0.034, top + 0.1, h - 0.046)
         return
     # Recess with splayed returns, terrazzo threshold and full glazed door
-    well(m, "liner", w, h, d + 0.09)
-    m.pane("back", a, b, d + 0.09, 0, h)
+    rear = c.get("room_depth", d + 0.09)
+    well(m, "liner", w, h, rear)
+    m.pane("back", a, b, rear, 0, h)
     m.box("paving", a - 0.023, b + 0.023, -0.236, d + 0.028, -c["drop"], 0.016)
     m.box("metal", -dw - 0.01, dw + 0.01, d - 0.192, d + 0.019, 0.014, 0.043)
-    m.pane("glass", -dw, dw, d, 0.12, top + 0.012)
+    m.pane("glazing" if "room_depth" in c else "glass", -dw, dw, d, 0.12, top + 0.012)
     for i in (-1, 1):
         x1, x2 = i * (b - 0.032), i * (dw + 0.045)
 

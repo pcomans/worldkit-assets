@@ -1,4 +1,5 @@
 """Blender component library. Run with the harness checkout as the argument."""
+
 import json, sys
 from functools import cache
 from io import BytesIO
@@ -16,38 +17,63 @@ out = root.parents[1] / "models/structures"
 shop = json.loads((root / "parts.json").read_text())
 house = json.loads((root / "apartments.json").read_text())
 name = "street-front"
-paints = dict(iron="292b2c", brass="c49552", plaster="b3aa99", slate="565f65",
-              chalk="e0ddcf", glass="374651", glazing="85a5b0", oak="885436", shade="423731",
-              peach="ce896a", green="34635d", glow="ffe1a0", rust="b64a36",
-              brick="b47955", wine="842b39", jade="1a6155", indigo="253957", ochre="a2541f",
-              honey="efac43", sage="86a051", coral="e57670", silver="afb3b3",
-              canvas="255e55", vermilion="bf3b2f", midnight="222b38",
-              seafoam="73b59d", parchment="f5dea6")
+paints = dict(
+    iron="292b2c",
+    brass="c49552",
+    plaster="b3aa99",
+    slate="565f65",
+    chalk="e0ddcf",
+    glass="374651",
+    glazing="85a5b0",
+    oak="885436",
+    shade="423731",
+    peach="ce896a",
+    green="34635d",
+    glow="ffe1a0",
+    rust="b64a36",
+    brick="b47955",
+    wine="842b39",
+    jade="1a6155",
+    indigo="253957",
+    ochre="a2541f",
+    honey="efac43",
+    sage="86a051",
+    coral="e57670",
+    silver="afb3b3",
+    canvas="255e55",
+    vermilion="bf3b2f",
+    midnight="222b38",
+    seafoam="73b59d",
+    parchment="f5dea6",
+)
 roles = {}
 for paint, keys in [
-    ("glass","upperGlass lobbyGlass doorShade farGlass transom glass distant pane glazing window shade"),
-    ("chalk","ink sill cornice cream bay trim sash hood surround white lintel panel stripe"),
-    ("oak","wood bread crust shelf"),
-    ("glow","lamp glow light"),
-    ("green","leaf foliage plant green bottle fabric"),
-    ("canvas","cloth"),
-    ("brass","binding key"),
-    ("slate","paving hem flash steel"),
-    ("glass","mirror screen"),
-    ("iron","frame door base black fascia mullion"),
-    ("honey","item"), ("wine","garment"), ("indigo","accent"), ("shade","earth"),
-    ("rust","seat red fruit tomato"),
-    ("brass","metal gold pin handle"),
-    ("shade","back liner floor"),
-    ("plaster","wall stone paper counter blind"),
-    ("jade","ceramic glassGreen"),
-    ("silver","chrome shutter"),
-    ("rust","pot"),
-    ("honey","orange yellow"),
-    ("coral","pink"),
-    ("indigo","blue"),
+    ("glass", "upperGlass lobbyGlass doorShade farGlass transom glass distant pane glazing window shade"),
+    ("chalk", "ink sill cornice cream bay trim sash hood surround white lintel panel stripe"),
+    ("oak", "wood bread crust shelf"),
+    ("glow", "lamp glow light"),
+    ("green", "leaf foliage plant green bottle fabric"),
+    ("canvas", "cloth"),
+    ("brass", "binding key"),
+    ("slate", "paving hem flash steel"),
+    ("glass", "mirror screen"),
+    ("iron", "frame door base black fascia mullion"),
+    ("honey", "item"),
+    ("wine", "garment"),
+    ("indigo", "accent"),
+    ("shade", "earth"),
+    ("rust", "seat red fruit tomato"),
+    ("brass", "metal gold pin handle"),
+    ("shade", "back liner floor"),
+    ("plaster", "wall stone paper counter blind"),
+    ("jade", "ceramic glassGreen"),
+    ("silver", "chrome shutter"),
+    ("rust", "pot"),
+    ("honey", "orange yellow"),
+    ("coral", "pink"),
+    ("indigo", "blue"),
 ]:
-    roles.update(dict.fromkeys(keys.split(),paint))
+    roles.update(dict.fromkeys(keys.split(), paint))
 
 
 def surface(key, color):
@@ -61,13 +87,30 @@ def surface(key, color):
         return "wood_siding.1"
     if key in ("green", "iron", "indigo", "jade", "wine", "ochre"):
         return "wood"
-    if key in ("canvas", "vermilion", "midnight", "seafoam", "parchment", "stripe3", "hood", "awning", "marquee") or color in ("green", "rust"):
+    if key in (
+        "canvas",
+        "vermilion",
+        "midnight",
+        "seafoam",
+        "parchment",
+        "stripe3",
+        "hood",
+        "awning",
+        "marquee",
+    ) or color in ("green", "rust"):
         return "cloth"
     if key.startswith("wood") and color == "slate":
         return "wood"
-    return {"glass": "glass", "glazing": "glass", "oak": "wood",
-            "iron": "zinc", "brass": "zinc", "slate": "zinc",
-            "plaster": "mineral", "shade": "wood"}.get(color, "paint")
+    return {
+        "glass": "glass",
+        "glazing": "glass",
+        "oak": "wood",
+        "iron": "zinc",
+        "brass": "zinc",
+        "slate": "zinc",
+        "plaster": "mineral",
+        "shade": "wood",
+    }.get(color, "paint")
 
 
 @cache
@@ -122,7 +165,7 @@ def emit(key, groups, level):
             color = "oak"
         elif key == "lightDoor" and role == "paving":
             color = "chalk"
-        elif role == "shade" and key in ("shadeTrio", "shadePair"):
+        elif role == "shade" and key in ("shadeTrio", "shadePair", "bayBlind"):
             color = "plaster"
         else:
             color = role if role in paints else roles[role]
@@ -130,21 +173,26 @@ def emit(key, groups, level):
         mat = bpy.data.materials.get(label)
         if mat is None:
             mat = bpy.data.materials.new(label)
-            mat.diffuse_color = [srgb(c/255) for c in bytes.fromhex(paints[color])] + [0.15 if color == "glazing" else 1]
+            mat.diffuse_color = [srgb(c / 255) for c in bytes.fromhex(paints[color])] + [
+                0.15 if color == "glazing" else 1
+            ]
             if color == "glow":
                 mat["emissiveFactor"] = [0.92, 0.55, 0.19]
             mat.roughness = 0.24 if color in ("glass", "glazing") else 0.72
             if level < 2 and not key.startswith("letter"):
                 name = surface(key, color)
                 textures[label] = swatch(name, level)
-                tint = [1.] * 3 if name == "tile" else [
-                    min(1., v / srgb(224/255)) for v in mat.diffuse_color[:3]]
+                tint = (
+                    [1.0] * 3
+                    if name == "tile"
+                    else [min(1.0, v / srgb(224 / 255)) for v in mat.diffuse_color[:3]]
+                )
                 mat.diffuse_color = tint + [mat.diffuse_color[3]]
-                mat.metallic = (0.72 if color == "brass" else 0.32) if name == "zinc" else 0.
+                mat.metallic = (0.72 if color == "brass" else 0.32) if name == "zinc" else 0.0
                 if not level:
-                    mat.roughness = 1.
+                    mat.roughness = 1.0
             elif key == "tile":
-                mat.diffuse_color = [srgb(c/255) for c in (49, 94, 104)] + [1.]
+                mat.diffuse_color = [srgb(c / 255) for c in (49, 94, 104)] + [1.0]
         mesh = bpy.data.meshes.new(label)
         mesh.from_pydata(vertices, [], faces)
         mesh.update()
@@ -153,76 +201,151 @@ def emit(key, groups, level):
         bpy.context.collection.objects.link(obj)
 
 
-def alphabet(level, face, filename):
+CORE = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉè()/:#@%?âæàçêëôöøùûÿÁÍÓÚÑÜÃãÀÈÇÊÔÄÖÅåß–“”‘·×$"
+FONTS = {"sans": "OpenSans-SemiBold.ttf", "slab": "Arvo-Bold.ttf", "narrow": "Anton-Regular.ttf"}
+FONT_DIR = Path("~/.worldkit-cache/fonts").expanduser()
+
+
+@cache
+def extra_letters():
+    # The authoring input is an unordered vocabulary of individual characters.
+    # It contains neither phrases nor business identifiers.
+    codes = json.loads((root / "sign-characters.json").read_text())
+    if codes != sorted(set(codes)):
+        raise ValueError("expected unique sorted character codes")
+    missing = set(codes) - set(map(ord, CORE))
+    assignments = {}
+    for filename in [*FONTS.values(), "WenQuanYiZenHei.ttf"]:
+        with TTFont(FONT_DIR / filename, lazy=True) as font:
+            supported = missing.intersection(font.getBestCmap())
+            if supported:
+                assignments[filename] = "".join(map(chr, sorted(supported)))
+                missing.difference_update(supported)
+    if missing:
+        raise ValueError(f"no sign font for character codes {sorted(missing)}")
+    return assignments
+
+
+@cache
+def printed(char, filename):
+    # Use the front cap of the same Blender lettering for printed type.
+    # Raised type remains on the close-up primary alphabets.
+    vertices, faces = parts.ink(char, 1, 1, filename)
+    return vertices, [f for f in faces if all(vertices[i][2] > 0.99 for i in f)]
+
+
+def alphabet(level, face, filename, chars=CORE):
     # The lettering helper centres visible ink. Restore the font baseline and
     # side bearings in em units. The player only needs the advance in 1/1000 em.
-    with TTFont(Path(f"~/.worldkit-cache/fonts/{filename}").expanduser()) as font:
+    with TTFont(FONT_DIR / filename) as font:
         em = font["head"].unitsPerEm
-        for char in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉè()/:#@%?âæàçêëôöøùûÿÁÍÓÚÑÜÃãÀÈÇÊÔÄÖÅåß–“”‘·×$":
-            glyph = font.getBestCmap()[ord(char)]
+        cmap = font.getBestCmap()
+        for char in chars:
+            glyph = cmap[ord(char)]
             g = font["glyf"][glyph]
             g.recalcBounds(font["glyf"])
-            height = (g.yMax-g.yMin)/em
-            x, z = (g.xMin+g.xMax)/(2*em), (g.yMin+g.yMax)/(2*em)
-            v, f = parts.ink(char, 1, 3 if not level else 1, filename)
-            advance = round(1000*font["hmtx"][glyph][0]/em)
+            height = (g.yMax - g.yMin) / em
+            x, z = (g.xMin + g.xMax) / (2 * em), (g.yMin + g.yMax) / (2 * em)
+            if level or face == "shared":
+                v, f = printed(char, filename)
+            else:
+                v, f = parts.ink(char, 1, 3, filename)
+                # The back of a raised letter is buried in its fascia.
+                f = [indices for indices in f if any(v[i][2] > 0.01 for i in indices)]
+            if not f:
+                raise ValueError(f"{filename}: no face for U+{ord(char):04X}")
+            advance = round(1000 * font["hmtx"][glyph][0] / em)
             # The same four solid paints serve all glyphs. Sampling them here
             # keeps the palette in the file without another copy of the text.
             ink = ("chalk", "iron", "wine", "honey")[ord(char) % 4]
-            emit(f"letter{face}-{ord(char)}-{advance}", [(ink, [(x+a*height,-c*0.055,z+b*height) for a,b,c in v], f)],level)
+            emit(
+                f"letter{face}-{ord(char)}-{advance}",
+                [(ink, [(x + a * height, -c * 0.055, z + b * height) for a, b, c in v], f)],
+                level,
+            )
 
 
 def level_file(level, reach):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     # A unit of wall has its origin at the lower left corner of the front.
-    for key in ["roofL","roofR"]:
-        emit(key, elevation.roof(level, key=="roofL"),level)
-    for color in ["plaster","slate","chalk","iron","green","peach","tile","brick","indigo","wine","jade","ochre",
-                  "canvas","vermilion","midnight","seafoam","parchment"]:
-        if level==3 and color in ("tile", "canvas", "vermilion","midnight","seafoam","parchment"):
+    for key in ["roofL", "roofR"]:
+        emit(key, elevation.roof(level, key == "roofL"), level)
+    for color in [
+        "plaster",
+        "slate",
+        "chalk",
+        "iron",
+        "green",
+        "peach",
+        "tile",
+        "brick",
+        "indigo",
+        "wine",
+        "jade",
+        "ochre",
+        "canvas",
+        "vermilion",
+        "midnight",
+        "seafoam",
+        "parchment",
+    ]:
+        if level == 3 and color in ("tile", "canvas", "vermilion", "midnight", "seafoam", "parchment"):
             continue
         m = parts.Mesh(level)
-        m.box("chalk" if color == "tile" else color,0,1,0,1,0,1)
-        emit(color,m.finish(),level)
-    for key in ["baySolo","pair","trio","portal","crownLR","iron","stairR"]:
+        m.box("chalk" if color == "tile" else color, 0, 1, 0, 1, 0, 1)
+        emit(color, m.finish(), level)
+    for key in ["baySolo", "pair", "trio", "portal", "crownLR", "iron", "stairR"]:
         if level == 3:
             continue
-        emit("landing" if key=="iron" else key, apartments.make(key,house[key],level),level)
+        emit("landing" if key == "iron" else key, apartments.make(key, house[key], level), level)
     if level < 3:
-        for key in ["steel4-2","wood4-2","wide4-2","splay2","shallow2","stripe3","sash"]:
-            emit(key, parts.make(key,shop[key],level),level)
-        for label, key in [("awning","canvas3"), ("hood","hood3"), ("roller","roller4-2")]:
-            emit(label, parts.make(key,shop[key],level),level)
+        for key in ["steel4-2", "wood4-2", "wide4-2", "stripe3", "sash"]:
+            emit(key, parts.make(key, shop[key], level), level)
+        for label, key in [("awning", "canvas3"), ("hood", "hood3"), ("roller", "roller4-2")]:
+            emit(label, parts.make(key, shop[key], level), level)
         emit("marquee", elevation.marquee(level), level)
         lighter = dict(shop["shallow2"], leaf=1.21, notice="hours", head=2.38, depth=0.425)
-        emit("lightDoor", parts.make("shallow2", lighter, level), level)
+        for key in ["shallow2", "splay2", "lightDoor"]:
+            emit(key, elevation.door(level, lighter if key == "lightDoor" else shop[key], key), level)
         for unit, amount in (("pair", 0.56), ("trio", 0.38)):
             c = dict(house[unit], shade=amount)
-            emit("shade"+unit.title(), apartments.make(unit, c, level), level)
-        emit("fanlight", elevation.fanlight(level),level)
+            emit("shade" + unit.title(), apartments.make(unit, c, level), level)
+        emit("fanlight", elevation.fanlight(level), level)
         for key in ("blind", "curtain"):
-            emit(key, elevation.blind(level,key=="curtain"),level)
+            emit(key, elevation.blind(level, key == "curtain"), level)
     if level < 2:
         if not level:
-            emit("gate", parts.make("gate4-2",shop["gate4-2"],level),level)
-        emit("lamp",elevation.lamp(level),level)
-        for kind in ("Cafe","Dining","Shop","Studio"):
-            emit("back"+kind, elevation.backdrop(level, kind), level)
+            emit("gate", parts.make("gate4-2", shop["gate4-2"], level), level)
+        emit("lamp", elevation.lamp(level), level)
+        emit("directory", elevation.directory(level), level)
+        emit("signRail", elevation.sign_rail(level), level)
+        emit("suiteWell", elevation.suite_well(level), level)
+        emit("suiteSash", elevation.glazed(parts.make("sash", shop["sash"], level)), level)
+        for key in ["baySolo", "pair", "trio"]:
+            unit = apartments.make(key, house[key], level)
+            label = "Bay" if key == "baySolo" else key.title()
+            emit("suite" + label, elevation.glazed(unit), level)
+            if key == "baySolo":
+                emit("bayDrapes", elevation.bay_drapes(level, unit), level)
+                emit("bayBlind", apartments.make(key, dict(house[key], shade=0.41), level), level)
+        for kind in ("Cafe", "Dining", "Shop", "Studio"):
+            emit("back" + kind, elevation.backdrop(level, kind), level)
         for key in shop:
-            if key.startswith(("stock-","blade-")) or key in ("pot","menu"):
-                emit(key, parts.make(key,shop[key],level),level)
+            if key.startswith(("stock-", "blade-")) or key in ("pot", "menu"):
+                emit(key, parts.make(key, shop[key], level), level)
         for key, groups in merchandise.make(level):
-            emit(key,groups,level)
-        alphabet(level, "sans", "OpenSans-SemiBold.ttf")
-        alphabet(level, "slab", "Arvo-Bold.ttf")
-        alphabet(level, "narrow", "Anton-Regular.ttf")
+            emit(key, groups, level)
+        for face, filename in FONTS.items():
+            alphabet(level, face, filename)
+        for filename, chars in extra_letters().items():
+            alphabet(level, "shared", filename, chars)
     model = write_glb(out / f"{name}-{level}.glb", list(bpy.context.scene.objects), textures)
-    return dict(model,until_m=reach)
+    return dict(model, until_m=reach)
 
 
-lods = [level_file(i,reach) for i,reach in enumerate([35,95,220,2000])]
+lods = [level_file(i, reach) for i, reach in enumerate([35, 95, 220, 2000])]
 path = out / "library.json"
 catalogue = json.loads(path.read_text())
 catalogue["variants"] = [v for v in catalogue["variants"] if v["name"] != name]
-catalogue["variants"].append(dict(name=name,config=dict(family="facade",layout=2),lods=lods,collision=[]))
-path.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False)+"\n")
+catalogue["variants"].append(dict(name=name, config=dict(family="facade", layout=3), lods=lods, collision=[]))
+path.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False) + "\n")
