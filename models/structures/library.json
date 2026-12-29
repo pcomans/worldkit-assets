@@ -11457,6 +11457,55 @@
         }
       ],
       "collision": []
+    },
+    {
+      "name": "532-market-street",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 45,
+          "file": "532-market-street-0.glb",
+          "bytes": 412496,
+          "sha256": "d7af0c71bec2500878ee056f409c76e17e4c454360628a5364b8e0f223d3c271",
+          "triangles": 14784
+        },
+        {
+          "until_m": 160,
+          "file": "532-market-street-1.glb",
+          "bytes": 201712,
+          "sha256": "efff53baeae725468a9a7063b366bb610762772b41d14c341be5d98b20e7f183",
+          "triangles": 7104
+        },
+        {
+          "until_m": 480,
+          "file": "532-market-street-2.glb",
+          "bytes": 77972,
+          "sha256": "62a99e018ebcb80d0fa40736371c99d0b377317958bf3e38135072fa87301a3b",
+          "triangles": 2704
+        },
+        {
+          "until_m": 20000,
+          "file": "532-market-street-3.glb",
+          "bytes": 17712,
+          "sha256": "580c39e75300ed8e0916dd264545ffd7609c6c78770e36a1b521b9ac1e11ecae",
+          "triangles": 780
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -9.98,
+          0.0,
+          -22.97
+        ],
+        [
+          13.4,
+          9.593,
+          0.41
+        ]
+      ]
     }
   ]
 }
