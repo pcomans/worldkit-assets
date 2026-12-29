@@ -11135,16 +11135,16 @@
         {
           "until_m": 55,
           "file": "millennium-tower-0.glb",
-          "bytes": 1356780,
-          "sha256": "bdd90bf553594a9641ca3a9022fea59fff59eb6f6360e24de248838034a26483",
-          "triangles": 47472
+          "bytes": 1358012,
+          "sha256": "493b1580405ef6cb3fd84b0300cd9f1bce715501541b0d57aa7a58f9c6a53395",
+          "triangles": 47544
         },
         {
           "until_m": 215,
           "file": "millennium-tower-1.glb",
-          "bytes": 967356,
-          "sha256": "d6f846d45b31b0f027d8c7ece55fddf21dd3d717603fe34fa3566b6cd1f8289d",
-          "triangles": 31460
+          "bytes": 968572,
+          "sha256": "b08b02eeba86d50b48a42826680c076126d404994ffb4d7d86544211cbb8dc40",
+          "triangles": 31532
         },
         {
           "until_m": 750,
