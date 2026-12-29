@@ -59,7 +59,7 @@ test("near surfaces share PBR images and drop detail at distance", () => {
   }
 });
 
-test("each close display shares one draw per opaque finish while retaining its paint", () => {
+test("close displays and joinery share one draw per opaque finish while retaining their paint", () => {
   const bytes = readFileSync(new URL("../../models/structures/street-front-0.glb", import.meta.url));
   const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
   const groups = new Set();
@@ -67,7 +67,7 @@ test("each close display shares one draw per opaque finish while retaining its p
   for (const part of doc.meshes[0].primitives) {
     const material = doc.materials[part.material];
     const [key] = material.name.split(":");
-    if (!/^(stock-|back[A-Z])/.test(key) || material.alphaMode || material.emissiveFactor) continue;
+    if (material.alphaMode || material.emissiveFactor || /:canvas0$/u.test(material.name)) continue;
     const { baseColorFactor, ...surface } = material.pbrMetallicRoughness;
     const group = JSON.stringify([key, surface, material.normalTexture]);
     assert.ok(!groups.has(group), key + " draws the same finish twice");
@@ -78,7 +78,7 @@ test("each close display shares one draw per opaque finish while retaining its p
     assert.deepEqual(baseColorFactor, [1, 1, 1, 1], key);
     assert.equal(doc.accessors[COLOR_0]?.count, doc.accessors[POSITION].count, key);
   }
-  for (const key of ["stock-postcards", "stock-coldcase", "backStudy"]) assert.ok(combined.has(key), key);
+  for (const key of ["stock-postcards", "stock-coldcase", "backStudy", "shallow2", "baySolo", "wide4-2"]) assert.ok(combined.has(key), key);
   assert.ok(groups.size > 50);
 });
 
@@ -175,6 +175,16 @@ test("lamps and shelf lights retain warm emission in the two display levels", ()
 
 test("potted plants and furniture are independently placeable, with contact datums in metres", () => {
   const objects = {
+    "stock-orders": [1.19, 1.42, 0.95],
+    roomCase: [1.2, 1.46, 0.76],
+    roomCooler: [1.8, 2.02, 0.78],
+    roomHandoff: [1.23, 1.56, 0.77],
+    roomRack: [1.49, 1.77, 0.44],
+    roomNotice: [0.48, 0.79, 0.45],
+    roomMat: [0.008, 0.017, 0.61],
+    roomFamily: [0.75, 0.77, 0.68],
+    roomCaddy: [0.16, 0.26, 0.24],
+    roomTumbler: [0.09, 0.15, 0.055],
     roomChair: [0.84, 1, 0.3],
     roomBentwood: [0.84, 1, 0.3],
     roomBooth: [0.92, 1.14, 0.81],
@@ -196,7 +206,7 @@ test("potted plants and furniture are independently placeable, with contact datu
     const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
     for (const [key, [low, high, radius]] of Object.entries(objects)) {
       const parts = doc.meshes[0].primitives.filter((p) => doc.materials[p.material].name.startsWith(key + ":"));
-      const limit = ["roomService", "roomCup", "roomPosy", "roomBottle"].includes(key) ? 1 : 2;
+      const limit = ["roomService", "roomCup", "roomPosy", "roomBottle", "roomCaddy", "roomTumbler", "roomNotice"].includes(key) ? 1 : 2;
       assert.equal(parts.length > 0, level < limit, key + " L" + level);
       if (!parts.length) continue;
       const points = parts.map((p) => doc.accessors[p.attributes.POSITION]);
