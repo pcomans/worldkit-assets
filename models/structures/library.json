@@ -11076,6 +11076,153 @@
           -1.219
         ]
       ]
+    },
+    {
+      "name": "181-fremont",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 55,
+          "file": "181-fremont-0.glb",
+          "bytes": 1159100,
+          "sha256": "db087f48abf9e620dd5db27d48ec5b8bce0e7f4be7f4997bf3158a39bddf9e17",
+          "triangles": 35936
+        },
+        {
+          "until_m": 215,
+          "file": "181-fremont-1.glb",
+          "bytes": 780440,
+          "sha256": "abcea2b73e43587f1bf51ea31c976f60166a66c5a134c93d32abc58d410a673b",
+          "triangles": 22308
+        },
+        {
+          "until_m": 750,
+          "file": "181-fremont-2.glb",
+          "bytes": 135564,
+          "sha256": "61fe9c410b00d0c2ecca84248e5f240ea795c3fd9775ccba37e3a47561c6f3bb",
+          "triangles": 5012
+        },
+        {
+          "until_m": 20000,
+          "file": "181-fremont-3.glb",
+          "bytes": 47176,
+          "sha256": "28868274f4a820a2e90d2b117e8836ff961b26edd5e886b11ee138406f9be64d",
+          "triangles": 1412
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.071,
+          0.003,
+          -40.578
+        ],
+        [
+          35.914,
+          244.397,
+          0.019
+        ]
+      ]
+    },
+    {
+      "name": "millennium-tower",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 55,
+          "file": "millennium-tower-0.glb",
+          "bytes": 1356780,
+          "sha256": "bdd90bf553594a9641ca3a9022fea59fff59eb6f6360e24de248838034a26483",
+          "triangles": 47472
+        },
+        {
+          "until_m": 215,
+          "file": "millennium-tower-1.glb",
+          "bytes": 967356,
+          "sha256": "d6f846d45b31b0f027d8c7ece55fddf21dd3d717603fe34fa3566b6cd1f8289d",
+          "triangles": 31460
+        },
+        {
+          "until_m": 750,
+          "file": "millennium-tower-2.glb",
+          "bytes": 209112,
+          "sha256": "2301641541a5bd910a93a792da79fb62cf96e44b753cebbdb1f5319728490cc4",
+          "triangles": 9444
+        },
+        {
+          "until_m": 20000,
+          "file": "millennium-tower-3.glb",
+          "bytes": 21688,
+          "sha256": "39d5276bf631db2a38f573ad9919390fafd234895a734443006c7764a405dc94",
+          "triangles": 576
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.408,
+          0.002,
+          -30.034
+        ],
+        [
+          47.704,
+          198.176,
+          3.065
+        ]
+      ]
+    },
+    {
+      "name": "park-tower-at-transbay",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 55,
+          "file": "park-tower-at-transbay-0.glb",
+          "bytes": 1326768,
+          "sha256": "2110742064ca3678e500e3284eb4ebade5527f5ef99c7a115d44f924108e0927",
+          "triangles": 47608
+        },
+        {
+          "until_m": 215,
+          "file": "park-tower-at-transbay-1.glb",
+          "bytes": 950544,
+          "sha256": "38f089c5fbc20639ed9d7885cf243d40c078bb574c97d2e2ee625ef2e9ab85ec",
+          "triangles": 31480
+        },
+        {
+          "until_m": 750,
+          "file": "park-tower-at-transbay-2.glb",
+          "bytes": 129416,
+          "sha256": "e6f15a1c74fe64ac3429059ae050b372129233f4ab3e3b0ad70c30237ad6a166",
+          "triangles": 5920
+        },
+        {
+          "until_m": 20000,
+          "file": "park-tower-at-transbay-3.glb",
+          "bytes": 23960,
+          "sha256": "caa03ad4ad8b9ebcc2aadaef78ed81323c85c5fe3aa626d4a752b65dba07c652",
+          "triangles": 712
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.264,
+          0.002,
+          -55.801
+        ],
+        [
+          54.676,
+          181.826,
+          -0.174
+        ]
+      ]
     }
   ]
 }
