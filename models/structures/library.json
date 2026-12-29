@@ -11457,6 +11457,1182 @@
         }
       ],
       "collision": []
+    },
+    {
+      "name": "brick-link-south",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "brick-link-south-0.glb",
+          "bytes": 229804,
+          "sha256": "d514c6f0dcfd625dc2a5388e10dc967ebcf1b1e53fc976b21bc7a108e3190f89",
+          "triangles": 4260
+        },
+        {
+          "until_m": 88,
+          "file": "brick-link-south-1.glb",
+          "bytes": 196656,
+          "sha256": "f211fe9b3986c408a810c42e5a61bb5b9d0b9dde233dfca0f29b0023518e852f",
+          "triangles": 3204
+        },
+        {
+          "until_m": 320,
+          "file": "brick-link-south-2.glb",
+          "bytes": 21276,
+          "sha256": "779d6d7be5e1aff8ceeb1f55a82692124bccc95a1d6a2eda2db2dc8f50ba4b3b",
+          "triangles": 732
+        },
+        {
+          "until_m": 20000,
+          "file": "brick-link-south-3.glb",
+          "bytes": 14660,
+          "sha256": "1f2b99727f2abfd583565f93395f1af059449c8893eb861168f820147851797b",
+          "triangles": 444
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.008,
+          5.482,
+          -3.582
+        ],
+        [
+          7.409,
+          13.658,
+          0.212
+        ]
+      ]
+    },
+    {
+      "name": "brick-link-north",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "brick-link-north-0.glb",
+          "bytes": 229672,
+          "sha256": "9960d4eb9c92cd5ca7c6d29f5a9d8632ec490d72c7666fdea8e0e0d9bba8e332",
+          "triangles": 4260
+        },
+        {
+          "until_m": 88,
+          "file": "brick-link-north-1.glb",
+          "bytes": 196616,
+          "sha256": "5f223877333c83b0568d8391911d90cac6bb0de7c6d418148ba0de2382fd97ae",
+          "triangles": 3204
+        },
+        {
+          "until_m": 320,
+          "file": "brick-link-north-2.glb",
+          "bytes": 21236,
+          "sha256": "4b7dd974a9ff6c3b439593a481a3f504c6c0b3b917bbd866356b0bf803f7e324",
+          "triangles": 732
+        },
+        {
+          "until_m": 20000,
+          "file": "brick-link-north-3.glb",
+          "bytes": 14656,
+          "sha256": "b56207a30c5a0f6902f3f1b1fc8c5cf765f338a874baec9c0eacb778cb390008",
+          "triangles": 444
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.008,
+          5.192,
+          -3.372
+        ],
+        [
+          7.549,
+          13.058,
+          0.212
+        ]
+      ]
+    },
+    {
+      "name": "keppler-court",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "keppler-court-0.glb",
+          "bytes": 452712,
+          "sha256": "52852099add651a3c5676a0195e664b8032003df54ddcd607abb0a84476485a6",
+          "triangles": 12352
+        },
+        {
+          "until_m": 88,
+          "file": "keppler-court-1.glb",
+          "bytes": 353516,
+          "sha256": "06098aaa8cf7faa4942c1d0e0f7837e1cfef209f66e4bc509064d382f51b23da",
+          "triangles": 9016
+        },
+        {
+          "until_m": 320,
+          "file": "keppler-court-2.glb",
+          "bytes": 67292,
+          "sha256": "67b35914bea6afdcf38f7094f0c43055cadcdd12f56846b8e423973d2bad07e3",
+          "triangles": 2944
+        },
+        {
+          "until_m": 20000,
+          "file": "keppler-court-3.glb",
+          "bytes": 36504,
+          "sha256": "38984ab9e12c52280bf617bddf930b50655e56fa9a2232d8a4fc787ba655d173",
+          "triangles": 1552
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.285,
+          0.002,
+          -13.028
+        ],
+        [
+          43.185,
+          6.954,
+          1.028
+        ]
+      ]
+    },
+    {
+      "name": "varney-red",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "varney-red-0.glb",
+          "bytes": 125012,
+          "sha256": "eac450cec9b81ad7027e6d06455c3f5d77b6e73671b0bf60811fad94e6e8e162",
+          "triangles": 2336
+        },
+        {
+          "until_m": 88,
+          "file": "varney-red-1.glb",
+          "bytes": 89684,
+          "sha256": "e843fb83589e4f28af9d6ba8ef1c7371eac6820316bcc72dc4104d4f00d46f01",
+          "triangles": 1136
+        },
+        {
+          "until_m": 320,
+          "file": "varney-red-2.glb",
+          "bytes": 8700,
+          "sha256": "2ffb28d5078da506ee896c6aead74fdae784355bf633ddd841fac56d94477bd7",
+          "triangles": 208
+        },
+        {
+          "until_m": 20000,
+          "file": "varney-red-3.glb",
+          "bytes": 8700,
+          "sha256": "2ffb28d5078da506ee896c6aead74fdae784355bf633ddd841fac56d94477bd7",
+          "triangles": 208
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.207,
+          0.003,
+          -7.386
+        ],
+        [
+          12.31,
+          5.088,
+          0.306
+        ]
+      ]
+    },
+    {
+      "name": "varney-tan",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "varney-tan-0.glb",
+          "bytes": 84808,
+          "sha256": "687774d77becc83da8cf427b8d15f698adcf0d6678eed361fd8cfe5e627e8506",
+          "triangles": 1140
+        },
+        {
+          "until_m": 88,
+          "file": "varney-tan-1.glb",
+          "bytes": 84808,
+          "sha256": "687774d77becc83da8cf427b8d15f698adcf0d6678eed361fd8cfe5e627e8506",
+          "triangles": 1140
+        },
+        {
+          "until_m": 320,
+          "file": "varney-tan-2.glb",
+          "bytes": 7808,
+          "sha256": "c04a0e2c8a0872968fc394ae09b1be13eadaade593bf4b490239776f91d01517",
+          "triangles": 172
+        },
+        {
+          "until_m": 20000,
+          "file": "varney-tan-3.glb",
+          "bytes": 7808,
+          "sha256": "c04a0e2c8a0872968fc394ae09b1be13eadaade593bf4b490239776f91d01517",
+          "triangles": 172
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.207,
+          0.003,
+          -7.426
+        ],
+        [
+          5.481,
+          3.868,
+          0.306
+        ]
+      ]
+    },
+    {
+      "name": "varney-green",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "varney-green-0.glb",
+          "bytes": 102000,
+          "sha256": "92413da2b49c0b9df2200c2cb1ac664be26a030c61834468399a9f1d560c39cd",
+          "triangles": 1440
+        },
+        {
+          "until_m": 88,
+          "file": "varney-green-1.glb",
+          "bytes": 102000,
+          "sha256": "92413da2b49c0b9df2200c2cb1ac664be26a030c61834468399a9f1d560c39cd",
+          "triangles": 1440
+        },
+        {
+          "until_m": 320,
+          "file": "varney-green-2.glb",
+          "bytes": 9560,
+          "sha256": "d21aa5b1f751a1256c001a1495a69fd0acd3d933859564564552f2d202a7dd16",
+          "triangles": 232
+        },
+        {
+          "until_m": 20000,
+          "file": "varney-green-3.glb",
+          "bytes": 7472,
+          "sha256": "1612bebd30e1225fd73b15d66fb565c01065b05fa19cb3881df7ec711a303774",
+          "triangles": 184
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.321,
+          0.003,
+          -7.342
+        ],
+        [
+          9.433,
+          5.629,
+          0.073
+        ]
+      ]
+    },
+    {
+      "name": "waterfront-enclosure",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "waterfront-enclosure-0.glb",
+          "bytes": 82604,
+          "sha256": "e9bbb7350ca250c14fdc1ea965ab5b6c60450ecc845405b040e1f0e066a1e3ae",
+          "triangles": 1428
+        },
+        {
+          "until_m": 88,
+          "file": "waterfront-enclosure-1.glb",
+          "bytes": 82604,
+          "sha256": "e9bbb7350ca250c14fdc1ea965ab5b6c60450ecc845405b040e1f0e066a1e3ae",
+          "triangles": 1428
+        },
+        {
+          "until_m": 320,
+          "file": "waterfront-enclosure-2.glb",
+          "bytes": 7488,
+          "sha256": "fbbb5eae434d2d843bb979fd20550524f85722ecd905915e399582c179a39e05",
+          "triangles": 192
+        },
+        {
+          "until_m": 20000,
+          "file": "waterfront-enclosure-3.glb",
+          "bytes": 7060,
+          "sha256": "997d2ec0f889051b1e97e960f0b0eceb347eb42db92043cc91cd36e9d9bb5d1c",
+          "triangles": 168
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.122,
+          0.003,
+          -4.498
+        ],
+        [
+          3.822,
+          4.139,
+          0.297
+        ]
+      ]
+    },
+    {
+      "name": "island-yard-store",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "island-yard-store-0.glb",
+          "bytes": 81184,
+          "sha256": "75003636aa96ec3a7a114c2e3f1300d3865aa40773df26f699d2873184d2d305",
+          "triangles": 1356
+        },
+        {
+          "until_m": 88,
+          "file": "island-yard-store-1.glb",
+          "bytes": 81184,
+          "sha256": "75003636aa96ec3a7a114c2e3f1300d3865aa40773df26f699d2873184d2d305",
+          "triangles": 1356
+        },
+        {
+          "until_m": 320,
+          "file": "island-yard-store-2.glb",
+          "bytes": 7108,
+          "sha256": "59a58a74bb3b6a38011763a26f43343a6c6dae5cc37496a0889ab855c7b90f54",
+          "triangles": 168
+        },
+        {
+          "until_m": 20000,
+          "file": "island-yard-store-3.glb",
+          "bytes": 7108,
+          "sha256": "59a58a74bb3b6a38011763a26f43343a6c6dae5cc37496a0889ab855c7b90f54",
+          "triangles": 168
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.122,
+          0.003,
+          -6.298
+        ],
+        [
+          2.602,
+          2.914,
+          0.297
+        ]
+      ]
+    },
+    {
+      "name": "island-box-tank",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "island-box-tank-0.glb",
+          "bytes": 71624,
+          "sha256": "e8608338d345ed8b074e2a44668c7825e8008d2494a0de33c82518a87a2ade5c",
+          "triangles": 1144
+        },
+        {
+          "until_m": 88,
+          "file": "island-box-tank-1.glb",
+          "bytes": 71624,
+          "sha256": "e8608338d345ed8b074e2a44668c7825e8008d2494a0de33c82518a87a2ade5c",
+          "triangles": 1144
+        },
+        {
+          "until_m": 320,
+          "file": "island-box-tank-2.glb",
+          "bytes": 11548,
+          "sha256": "3f30ba8a9f93d425c2e0bfbb37cdc9eaf80adbfa7b2df0d6c760110e33b466b7",
+          "triangles": 364
+        },
+        {
+          "until_m": 20000,
+          "file": "island-box-tank-3.glb",
+          "bytes": 11548,
+          "sha256": "3f30ba8a9f93d425c2e0bfbb37cdc9eaf80adbfa7b2df0d6c760110e33b466b7",
+          "triangles": 364
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.004,
+          0.002,
+          -3.315
+        ],
+        [
+          4.804,
+          4.157,
+          0.272
+        ]
+      ]
+    },
+    {
+      "name": "island-saddle-tank",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "island-saddle-tank-0.glb",
+          "bytes": 106256,
+          "sha256": "449e2fa7bbb57cd00403f10752ec87340d16e8dbb33bbcfa67cc5d492e91bd4e",
+          "triangles": 2120
+        },
+        {
+          "until_m": 88,
+          "file": "island-saddle-tank-1.glb",
+          "bytes": 93408,
+          "sha256": "bdb5adbb0f0dca6b488b8f52a5e0998d790e33373fbbeb47025f55ca56263432",
+          "triangles": 1608
+        },
+        {
+          "until_m": 320,
+          "file": "island-saddle-tank-2.glb",
+          "bytes": 19268,
+          "sha256": "f55dd4eec01316d70447caa67cfc567e363fbb986c24f1e2f150cb4473c6c628",
+          "triangles": 680
+        },
+        {
+          "until_m": 20000,
+          "file": "island-saddle-tank-3.glb",
+          "bytes": 14296,
+          "sha256": "f0f486445f37e5f041bde3c29de29c99122a3a0921209e259335cc8cd0ad25cf",
+          "triangles": 424
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.167,
+          0.002,
+          -2.747
+        ],
+        [
+          5.849,
+          3.371,
+          -0.047
+        ]
+      ]
+    },
+    {
+      "name": "linked-clarifiers",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "linked-clarifiers-0.glb",
+          "bytes": 409136,
+          "sha256": "3de13b3513ab2b8451d4309380e43f24ecee22eba95370e40b0f8d6a0b7c5910",
+          "triangles": 10816
+        },
+        {
+          "until_m": 88,
+          "file": "linked-clarifiers-1.glb",
+          "bytes": 299712,
+          "sha256": "c5e0cc6089874bf0bfb5d79e3d0ecb73882b319b57ba65234f6e29a0cf5efa27",
+          "triangles": 7668
+        },
+        {
+          "until_m": 320,
+          "file": "linked-clarifiers-2.glb",
+          "bytes": 69240,
+          "sha256": "ea5675bfdf80d9c2b1c2c3e162d7e5b08332451ec104ed00d3ada53c798b2ee6",
+          "triangles": 2540
+        },
+        {
+          "until_m": 20000,
+          "file": "linked-clarifiers-3.glb",
+          "bytes": 24100,
+          "sha256": "f1998340c3331fe168209d1e3cccb963d01e26938af79401a98c857c6b40381a",
+          "triangles": 828
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -4.553,
+          0.001,
+          -16.091
+        ],
+        [
+          23.343,
+          7.815,
+          0.634
+        ]
+      ]
+    },
+    {
+      "name": "raised-pump-cabin",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "raised-pump-cabin-0.glb",
+          "bytes": 139100,
+          "sha256": "30ecbc65a3fbb6f8296681db1e8fdca143e82b7bdb5dc2bbf92c91c77bda5941",
+          "triangles": 2644
+        },
+        {
+          "until_m": 88,
+          "file": "raised-pump-cabin-1.glb",
+          "bytes": 121032,
+          "sha256": "822b9d76d24ca774e2f3660af2fcf1296b3643f538b2a0555eedd8ab57e2362b",
+          "triangles": 2048
+        },
+        {
+          "until_m": 320,
+          "file": "raised-pump-cabin-2.glb",
+          "bytes": 13500,
+          "sha256": "32521a9002082a00e1cee8b048e4980066b1844477f61865878e53b7c9193765",
+          "triangles": 396
+        },
+        {
+          "until_m": 20000,
+          "file": "raised-pump-cabin-3.glb",
+          "bytes": 10848,
+          "sha256": "043c2e9986f35b6aa0c3a9034cb2a7287a46946504eeca888820172bd0fcc67b",
+          "triangles": 300
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.868,
+          0.002,
+          -7.18
+        ],
+        [
+          6.388,
+          6.44,
+          -0.065
+        ]
+      ]
+    },
+    {
+      "name": "radial-clarifier",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "radial-clarifier-0.glb",
+          "bytes": 346620,
+          "sha256": "d5b66fd9f47aa46386bd493f58b6bd2a3457d3d2ec195af1924b34ed97fefc6b",
+          "triangles": 8944
+        },
+        {
+          "until_m": 88,
+          "file": "radial-clarifier-1.glb",
+          "bytes": 248776,
+          "sha256": "b566c183324ef45caee43371b3495ce12ffffdc15e0ea628034dac694b2eb3e5",
+          "triangles": 6012
+        },
+        {
+          "until_m": 320,
+          "file": "radial-clarifier-2.glb",
+          "bytes": 39176,
+          "sha256": "a3638dab3cf96861f72ce1409fb7e3fbedad054a0711274891bfbc3f439e83bf",
+          "triangles": 1336
+        },
+        {
+          "until_m": 20000,
+          "file": "radial-clarifier-3.glb",
+          "bytes": 14520,
+          "sha256": "8ae2389cae19f60085662ac252b7e0a7a55cd3307aae5e53a671b4afa7f2ba5f",
+          "triangles": 432
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -3.071,
+          0.001,
+          -22.763
+        ],
+        [
+          12.971,
+          4.294,
+          0.259
+        ]
+      ]
+    },
+    {
+      "name": "east-filter-cells",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "east-filter-cells-0.glb",
+          "bytes": 306492,
+          "sha256": "02ca893789b1a53bf6bbe354f5c78ab8d2461975296a8dc97a7ec95f3eec981f",
+          "triangles": 8920
+        },
+        {
+          "until_m": 88,
+          "file": "east-filter-cells-1.glb",
+          "bytes": 209996,
+          "sha256": "6302ac5e9eca5846a61762b146c9285642ebd77c55a1df297e968aea3a0d8763",
+          "triangles": 5640
+        },
+        {
+          "until_m": 320,
+          "file": "east-filter-cells-2.glb",
+          "bytes": 14308,
+          "sha256": "5e7a6b42d30f23b8aefa0dbee837274f6470eb4e164ae5b5944cd488e07e9687",
+          "triangles": 456
+        },
+        {
+          "until_m": 20000,
+          "file": "east-filter-cells-3.glb",
+          "bytes": 13196,
+          "sha256": "69cf03a4639345cce10f1b949330f1261454ede1e169cc42cc35fb46df1b3788",
+          "triangles": 432
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.001,
+          0.002,
+          -12.982
+        ],
+        [
+          31.389,
+          5.04,
+          0.001
+        ]
+      ]
+    },
+    {
+      "name": "west-filter-cells",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "west-filter-cells-0.glb",
+          "bytes": 281448,
+          "sha256": "f24a93ec604c0a911b1d2293d4d2555deaf153f139490f0f2cba2c6477e6bc91",
+          "triangles": 7964
+        },
+        {
+          "until_m": 88,
+          "file": "west-filter-cells-1.glb",
+          "bytes": 194608,
+          "sha256": "f71e46362226a6fa5f0aa6b36f8b4ceb4d66eeaab25813b0649a86e6613eaabe",
+          "triangles": 5028
+        },
+        {
+          "until_m": 320,
+          "file": "west-filter-cells-2.glb",
+          "bytes": 11064,
+          "sha256": "8fe12cf62a4369ca3a958f00636f29f43d8ef4dc4457c14aab62664e22d6d9b7",
+          "triangles": 360
+        },
+        {
+          "until_m": 20000,
+          "file": "west-filter-cells-3.glb",
+          "bytes": 7776,
+          "sha256": "a7247e7b475c487548e8d5f41ffd384b59312bd7c94a029cb9acfb468fba91b0",
+          "triangles": 264
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.001,
+          0.002,
+          -9.582
+        ],
+        [
+          28.209,
+          4.329,
+          0.001
+        ]
+      ]
+    },
+    {
+      "name": "spiral-digester",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "spiral-digester-0.glb",
+          "bytes": 490164,
+          "sha256": "c42e61b79eb913e3365d56a72bd5794c03f18992da50eae890ab50418e529ff2",
+          "triangles": 12528
+        },
+        {
+          "until_m": 88,
+          "file": "spiral-digester-1.glb",
+          "bytes": 372016,
+          "sha256": "48a3e618144d7d0f0b17f1ede0a6e1f2caebad4adcff5eb1bff5e610f767fce4",
+          "triangles": 9104
+        },
+        {
+          "until_m": 320,
+          "file": "spiral-digester-2.glb",
+          "bytes": 51152,
+          "sha256": "2e0727fa1f2970ca22c684adaa6ff845e7d01b55c82770a1a0b0ee961a70eb85",
+          "triangles": 1720
+        },
+        {
+          "until_m": 20000,
+          "file": "spiral-digester-3.glb",
+          "bytes": 14272,
+          "sha256": "b82f7827af54e0511fee4e11e5a429f2ace303bdd323235d57b6032db09327bd",
+          "triangles": 396
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -8.599,
+          0.001,
+          -17.364
+        ],
+        [
+          11.609,
+          14.467,
+          1.027
+        ]
+      ]
+    },
+    {
+      "name": "twin-process-hall",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "twin-process-hall-0.glb",
+          "bytes": 320028,
+          "sha256": "8996c96ad7e3e059681d968db1c505d6d78d941fc4b1731a1cab8fef9a64813a",
+          "triangles": 8116
+        },
+        {
+          "until_m": 88,
+          "file": "twin-process-hall-1.glb",
+          "bytes": 299196,
+          "sha256": "2f9d867806e2dd2360b00692c7c4fba89c1ce03e5429cceb24ffda3c8d77106c",
+          "triangles": 7452
+        },
+        {
+          "until_m": 320,
+          "file": "twin-process-hall-2.glb",
+          "bytes": 30236,
+          "sha256": "d30efb1ddd7aabcd35dad85d5c08d77ec56e95167f02cdd515a5f2f6c0f03749",
+          "triangles": 1200
+        },
+        {
+          "until_m": 20000,
+          "file": "twin-process-hall-3.glb",
+          "bytes": 17624,
+          "sha256": "e7f605996b78b7b6168580f3317acbfb29e49fd64c5cf9dbcf268501ede34d1a",
+          "triangles": 648
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.09,
+          0.002,
+          -13.087
+        ],
+        [
+          26.55,
+          12.909,
+          5.839
+        ]
+      ]
+    },
+    {
+      "name": "gateview-carports",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "gateview-carports-0.glb",
+          "bytes": 551972,
+          "sha256": "0ca14e6cb6330a98d6ee6ce5df4abdfa14c6b5065655cee83be5686e93ca9732",
+          "triangles": 15120
+        },
+        {
+          "until_m": 88,
+          "file": "gateview-carports-1.glb",
+          "bytes": 447172,
+          "sha256": "80eba965aa0f5addde559f0fe628530d6aca35c11fd076f7eac16dc68de6d5ac",
+          "triangles": 11448
+        },
+        {
+          "until_m": 320,
+          "file": "gateview-carports-2.glb",
+          "bytes": 86324,
+          "sha256": "ba422c478c380685b5473486ebbc97f0a110c774c64f2282977f5c7fdea26e8c",
+          "triangles": 3824
+        },
+        {
+          "until_m": 20000,
+          "file": "gateview-carports-3.glb",
+          "bytes": 52032,
+          "sha256": "74e4b72dcd10e5e97cca9ab41685085752eabe7a1f27a11af529001ddcb84c04",
+          "triangles": 2240
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -4.945,
+          0.002,
+          -20.558
+        ],
+        [
+          42.945,
+          7.277,
+          0.336
+        ]
+      ]
+    },
+    {
+      "name": "sturgeon-court",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "sturgeon-court-0.glb",
+          "bytes": 374392,
+          "sha256": "f4440a4789c2820a60eea486c34aaf51f11042516c1fbcdcaf8632db2ea2ddf3",
+          "triangles": 9012
+        },
+        {
+          "until_m": 88,
+          "file": "sturgeon-court-1.glb",
+          "bytes": 296748,
+          "sha256": "41787f706fec6e5bf937136bf6f0293b260e4da921fc619c701a938464a695e3",
+          "triangles": 6508
+        },
+        {
+          "until_m": 320,
+          "file": "sturgeon-court-2.glb",
+          "bytes": 46880,
+          "sha256": "28968c30e6352859c151e87541dc91b3fd189dbaa47d61c8e3b4f3c335f79fbf",
+          "triangles": 1728
+        },
+        {
+          "until_m": 20000,
+          "file": "sturgeon-court-3.glb",
+          "bytes": 33672,
+          "sha256": "374bb077321ad435cf0120cbb13cf2e3e24c933233d2c989139940f80b99d7a1",
+          "triangles": 1128
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.337,
+          0.002,
+          -17.421
+        ],
+        [
+          33.204,
+          7.529,
+          0.202
+        ]
+      ]
+    },
+    {
+      "name": "flounder-court",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "flounder-court-0.glb",
+          "bytes": 367836,
+          "sha256": "be0836b3195de3e1511e8e874f82fc15f111c19761c3c159ac60ead737ab4ba9",
+          "triangles": 9012
+        },
+        {
+          "until_m": 88,
+          "file": "flounder-court-1.glb",
+          "bytes": 290040,
+          "sha256": "f017cf4afe2b8a026baee11f18364900a638a95237f3582bd88bc8cf9165a533",
+          "triangles": 6508
+        },
+        {
+          "until_m": 320,
+          "file": "flounder-court-2.glb",
+          "bytes": 46876,
+          "sha256": "d1dfae6ba347c94cc190a1a9787fbab8fbb3c5e29069983efa90e329a1d79c1f",
+          "triangles": 1728
+        },
+        {
+          "until_m": 20000,
+          "file": "flounder-court-3.glb",
+          "bytes": 33664,
+          "sha256": "29227f6576c3d77b652c9122d77f7f9928d04c59bc72ce8f2c4756bf530cce9d",
+          "triangles": 1128
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.337,
+          0.002,
+          -17.421
+        ],
+        [
+          33.204,
+          7.529,
+          0.202
+        ]
+      ]
+    },
+    {
+      "name": "boarded-row",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "boarded-row-0.glb",
+          "bytes": 292052,
+          "sha256": "c2bb75b865d33db1a7795af8e7dd8c4bb62a10878b29b1d24bb1425ca7b236bb",
+          "triangles": 6956
+        },
+        {
+          "until_m": 88,
+          "file": "boarded-row-1.glb",
+          "bytes": 213228,
+          "sha256": "72833031449894002bf1088a37e6b46131aa8f250a5708c441448762d8aaa4ea",
+          "triangles": 4396
+        },
+        {
+          "until_m": 320,
+          "file": "boarded-row-2.glb",
+          "bytes": 31364,
+          "sha256": "6bc993be62f2248263d0eae21924247e2ab2c8c59650a8adee98882642753921",
+          "triangles": 1208
+        },
+        {
+          "until_m": 20000,
+          "file": "boarded-row-3.glb",
+          "bytes": 23164,
+          "sha256": "abd50828aec00cebcfc15d591030756ad07bfce8e1fa4f12900b2f3aa9149b22",
+          "triangles": 1016
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.285,
+          0.003,
+          -10.028
+        ],
+        [
+          30.885,
+          6.714,
+          1.028
+        ]
+      ]
+    },
+    {
+      "name": "gateview-court",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "gateview-court-0.glb",
+          "bytes": 606904,
+          "sha256": "1a1ed563bc8208c5d6015d3e4b7b9c5de0a7f503b7982a9e701411e03e08abf7",
+          "triangles": 17944
+        },
+        {
+          "until_m": 88,
+          "file": "gateview-court-1.glb",
+          "bytes": 481084,
+          "sha256": "a5eafded409e17308747cd8fccb83e6161c332d0862e4ecbd4957ab01440a7a9",
+          "triangles": 13624
+        },
+        {
+          "until_m": 320,
+          "file": "gateview-court-2.glb",
+          "bytes": 91564,
+          "sha256": "581a13231973219ff5c84dc32fd2c24754836a7c8182af1f39f5c31c875e6fad",
+          "triangles": 4232
+        },
+        {
+          "until_m": 20000,
+          "file": "gateview-court-3.glb",
+          "bytes": 49336,
+          "sha256": "2f064e0115f890c9670430322abb1e0af0cf915a59424ac465f6d8a30c477c9f",
+          "triangles": 2264
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.002,
+          0.002,
+          -13.918
+        ],
+        [
+          56.405,
+          7.478,
+          1.028
+        ]
+      ]
+    },
+    {
+      "name": "aeration-deck",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "aeration-deck-0.glb",
+          "bytes": 391460,
+          "sha256": "9081511ba9123d96844df7710f391d6c37f2131df95ce7b39e2db142d6a90b94",
+          "triangles": 11296
+        },
+        {
+          "until_m": 88,
+          "file": "aeration-deck-1.glb",
+          "bytes": 253168,
+          "sha256": "dbeb581aa8fc42baa27e5ca59a8309b93de6fa71f3e4be5fb940ec0db9d1031d",
+          "triangles": 6576
+        },
+        {
+          "until_m": 320,
+          "file": "aeration-deck-2.glb",
+          "bytes": 35896,
+          "sha256": "6304082912d6288244d0c0cc9bc31922bd1b8841051b16dfdb883df1618fbef7",
+          "triangles": 1484
+        },
+        {
+          "until_m": 20000,
+          "file": "aeration-deck-3.glb",
+          "bytes": 10676,
+          "sha256": "9e74606b9dcab4feae2754afed98dd371c74b999bc11e3b130f108d3aed6a39e",
+          "triangles": 368
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -4.742,
+          0.002,
+          -37.952
+        ],
+        [
+          20.243,
+          7.77,
+          -0.276
+        ]
+      ]
+    },
+    {
+      "name": "stepped-process-hall",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "stepped-process-hall-0.glb",
+          "bytes": 376664,
+          "sha256": "346069a66ca696a0a570de9e9418b90f0ef591b57000ddbffb783c77ef766e48",
+          "triangles": 9888
+        },
+        {
+          "until_m": 88,
+          "file": "stepped-process-hall-1.glb",
+          "bytes": 363496,
+          "sha256": "d029b46eb9db2ba7902c0a80f7ee3cc32fe479c74e35aa50e393c7a6703b3d88",
+          "triangles": 9448
+        },
+        {
+          "until_m": 320,
+          "file": "stepped-process-hall-2.glb",
+          "bytes": 30236,
+          "sha256": "b90abc29af7836d9a6d2a09174489f3899eeb087cc1ab2e718baee59c2056ad3",
+          "triangles": 1200
+        },
+        {
+          "until_m": 20000,
+          "file": "stepped-process-hall-3.glb",
+          "bytes": 26188,
+          "sha256": "d5bba028e35d662230171f12ad142fe4544b9b5a37f8be920df21cd2da2544e6",
+          "triangles": 1056
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -15.707,
+          0.002,
+          -21.167
+        ],
+        [
+          4.84,
+          12.503,
+          1.586
+        ]
+      ]
     }
   ]
 }
