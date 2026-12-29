@@ -1,6 +1,7 @@
 """Reusable storefront joinery. X across, Y into the shop, Z up, metres."""
 
 import math
+from pathlib import Path
 from functools import lru_cache
 from collections import defaultdict
 from math import sin, cos, pi
@@ -86,7 +87,7 @@ def ink(body, spacing, resolution, font="OpenSans-SemiBold.ttf"):
     material = bpy.data.materials.get("Ink") or bpy.data.materials.new("Ink")
     ob = lettering(
         body,
-        font=f"~/.worldkit-cache/fonts/{font}",
+        font=Path("~/.worldkit-cache/fonts") / font,
         material=material,
         height=1,
         depth=1,
