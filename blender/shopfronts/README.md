@@ -32,10 +32,108 @@ One input describes one building. Supply a single resolved tenant and frontage. 
 
 Level 0 is visible when the file opens. Switch collections to compare the same building at distance. The intended upper distances are 40, 120 and 400 m, followed by the last mesh. The GLBs are separate downloads. Loading distances are the responsibility of the engine.
 
-The tile set comes from fal PATINA. [tile.json](tile.json) records the prompt and seed. The other textured walls and roofs use the asset store's existing swatches. The script uses WorldKit's Blender lettering helper for all words, including small door notices. Missing glyphs stop the build. The typeface is [Open Sans](https://github.com/googlefonts/opensans), SemiBold version 3.003, cached as `~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf` (SHA-256 `4fe6f82d1d8a383c7cd40b9faf6e9b2f1b3c86065bcfd4d195cccdbc856aaaa0`). The font is not distributed here.
+The tile set comes from fal PATINA. [tile.json](tile.json) records the prompt and seed. The other textured walls and roofs use the asset store's existing swatches. The script uses WorldKit's Blender lettering helper for all words, including small door notices. Missing glyphs stop the build. The typeface is [Open Sans](https://github.com/googlefonts/opensans), SemiBold version 3.003, cached as `~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf` (SHA-256 `4a413711684a9dd564ef0f1c10cb62b5d9f7eb6df2cff962f5341a6ecd5f64ae`). The font is not distributed here.
 
 ## Credits
 
 Original Blender family designs by the WorldKit project, adapted from its apartment and shopfront studies. All lots in the download are fictional. The new glazed ceramic material was generated with fal PATINA. No reference photographs or font files are embedded.
 
 3D assets by Philipp Comans (https://worldkit.build), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Give credit and indicate changes. See [license and attribution](../../README.md).
+
+## Runtime family
+
+The runtime exporter targets facade layout 8. One kit covers all the
+buildings in view at its distance. A block chooses a group of three
+wood paints and matching canvas. The player uses those shared material
+handles on the trim and awnings. It fits signs to the frontage, shop
+window, bracket or awning, and locates upper suite names at the entrance.
+Groups of three bays repeat across tall walls. The source keeps their
+piers inside the module to avoid extra seams between instances.
+The fluted and arched modules use the same grid as the glass elevations.
+A double-sided lantern takes vertical lettering. The tent has a 0.50 m
+run and a 0.78 m fall between the attachment rail and the hanging hem.
+
+For low wooden buildings the four board finishes use the same timber
+grain. Each loft bay includes battens and a pair of sashes. The open
+version leaves its centre clear for a fitted room. A blind changes
+the appearance of an unoccupied bay. An optional 1.60 m louvred
+panel fills tall storeys above the windows. The 3.20 m eave
+sections repeat to the wall ends. A mapped upper walk can carry a line
+of 2.40 m railing sections with separate end returns. The player fits
+the rail to a measured span. These parts stop at the third level of detail.
+
+The close libraries also supply a stepped cinema canopy, sectional
+service doors, raised and closed roller shutters and alternate walls behind the display shelves. Fit these
+at the same distances as their shops. The 25 additional product groups
+in `merchandise.py` include instruments, bolts of fabric, fish counters,
+exercise mats, tattoo equipment and vehicles. A group can serve many
+kinds of business. Both close levels need each mapped product key and
+each character of every sign in its selected face or the shared set.
+
+A further 25 groups cover service counters, offices, performance
+venues, education and regional dishes. The closest library also
+groups repeated opaque finishes on the products and the walls behind
+them. Shared surface maps retain their UVs, normals and roughness.
+The exporter links finished objects to the Blender scene in one pass
+to avoid updating the scene for every individual glyph.
+
+The [room openings and finishes](interiors.py) and [furniture](furniture.py)
+use the same four files. A pedestal table, a chair, a place setting and a
+pendant are separate pieces. A whole seating arrangement never needs a
+download. The player fits the shell to a safe rectangle inside the lot
+and moves the furniture at its original scale. The pivot of a loose piece
+is its contact point on the floor or table. Both table tops are 0.758 m
+high. Stretch only the pendant cord to meet the ceiling.
+
+The closest two levels share cross-back and bentwood chairs, a channel
+banquette, square and round tables, a host stand, half curtains, a pendant
+and its cord, and three potted plants. Only the closest level has table
+service, coffee cups, wine bottles and flowers. The other two levels show
+the facade alone. A private venue has double doors, screening and a
+programme case or paper bills. No performance equipment sits in the window.
+
+At the two middle levels, opaque details on a common finish share one
+material through linear vertex colours. Display glass, lights, canvas
+and lettering keep independent materials. The distant street window
+bank replaces individual displays beyond 95 m.
+
+Run `python runtime.py "$WORLDKIT"` from this folder with the same environment plus Pillow and the harness with the packed structure writer. The command regenerates four shared GLBs under `models/structures` and registers one `street-front` variant in the catalogue. The example downloads remain stand-alone Blender studies.
+
+This layout supports multiple entrances and display windows around an irregular footprint. The two unit right triangles in `elevation.py` cover a mapped roof triangle when scaled about the foot of its altitude. This keeps roof holes open. Window wells and doors use their own street elevations. `merchandise.py` supplies the product and fitting inserts that supplement the original shop catalogue. A display name describes a reusable group of objects. The map and game decide which groups to put behind each pane. No business name or logo is part of these inserts.
+
+The player selects one library by camera distance to the lot. From near to far the limits are 35, 95, 220 and 2000 metres. Each component can span multiple material slots. The material name has the form `component:paintL` where the digit L identifies the original authored level. Each repeated part uses the same mesh and material handles. The front faces Blender -Y. Unit walls start at their lower left street corner and extend inward along +Y. The storefront inserts and apartment windows are centred at their sill.
+
+The two closest levels use the shared Blender lettering helper. Alongside Open Sans SemiBold, cache these two files from Google Fonts in the same directory before export.
+
+| File | SHA-256 |
+| --- | --- |
+| [Arvo-Bold.ttf](https://github.com/google/fonts/blob/main/ofl/arvo/Arvo-Bold.ttf) | `6239b2edee762db0ab99343137c9ba15ae81fc843da2e76a0a395781748cc21f` |
+| [Anton-Regular.ttf](https://github.com/google/fonts/blob/main/ofl/anton/Anton-Regular.ttf) | `a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab` |
+
+The player chooses Open Sans (`sans`), Arvo (`slab`) or Anton (`narrow`) from the high byte of each tenant seed modulo three. Both levels share that choice. Each key, such as `lettersans-65-690`, gives the face, Unicode scalar and advance in thousandths of an em. Names come from the map. No brand art, photographs or per-address textures are packed. The ceramic base uses the generated tile described in `tile.json`.
+
+The two sign levels also carry a shared set of individual characters outside these three alphabets. They use the first typeface covering each character, then WenQuanYi Zen Hei for additional scripts. The source is face 0 of the WenQuanYi Zen Hei collection (SHA-256 `79c18ebe7b811951e8311bad7103ebeae8c337ed9988ea69e8a78a66cfe029b9`). Save the following font in the same cache as the other faces. Its SHA-256 is `1bbcaef30e66219dbbe2d8e361a60825fa9a0f017777167d3333a8e946a0d4b0`.
+
+```py
+from fontTools.ttLib import TTFont
+from pathlib import Path
+with TTFont("wqy-zenhei.ttc", fontNumber=0, recalcTimestamp=False) as font:
+    font.save(Path.home()/".worldkit-cache/fonts/WenQuanYiZenHei.ttf")
+```
+
+To extend the shared alphabet, pipe map extracts through [sign-characters.mjs](sign-characters.mjs) before running the exporter. Review the result and the per-file size check before committing. The output is a sorted union of Unicode numbers with the current inventory. No names, coordinates or feature identifiers are saved. The exporter stops on an unsupported glyph.
+
+```sh
+osmium export --geometry-types point,polygon -f geojsonseq "$OSM" | node sign-characters.mjs "$WORLDKIT" > "$OUTPUT/codes.json"
+cp "$OUTPUT/codes.json" sign-characters.json
+python runtime.py "$WORLDKIT"
+node --test runtime.test.mjs family.test.mjs levels.test.mjs
+```
+
+A shared entrance has a glazed leaf, a brass directory and display windows. A shop mapped upstairs keeps its own window opening, glass and furnishings. The directory lists tenants that have no street window. Business fixtures and lettering are present at the two nearest levels, with fine print on the directory at the nearest level only.
+
+### Shared surface maps
+
+The first two levels reuse the asset store’s fal PATINA swatches for grain, painted siding, mineral walls, paint, zinc, brick, cloth and dusty glass, plus the glazed tile above. The exporter centres the luminance of tintable finishes before applying the component paint. Grout and glaze keep their original colour. Each image occurs once within its GLB, including when several components have the same finish.
+
+At 35 m and closer, the kit includes colour, tangent-space normal and roughness maps. Roughness is in the green channel and blue is white so the material’s metallic factor controls metalness. The next level uses a separate 96 px colour preview. The two farthest levels use constant colours. Lettering stays solid. The exporter projects faces in metres using the swatch repeat. The player adjusts the repeat on stretched unit boxes in quarter-octave increments so similar spans share geometry. The size of each placed building stays exact.
