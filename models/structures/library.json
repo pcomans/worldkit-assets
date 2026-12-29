@@ -11429,29 +11429,29 @@
       "lods": [
         {
           "file": "street-front-0.glb",
-          "bytes": 10457544,
-          "sha256": "e5d0f00c3682bf4ee3753d1cd11d05cb8d13a7bb280ce472f5ed1ef698243155",
+          "bytes": 9631976,
+          "sha256": "8c4be3f17e7dd94f5779e0cd1deadcd4bb337ae6deeb40cb41d464d5541a4c16",
           "triangles": 273511,
           "until_m": 35
         },
         {
           "file": "street-front-1.glb",
-          "bytes": 4083756,
-          "sha256": "aa4a3d225f5ac7e342fa684f34a368629e8e9e9780f8a6d6f16aaf2d45992711",
+          "bytes": 3893368,
+          "sha256": "5220da930233054dbfcc6bfd082832b4f0c0e32eb69d5d54bb33a2d6512e1a2a",
           "triangles": 113472,
           "until_m": 95
         },
         {
           "file": "street-front-2.glb",
-          "bytes": 100744,
-          "sha256": "47352f56b4c30be58cb43f1c499fc1d0af4c2222333177349ba6527bd4227812",
+          "bytes": 75840,
+          "sha256": "683db251bc3140a0bb49b04077750fd6d292d37d681332bfb27f932d829377ef",
           "triangles": 2084,
           "until_m": 220
         },
         {
           "file": "street-front-3.glb",
-          "bytes": 12884,
-          "sha256": "36b6d8dc79c6a76514c02af9a9c0ee042d37666331e6ef48a8e7a2e3bc2d56e2",
+          "bytes": 6176,
+          "sha256": "528f02d89cd12f36aba6a117cf928d94a6029ab25ee46b0f5e5771b9bd0785bd",
           "triangles": 182,
           "until_m": 2000
         }
