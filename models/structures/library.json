@@ -5722,6 +5722,168 @@
       ]
     },
     {
+      "name": "terrace-chair",
+      "config": {
+        "family": "furniture",
+        "width": 0.48,
+        "depth": 0.52,
+        "item": "chair"
+      },
+      "lods": [
+        {
+          "until_m": 10,
+          "file": "terrace-chair-0.glb",
+          "bytes": 116048,
+          "sha256": "d7298e3ab691a9a2be23c4d411aab7a2a90a40c57fbefa86b6e7e643dbb4b68e",
+          "triangles": 2300
+        },
+        {
+          "until_m": 32,
+          "file": "terrace-chair-1.glb",
+          "bytes": 21636,
+          "sha256": "09388c38b7672024521a27e29e215e02f068853430b01a43a4b34dec6881f489",
+          "triangles": 252
+        },
+        {
+          "until_m": 73,
+          "file": "terrace-chair-2.glb",
+          "bytes": 3724,
+          "sha256": "18a3b6d13743bf172793a4a102849942ab2a14d08d94ae1db0eeea42a64430a8",
+          "triangles": 48
+        },
+        {
+          "until_m": 150,
+          "file": "terrace-chair-3.glb",
+          "bytes": 3724,
+          "sha256": "18a3b6d13743bf172793a4a102849942ab2a14d08d94ae1db0eeea42a64430a8",
+          "triangles": 48
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            0,
+            0.435,
+            0
+          ],
+          "size_m": [
+            0.48,
+            0.87,
+            0.52
+          ]
+        }
+      ]
+    },
+    {
+      "name": "terrace-table",
+      "config": {
+        "family": "furniture",
+        "width": 0.82,
+        "depth": 0.82,
+        "item": "table"
+      },
+      "lods": [
+        {
+          "until_m": 10,
+          "file": "terrace-table-0.glb",
+          "bytes": 23852,
+          "sha256": "f9731bcf71380c6aa6d98ae270f4f4db9272e28b8567701baf719c3e090615af",
+          "triangles": 476
+        },
+        {
+          "until_m": 32,
+          "file": "terrace-table-1.glb",
+          "bytes": 19732,
+          "sha256": "b336719559e2873058c00f116def3e3c5c7eb46e5eaea7855f2f353df1fd7431",
+          "triangles": 252
+        },
+        {
+          "until_m": 73,
+          "file": "terrace-table-2.glb",
+          "bytes": 4968,
+          "sha256": "c7131f0dd89eef4f21e4fd759a0db4dc37233b6edf0566a23833ba0e6c6f84c1",
+          "triangles": 92
+        },
+        {
+          "until_m": 150,
+          "file": "terrace-table-3.glb",
+          "bytes": 4232,
+          "sha256": "bb9c171254c9327444159e0769ca930f100d43e8e624b074a557b119e078607b",
+          "triangles": 60
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            0,
+            0.383,
+            0
+          ],
+          "size_m": [
+            0.82,
+            0.766,
+            0.82
+          ]
+        }
+      ]
+    },
+    {
+      "name": "terrace-parasol",
+      "config": {
+        "family": "furniture",
+        "width": 2.7,
+        "depth": 2.7,
+        "item": "parasol"
+      },
+      "lods": [
+        {
+          "until_m": 10,
+          "file": "terrace-parasol-0.glb",
+          "bytes": 32844,
+          "sha256": "6665809c8d22bcd61314aaf7e3dd8e5560f8c58bf06ec1e915143bbc67c145d7",
+          "triangles": 604
+        },
+        {
+          "until_m": 32,
+          "file": "terrace-parasol-1.glb",
+          "bytes": 13484,
+          "sha256": "5f37d887a8ffaf1cffafcb1573639dd479163e3d4816815bb855afb9f4d33e0d",
+          "triangles": 320
+        },
+        {
+          "until_m": 73,
+          "file": "terrace-parasol-2.glb",
+          "bytes": 8412,
+          "sha256": "f0f251e4b60762b87292f35f852441aaea21e1833ed52ad96e340635d452cc60",
+          "triangles": 136
+        },
+        {
+          "until_m": 150,
+          "file": "terrace-parasol-3.glb",
+          "bytes": 7964,
+          "sha256": "52f44e63aa8fac405d0b6e2825939eafc59b08e60a42f090d65bf3578cdb7b6d",
+          "triangles": 120
+        }
+      ],
+      "collision": [
+        {
+          "shape": "box",
+          "centre_m": [
+            0,
+            1.05,
+            0
+          ],
+          "size_m": [
+            0.56,
+            2.1,
+            0.56
+          ]
+        }
+      ]
+    },
+    {
       "name": "cathedral-of-saint-mary-of-the-assumption",
       "config": {
         "family": "landmark"
@@ -10875,30 +11037,30 @@
         {
           "until_m": 55,
           "file": "salesforce-transit-center-0.glb",
-          "bytes": 10203244,
-          "sha256": "26c072c0483e6cd3f09fcd636ad8f19aaa52c634f08f942a8c91c83416cb6158",
-          "triangles": 299880
+          "bytes": 9293672,
+          "sha256": "1f82aa55ae9f5be656b8d0a6cbbf180aefde0f616e6e5d0c1cfcc25910597f0d",
+          "triangles": 251944
         },
         {
           "until_m": 215,
           "file": "salesforce-transit-center-1.glb",
-          "bytes": 4362720,
-          "sha256": "94261903669e18c29b2010a6e52c1c1b2120d3ddd6dbe69a8db88a99c84c4b4f",
-          "triangles": 125392
+          "bytes": 4231972,
+          "sha256": "3a968f243d76da07166916b641a8d9d8a7210f6f0b3d788c9ae9a4c14ce8c05a",
+          "triangles": 113044
         },
         {
           "until_m": 750,
           "file": "salesforce-transit-center-2.glb",
-          "bytes": 730056,
-          "sha256": "4d85ee718c88391dd5d765588b237087b0415fb690f402d0d79ea1943cf5ac0c",
-          "triangles": 27396
+          "bytes": 933724,
+          "sha256": "5692618516132c556ca280ec84ba211c0f22e7fc0160611d59485e1ed4415196",
+          "triangles": 30644
         },
         {
           "until_m": 20000,
           "file": "salesforce-transit-center-3.glb",
-          "bytes": 360076,
-          "sha256": "06552b70d737acefa54896a6ea64c4babc834929a07a4f7f1d9cccbbbf27e0c5",
-          "triangles": 13008
+          "bytes": 274972,
+          "sha256": "bf0c4030fcc1ef786b472f40cb224f88d7fa2b7bab3477178d5bf65da817b255",
+          "triangles": 9192
         }
       ],
       "collision": [],
@@ -10910,7 +11072,7 @@
         ],
         [
           38.657,
-          50.848,
+          41.628,
           -1.219
         ]
       ]
