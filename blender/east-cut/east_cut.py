@@ -126,6 +126,7 @@ def support(i):
             pipe(P,(x,y,CROWN-.985),(x,y+direction*DEPTH*.437,CROWN-.542+direction*.035),.071,n//2)
         curve(P,lambda t:(x,t*DEPTH,CROWN-.56*(2*t-1)**2+.074*t-.104),[20,12,6][L],.084,min(12,n))
     if L>=2:return
+    post(AL,x,y,CROWN-.61,CROWN-.486,.189,n)
     post(S,x,y,.604,.73,.205,n)
     post(AL,x,y,CROWN-1.175,CROWN-.924,.197,n)
     post(P,x,y,CROWN-.345,CROWN-.228,.229,n)
@@ -157,10 +158,22 @@ def fixtures(i):
     box(S,x,y,CROWN-.344,PITCH-.018,.157,.162)
     curve(P,lambda u:sheet(i,u,1,-.086),[18,10,5][L],.058,8)
     if L>=2:return
+    # Tie rods terminate in clevises under each hem and a collar on the post.
+    def rod(j,d):
+        k=i+(j+1)//2
+        a=(.17+k*(PITCH*BAYS-.34)/BAYS,y,CROWN-.558)
+        edge=sheet(i,.5,(d+1)/2)
+        return a,(x+j*.095,edge[1]-d*.094,edge[2]-.136)
     for j in [-1,1]:
         for d in [-1,1]:
-            pipe(AL,(x+j*PITCH*.468,y,CROWN-.49),
-                 (x+j*.167,y+d*DEPTH*.364,CROWN-.497+d*.014),.021,6)
+            a,b=rod(j,d)
+            pipe(AL,a,b,.021,6)
+            box(P,b[0],b[1],b[2]-.041,.086,.134,.195)
+            if not L:
+                pipe(IRON,(b[0]-.067,b[1],b[2]),(b[0]+.067,b[1],b[2]),.027,8)
+    for d in [-1,1]:
+        e=sheet(i,.5,(d+1)/2)
+        box(AL,x,e[1]-d*.071,e[2]-.074,.36,.198,.056)
     group('Pendant lamps %02d' % (i+1))
     for j in [-1,1]:
         u=x+j*PITCH*.236
@@ -178,8 +191,7 @@ def fixtures(i):
         pipe(AL,p,(p[0],p[1]+.071,p[2]-.057),.015,6)
     for j in [-1,1]:
         for h in [-1,1]:
-            a=(x+j*PITCH*.468,y,CROWN-.49)
-            b=(x+j*.167,y+h*DEPTH*.364,CROWN-.497+h*.014)
+            a,b=rod(j,h)
             def pt(t):return tuple(p+(q-p)*t for p,q in zip(a,b))
             pipe(AL,pt(.13),pt(.21),.041,6)
             for t in [.128,.208]:pipe(IRON,pt(t),pt(t+.009),.046,6)

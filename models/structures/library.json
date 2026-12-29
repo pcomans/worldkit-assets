@@ -11282,16 +11282,16 @@
         {
           "until_m": 24,
           "file": "east-cut-two-bay-0.glb",
-          "bytes": 616184,
-          "sha256": "6d67c67a89912c649d4a859c7fee4571f25975105408cfb830a1a3ef78931676",
-          "triangles": 14436
+          "bytes": 637404,
+          "sha256": "00ba636d9bd93fd0f0ae9d25fbfeaee7b6e8417c9af15f3181337417c2fe23a3",
+          "triangles": 15176
         },
         {
           "until_m": 88,
           "file": "east-cut-two-bay-1.glb",
-          "bytes": 231208,
-          "sha256": "1967afe1f2e0642170d03ecea42c4066bdc48d944f8cbe13ce0c98abc5afd1dd",
-          "triangles": 5088
+          "bytes": 240860,
+          "sha256": "1e7b3b1c347811f081e1c1cbc24303bbe85da2bf7a6a77b62e50e72941d32eb7",
+          "triangles": 5412
         },
         {
           "until_m": 320,
@@ -11331,16 +11331,16 @@
         {
           "until_m": 24,
           "file": "east-cut-three-bay-0.glb",
-          "bytes": 875316,
-          "sha256": "920dff36c904b1a0a7ea4d843ebf71c0a0ceb9312ad951e1f27a34d44aaadf3b",
-          "triangles": 20736
+          "bytes": 905132,
+          "sha256": "359efb07a5a66025a964284455cbbc8903d3203def9686a628010ee7a9516091",
+          "triangles": 21784
         },
         {
           "until_m": 88,
           "file": "east-cut-three-bay-1.glb",
-          "bytes": 318204,
-          "sha256": "58a956ef1628ddeb0114972dec86b1f03feba4f319d346aa5a19c2a7f2c00589",
-          "triangles": 7300
+          "bytes": 331652,
+          "sha256": "4b9c4b4927aaf47789667dcf61d48f157fa708de12421245208871b238924665",
+          "triangles": 7756
         },
         {
           "until_m": 320,
@@ -11365,7 +11365,7 @@
           -5.275
         ],
         [
-          18.479,
+          18.478,
           5.466,
           0.032
         ]
@@ -11380,29 +11380,29 @@
         {
           "until_m": 24,
           "file": "treasure-island-row-0.glb",
-          "bytes": 372572,
-          "sha256": "37c732440a9f728f73b9c8d7ae057817bee8dab52355319e1d1d3c87ecff590a",
+          "bytes": 370468,
+          "sha256": "3416d55e6197d9b5055f5f77ed50050454f770fc4a7a54d0bf290940446d79a2",
           "triangles": 9664
         },
         {
           "until_m": 88,
           "file": "treasure-island-row-1.glb",
-          "bytes": 266184,
-          "sha256": "48d16cfb4923d87d1dfedff5c1cddb57e10135b4a7657a220bac2bc828dfb2d0",
+          "bytes": 264080,
+          "sha256": "37a4e08e255a5dd538d153d01895ea4245517f571ebf188929501127749213a6",
           "triangles": 5992
         },
         {
           "until_m": 320,
           "file": "treasure-island-row-2.glb",
           "bytes": 95472,
-          "sha256": "aaa3d87810678fbcce1e3c4589a34d775faa65b589f4ed8a635e1c073ffceb33",
+          "sha256": "402102b07aae8e3972dc6b4a2a31b74c3dd79e139d6fded8a2a3f8c1469290be",
           "triangles": 3760
         },
         {
           "until_m": 20000,
           "file": "treasure-island-row-3.glb",
-          "bytes": 25040,
-          "sha256": "927662a4b971685a033d293f5351d5118b3a08b4dc3b63b7effc50050105ab4d",
+          "bytes": 25044,
+          "sha256": "21b754a9f42951ed3151035c5ae577270463d32cae1f4030db41b0fca428a33e",
           "triangles": 808
         }
       ],
