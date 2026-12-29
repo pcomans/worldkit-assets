@@ -917,28 +917,34 @@ def tattoo(m):
 
 
 def beauty(m):
-    # Eau de parfum, square caps, tall tonics and squat powder jars.
+    # Salon retail fixture. Keep one product line together on each step,
+    # from low jars to amber pumps and tall cartons in the back.
     for j in range(3):
-        z = 0.405 + j * 0.251
-        y = 0.294 + 0.225 * j
-        m.slab("peach", 0, y, 0, 1.158, 0.225, z)
-        m.slab("brass", 0, y - 0.115, z - 0.027, 1.158, 0.012, 0.024)
-        for i in range(5 if not m.L else 3):
-            x = (i - (2 if not m.L else 1)) * (0.208 if not m.L else 0.36)
-            c = ("coral", "silver", "wine", "chalk", "honey")[(2 * j + i) % 5]
-            h = 0.137 + ((j + 2 * i) % 3) * 0.073
-            w = 0.145 if i % 2 else 0.108
-            m.slab(c, x, y, z, w, 0.127, h)
-            m.slab("brass" if i % 3 else "iron", x, y, z + h, 0.072, 0.081, 0.054)
-            if not m.L:
-                m.pane(
-                    "chalk" if c != "chalk" else "wine",
-                    x - w * 0.365,
-                    x + w * 0.365,
-                    y - 0.065,
-                    z + h * 0.34,
-                    z + h * 0.68,
-                )
+        z = 0.471 + j * 0.175
+        y = 0.308 + 0.217 * j
+        m.slab("walnut", 0, y, 0.068, 1.157, 0.216, z - 0.088)
+        m.slab("linen", 0, y, z - 0.021, 1.17, 0.22, 0.021)
+        m.slab("brass", 0, y - 0.11, z - 0.042, 1.158, 0.011, 0.014)
+        n = 4 if m.L else 6
+        for i in range(n):
+            x = (i - (n - 1) * 0.5) * 1.043 / n
+            if j == 0:
+                c = "stoneware" if i < n // 2 else "linen"
+                m.rail(c, (x, y, z), (x, y, z + 0.089), 0.067, 6 if m.L else 9, 0.074)
+                m.rail("umber", (x, y, z + 0.089), (x, y, z + 0.112), 0.074, 6 if m.L else 9)
+            elif j == 1:
+                h = z + 0.173
+                m.rail("bottle", (x, y, z), (x, y, h), 0.052, 6 if m.L else 9)
+                m.rail("bottle", (x, y, h), (x, y, h + 0.03), 0.052, 6 if m.L else 9, 0.021)
+                m.rail("iron", (x, y, h + 0.03), (x, y, h + 0.084), 0.021, 6)
+                if not m.L:
+                    m.pane("parchment", x - 0.033, x + 0.033, y - 0.053, z + 0.037, h - 0.034)
+                    m.slab("iron", x - 0.019, y, h + 0.081, 0.092, 0.025, 0.017)
+            else:
+                h = 0.279 if i < n // 2 else 0.231
+                m.slab("moss" if i < n // 2 else "oxhide", x, y, z, 0.117, 0.11, h)
+                m.pane("parchment", x - 0.043, x + 0.043, y - 0.056, z + 0.102, z + 0.174)
+    m.slab("umber", 0, 0.525, 0, 1.092, 0.578, 0.069)
 
 
 def spa(m):
@@ -1194,6 +1200,74 @@ def rolls(m):
             z = 0.138 + 0.241 * j
             medallion(m, ("rust", "peach", "indigo", "silver")[(i + j) % 4], x, 0.218, z, 0.134, 0.386)
             medallion(m, "shade", x, 0.206, z, 0.047)
+
+
+def bolts(m):
+    # Draper's rack. The oval spines of the folded cloth face the aisle.
+    # Stagger their edges and leave the occasional gap for a bolt in use.
+    m.slab("umber", 0, 0.827, 0.035, 1.14, 0.028, 1.816)
+    for side in (-1, 1):
+        m.slab("walnut", side * 0.581, 0.509, 0, 0.038, 0.667, 1.905)
+    for j in range(5):
+        z = 0.086 + j * 0.441
+        m.slab("oak", 0, 0.497, z, 1.142, 0.658, 0.034)
+        if not m.L:
+            m.pane("brass", -0.562, 0.562, 0.167, z + 0.019, z + 0.027)
+    shades = ("moss", "linen", "jade", "indigo", "oxhide", "peach", "wine", "chalk")
+    for j in range(4):
+        for i in range(3):
+            n = 2 if m.L else 3 + int((j + 2 * i) % 4 != 1)
+            for k in range(n):
+                x = (i - 1) * 0.372 + 0.008 * ((i + 5 * k + j) % 3 - 1)
+                y = 0.201 + 0.019 * ((k + 2 * j + i) % 4)
+                h = 0.166 if m.L else 0.091
+                z = 0.12 + j * 0.441 + k * h
+                c = shades[(5 * j + 2 * k + i) % len(shades)]
+                if m.L:
+                    m.slab(c, x, y + 0.252, z, 0.34, 0.504, h - 0.008)
+                    continue
+                profile = ((0.023, 0), (0.54, 0), (0.54, h), (0.023, h), (0, 0.069), (0, 0.022))
+                m.sweep(c, *[[(x + s, y + d, z + v) for d, v in profile] for s in (-0.171, 0.171)])
+                if (i + k + j) % 3 == 1:
+                    m.pane("parchment", x + 0.065, x + 0.128, y - 0.002, z + 0.018, z + 0.054)
+
+
+def cutting(m):
+    # Cutting bench with a length of cloth spilling over its near edge.
+    # The cut edge curls and falls in loose folds beneath the work surface.
+    for x in (-0.51, 0.51):
+        for y in (0.248, 0.912):
+            m.slab("walnut", x, y, 0, 0.079, 0.079, 0.851)
+    m.slab("oak", 0, 0.58, 0.18, 1.018, 0.609, 0.039)
+    m.slab("walnut", 0, 0.58, 0.76, 1.116, 0.726, 0.094)
+    m.slab("oak", 0, 0.58, 0.85, 1.207, 0.836, 0.067)
+    m.rail("moss", (-0.516, 0.752, 1.004), (0.184, 0.752, 1.004), 0.084, 6 if m.L else 12)
+    m.rail("linen", (-0.538, 0.752, 1.004), (0.206, 0.752, 1.004), 0.033, 6)
+    n = 4 if m.L else 16
+    strips = []
+    for i in range(n + 1):
+        u = i / n
+        x = -0.514 + u * 0.696
+        wave = sin(24 * u + 0.73) * 0.022
+        hem = 0.457 + 0.074 * u + wave * 0.72
+        strips.append([
+            (x, 0.768, 0.921), (x, 0.175, 0.921), (x, 0.151, 0.898),
+            (x, 0.129 + wave, hem + 0.062), (x, 0.128 + wave, hem + 0.043),
+            (x, 0.126 + wave, hem),
+        ])
+    for a, b in zip(strips, strips[1:]):
+        for j in range(5):
+            m.quad("linen" if j == 3 else "moss", a[j], a[j + 1], b[j + 1], b[j])
+    if m.L:
+        return
+    # Tape along the edge and spools of thread on the free end.
+    m.slab("parchment", 0.344, 0.57, 0.919, 0.041, 0.763, 0.004)
+    for i in range(12):
+        m.slab("umber", 0.335, 0.218 + i * 0.062, 0.923, 0.019, 0.006, 0.002)
+    for j, c in enumerate(("oxhide", "indigo", "linen")):
+        y = 0.56 + 0.132 * j
+        turn(m, "walnut", 0.47, y, 0.917, 0.159, 0.031)
+        turn(m, c, 0.47, y, 0.931, 0.129, 0.052, 0.044)
 
 
 def linens(m):
@@ -1976,6 +2050,8 @@ DISPLAYS = [
     luggage,
     tailor,
     rolls,
+    bolts,
+    cutting,
     linens,
     catch,
     grill,

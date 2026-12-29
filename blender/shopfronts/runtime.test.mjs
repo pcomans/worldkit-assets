@@ -266,9 +266,33 @@ test("deep storefront openings stay clear all the way to the shared furniture", 
   }
 });
 
+test("the beauty counter holds small round bottles and dispensers", () => {
+  const bytes = readFileSync(new URL("../../models/structures/street-front-0.glb", import.meta.url));
+  const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+  const pieces = doc.meshes[0].primitives.filter((p) => doc.materials[p.material].name.startsWith("stock-beauty:"));
+  assert.ok(pieces.some((p) => doc.materials[p.material].name.includes("bottle")));
+  assert.ok(pieces.every((p) => doc.accessors[p.attributes.POSITION].max[1] <= 1.15));
+});
+
+test("light mineral walls have a smooth white finish independent of interior plaster", () => {
+  for (const level of [0, 1, 2, 3]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const wall = doc.materials.find((m) => m.name === "plaster:plaster" + level);
+    const pbr = wall.pbrMetallicRoughness;
+    const [red, green, blue] = pbr.baseColorFactor;
+    assert.ok(blue > 0.55 && red - blue < 0.13 && green >= blue, "level " + level);
+    if (level < 2) {
+      const siding = doc.materials.find((m) => m.name === "chalk:chalk" + level);
+      assert.ok(pbr.baseColorTexture);
+      assert.notEqual(pbr.baseColorTexture.index, siding.pbrMetallicRoughness.baseColorTexture.index);
+    }
+  }
+});
+
 test("specialty inserts fit a single shelf bay behind the glass", () => {
   const keys =
-    "banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers motors storage listings cinema arcade tattoo beauty spa yoga herbal humidor paint kitchen guitar toys luggage tailor rolls linens catch grill rotisserie cheese sweets paper waiting rehab vet consult drafts archive shared classroom playroom sparring camera exhibit portraits playbills nightlife flyers session pumps curio booth postcards press coldcase banchan spit brunch simmer salad".split(
+    "banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers motors storage listings cinema arcade tattoo beauty spa yoga herbal humidor paint kitchen guitar toys luggage tailor rolls bolts cutting linens catch grill rotisserie cheese sweets paper waiting rehab vet consult drafts archive shared classroom playroom sparring camera exhibit portraits playbills nightlife flyers session pumps curio booth postcards press coldcase banchan spit brunch simmer salad".split(
       " ",
     );
   for (const level of [0, 1, 2]) {

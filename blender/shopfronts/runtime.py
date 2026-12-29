@@ -115,6 +115,8 @@ for paint, keys in [
 
 
 def surface(key, color):
+    if key in ("stock-bolts", "stock-rolls") and color in ("jade", "indigo", "peach", "wine", "chalk", "rust", "honey"):
+        return "cloth"
     if color in ("walnut", "parquet", "umber", "soffit"):
         return "wood"
     if color in ("moss", "oxhide", "linen"):
@@ -171,10 +173,14 @@ def surface(key, color):
 def swatch(name, level, boards=False):
     # All four board colours use the same weathered paint over wood grain.
     # Leave the coarser grain for exposed timber and other narrow trim.
+    # The wall swatch has a continuous finish. A concrete panel seam
+    # repeating through every plaster patch reads as a structural joint.
+    if name == "mineral":
+        name = "painted_smooth.0"
     folder = root.parents[1] / "textures/swatches" / (name if "." in name else "finish." + name)
     tile = name == "tile"
     repeat = 1.8 if tile else json.loads((folder / "texture.json").read_text())["tile_m"]
-    size = 96 if level else (512 if name in ("tile", "mineral", "wood", "wood_siding.1", "brick.1") else 256)
+    size = 96 if level else (512 if name in ("tile", "painted_smooth.0", "wood", "wood_siding.1", "brick.1") else 256)
 
     def read(channel, pixels):
         path = root / f"tile.{channel}.png" if tile else folder / f"{channel}.png"
@@ -192,7 +198,7 @@ def swatch(name, level, boards=False):
         # their hue. Retain grain, water marks and irregular mineral deposits.
         gray = ImageOps.grayscale(base)
         mean = ImageStat.Stat(gray).mean[0]
-        contrast = 0.68 if boards else {"mineral": 1.45, "wood": 1.8, "glass": 1}.get(name, 1.4)
+        contrast = 0.68 if boards else {"painted_smooth.0": 2.4, "wood": 1.8, "glass": 1}.get(name, 1.4)
         base = gray.point(lambda x: 224 + (x - mean) * contrast).convert("RGB")
     colour = encode(base, "JPEG")
     if level:
@@ -252,7 +258,10 @@ def emit(key, groups, level):
             and key not in paints
             and key not in ("tile", "roofL", "roofR")
         )
-        paint = [srgb(c / 255) for c in bytes.fromhex(paints[color])]
+        # Exterior render is limewashed. Keep the warmer plaster colour
+        # for frames, masonry details and the insides of the rooms.
+        tint = "d7d4cd" if key == "plaster" else paints[color]
+        paint = [srgb(c / 255) for c in bytes.fromhex(tint)]
         if level < 2 and not key.startswith("letter"):
             paint = [1.0] * 3 if key == "tile" else [min(1.0, v / srgb(224 / 255)) for v in paint]
         elif key == "tile":
