@@ -710,7 +710,7 @@ def notices(m):
                 m.pane("chalk", u, u + 0.04, y - 0.004, z - 0.052, z + 0.03)
 
 
-def register(m):
+def terminal(m):
     counter_base(m, 0.949)
     # Cast stand with a glass terminal, customer read-out and card reader.
     edge(m, "iron", 0.123, 0.579, 0.306, 0.227, 0.023, [(0.949, 0), (0.969, 0.012)])
@@ -720,6 +720,10 @@ def register(m):
     m.slab("iron", 0.237, 0.286, 0.948, 0.094, 0.087, 0.088)
     m.rail("slate", (0.175, 0.286, 1.035), (0.299, 0.286, 1.035), 0.078, 6)
     m.slab("glass", 0.237, 0.209, 1.037, 0.104, 0.02, 0.054)
+
+
+def register(m):
+    terminal(m)
     # Nested paper cups, folded takeaway bags and a short stack of menus.
     for i in range(2):
         x = -0.471 + 0.181 * i
