@@ -20,14 +20,22 @@ paints = dict(iron="292b2c", brass="c49552", plaster="b3aa99", slate="565f65",
               chalk="e0ddcf", glass="374651", glazing="85a5b0", oak="885436", shade="423731",
               peach="ce896a", green="34635d", glow="ffe1a0", rust="b64a36",
               brick="b47955", wine="842b39", jade="1a6155", indigo="253957", ochre="a2541f",
-              honey="efac43", sage="86a051", coral="e57670", silver="afb3b3")
+              honey="efac43", sage="86a051", coral="e57670", silver="afb3b3",
+              canvas="255e55", vermilion="bf3b2f", midnight="222b38",
+              seafoam="73b59d", parchment="f5dea6")
 roles = {}
 for paint, keys in [
     ("glass","upperGlass lobbyGlass doorShade farGlass transom glass distant pane glazing window shade"),
     ("chalk","ink sill cornice cream bay trim sash hood surround white lintel panel stripe"),
     ("oak","wood bread crust shelf"),
     ("glow","lamp glow light"),
-    ("green","cloth leaf foliage plant green bottle fabric"),
+    ("green","leaf foliage plant green bottle fabric"),
+    ("canvas","cloth"),
+    ("brass","binding key"),
+    ("slate","paving hem flash steel"),
+    ("glass","mirror screen"),
+    ("iron","frame door base black fascia mullion"),
+    ("honey","item"), ("wine","garment"), ("indigo","accent"), ("shade","earth"),
     ("rust","seat red fruit tomato"),
     ("brass","metal gold pin handle"),
     ("shade","back liner floor"),
@@ -53,7 +61,7 @@ def surface(key, color):
         return "wood_siding.1"
     if key in ("green", "iron", "indigo", "jade", "wine", "ochre"):
         return "wood"
-    if key in ("stripe3","hood","awning") or color in ("green", "rust"):
+    if key in ("canvas", "vermilion", "midnight", "seafoam", "parchment", "stripe3", "hood", "awning", "marquee") or color in ("green", "rust"):
         return "cloth"
     if key.startswith("wood") and color == "slate":
         return "wood"
@@ -106,14 +114,25 @@ def emit(key, groups, level):
     for role, vertices, faces in groups:
         if not faces:
             continue
-        color = role if role in paints else roles.get(role, "iron")
         if role == "edge":
-            color = "oak" if key.startswith("wood") else "slate"
+            color = "oak" if key.startswith("wood") else "chalk" if key == "lightDoor" else "slate"
+        elif role in ("frame", "door") and key in ("lightDoor", "shadePair", "shadeTrio"):
+            color = "slate" if key == "lightDoor" else "iron"
+        elif role in ("frame", "door") and key in ("wood4-2", "splay2"):
+            color = "oak"
+        elif key == "lightDoor" and role == "paving":
+            color = "chalk"
+        elif role == "shade" and key in ("shadeTrio", "shadePair"):
+            color = "plaster"
+        else:
+            color = role if role in paints else roles[role]
         label = key + ":" + color + str(level)
         mat = bpy.data.materials.get(label)
         if mat is None:
             mat = bpy.data.materials.new(label)
             mat.diffuse_color = [srgb(c/255) for c in bytes.fromhex(paints[color])] + [0.15 if color == "glazing" else 1]
+            if color == "glow":
+                mat["emissiveFactor"] = [0.92, 0.55, 0.19]
             mat.roughness = 0.24 if color in ("glass", "glazing") else 0.72
             if level < 2 and not key.startswith("letter"):
                 name = surface(key, color)
@@ -147,7 +166,10 @@ def alphabet(level, face, filename):
             x, z = (g.xMin+g.xMax)/(2*em), (g.yMin+g.yMax)/(2*em)
             v, f = parts.ink(char, 1, 3 if not level else 1, filename)
             advance = round(1000*font["hmtx"][glyph][0]/em)
-            emit(f"letter{face}-{ord(char)}-{advance}", [("chalk", [(x+a*height,-c*0.055,z+b*height) for a,b,c in v], f)],level)
+            # The same four solid paints serve all glyphs. Sampling them here
+            # keeps the palette in the file without another copy of the text.
+            ink = ("chalk", "iron", "wine", "honey")[ord(char) % 4]
+            emit(f"letter{face}-{ord(char)}-{advance}", [(ink, [(x+a*height,-c*0.055,z+b*height) for a,b,c in v], f)],level)
 
 
 def level_file(level, reach):
@@ -155,8 +177,9 @@ def level_file(level, reach):
     # A unit of wall has its origin at the lower left corner of the front.
     for key in ["roofL","roofR"]:
         emit(key, elevation.roof(level, key=="roofL"),level)
-    for color in ["plaster","slate","chalk","iron","green","peach","tile","brick","indigo","wine","jade","ochre"]:
-        if level==3 and color=="tile":
+    for color in ["plaster","slate","chalk","iron","green","peach","tile","brick","indigo","wine","jade","ochre",
+                  "canvas","vermilion","midnight","seafoam","parchment"]:
+        if level==3 and color in ("tile", "canvas", "vermilion","midnight","seafoam","parchment"):
             continue
         m = parts.Mesh(level)
         m.box("chalk" if color == "tile" else color,0,1,0,1,0,1)
@@ -170,6 +193,12 @@ def level_file(level, reach):
             emit(key, parts.make(key,shop[key],level),level)
         for label, key in [("awning","canvas3"), ("hood","hood3"), ("roller","roller4-2")]:
             emit(label, parts.make(key,shop[key],level),level)
+        emit("marquee", elevation.marquee(level), level)
+        lighter = dict(shop["shallow2"], leaf=1.21, notice="hours", head=2.38, depth=0.425)
+        emit("lightDoor", parts.make("shallow2", lighter, level), level)
+        for unit, amount in (("pair", 0.56), ("trio", 0.38)):
+            c = dict(house[unit], shade=amount)
+            emit("shade"+unit.title(), apartments.make(unit, c, level), level)
         emit("fanlight", elevation.fanlight(level),level)
         for key in ("blind", "curtain"):
             emit(key, elevation.blind(level,key=="curtain"),level)
@@ -177,6 +206,8 @@ def level_file(level, reach):
         if not level:
             emit("gate", parts.make("gate4-2",shop["gate4-2"],level),level)
         emit("lamp",elevation.lamp(level),level)
+        for kind in ("Cafe","Dining","Shop","Studio"):
+            emit("back"+kind, elevation.backdrop(level, kind), level)
         for key in shop:
             if key.startswith(("stock-","blade-")) or key in ("pot","menu"):
                 emit(key, parts.make(key,shop[key],level),level)

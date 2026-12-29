@@ -98,3 +98,40 @@ test("a single small kit covers nonrectangular roofs, stepped shopfronts and mer
     }
   }
 });
+
+test("shopfront trim, cloth and ink can change colour without another copy of each mesh", () => {
+  for (const level of [0, 1, 2]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const parts = new Set(doc.materials.map(m => m.name.split(":")[0]));
+    for (const key of ["canvas", "vermilion", "midnight", "seafoam", "parchment", "marquee", "shadePair", "shadeTrio", "lightDoor"]) {
+      assert.ok(parts.has(key), key);
+    }
+    const pigments = new Set();
+    for (const key of ["canvas", "vermilion", "midnight", "seafoam", "parchment"]) {
+      const [material] = doc.materials.filter(m => m.name.startsWith(key + ":"));
+      pigments.add(material.pbrMetallicRoughness.baseColorFactor.join(","));
+    }
+    assert.equal(pigments.size, 5);
+    for (const key of ["stripe3", "hood", "awning"]) {
+      assert.equal(doc.materials.filter(m => m.name === key + ":canvas" + level).length, 1, key);
+    }
+    for (const key of ["backCafe", "backShop", "backStudio", "backDining"]) {
+      assert.equal(parts.has(key), level < 2, key);
+    }
+  }
+});
+
+test("lamps and shelf lights retain warm emission in the two display levels", () => {
+  for (const level of [0,1]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const lamps = doc.materials.filter(m => m.name.endsWith(":glow" + level));
+    assert.ok(lamps.length > 2);
+    for (const light of lamps) {
+      const [r,g,b] = light.emissiveFactor ?? [];
+      assert.ok(r > g && g > b && b > 0 && r <= 1, light.name);
+    }
+    assert.ok(doc.materials.every(m => !m.emissiveFactor || lamps.includes(m)));
+  }
+});
