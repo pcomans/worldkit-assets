@@ -3,6 +3,7 @@
 from math import cos, pi, sin
 
 from parts import Mesh
+from retail import editions, lamps, reception, records
 
 
 def turn(m, color, x, y, z, height, radius, top=None):
@@ -264,19 +265,6 @@ def workbench(m):
         m.slab("slate", x, 0.84, h + 0.483, 0.144, 0.064, 0.083)
     m.slab("rust", -0.214, 0.44, z, 0.43, 0.26, 0.172)
     m.slab("iron", -0.214, 0.44, z + 0.164, 0.443, 0.265, 0.047)
-
-
-def reception(m):
-    z = table(m, 0.51)
-    m.slab("iron", -0.18, 0.6, z, 0.084, 0.104, 0.21)
-    m.slab("slate", -0.18, 0.60, z + 0.12, 0.59, 0.084, 0.39)
-    m.slab("iron", -0.18, 0.55, z + 0.156, 0.491, 0.031, 0.307)
-    for i in range(3):
-        m.slab(["chalk", "indigo", "chalk"][i], 0.36, 0.51, z + i * 0.06, 0.27, 0.29, 0.052)
-    for x in (-0.29, 0.29):
-        m.slab("oak", x, 1, 1.13, 0.42, 0.036, 0.42)
-        m.slab("chalk", x, 0.978, 1.16, 0.36, 0.016, 0.36)
-        m.slab("jade", x, 0.966, 1.28, 0.24, 0.01, 0.087)
 
 
 def nails(m):
@@ -734,15 +722,6 @@ def computers(m):
     if not m.L:
         for i in range(4):
             m.slab("jade", 0, 0.771, 1.259 + 0.095 * i, 0.57 - i * 0.076, 0.009, 0.064)
-
-
-def records(m):
-    for row, z in rack(m, [0.293, 0.691, 1.103]):
-        for i in range(3):
-            x = (i - 1) * 0.342
-            m.slab(["honey", "jade", "coral", "chalk"][(row * 3 + i) % 4], x, 0.591, z, 0.311, 0.079, 0.321)
-            m.rail("iron", (x, 0.521, z + 0.159), (x, 0.556, z + 0.159), 0.138, 9 if m.L else 16)
-            m.rail("chalk", (x, 0.51, z + 0.159), (x, 0.529, z + 0.159), 0.044, 8)
 
 
 def medallion(m, paint, x, y, z, radius, depth=0.019):
@@ -2047,6 +2026,8 @@ DISPLAYS = [
     kitchen,
     guitar,
     toys,
+    editions,
+    lamps,
     luggage,
     tailor,
     rolls,

@@ -309,9 +309,37 @@ test("light mineral walls have a smooth white finish independent of interior pla
   }
 });
 
+test("merchandise islands leave a view through the store and lamps vary in height", () => {
+  for (const level of [0, 1]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const height = (key) =>
+      Math.max(
+        ...doc.meshes[0].primitives
+          .filter((p) => doc.materials[p.material].name.startsWith("stock-" + key + ":"))
+          .map((p) => doc.accessors[p.attributes.POSITION].max[1]),
+      );
+    for (const key of ["shop0", "editions", "reception", "records"]) {
+      assert.ok(height(key) >= 0.8 && height(key) <= 1.32, key + " sightline");
+    }
+    assert.ok(height("shop1") > 1.42, "tall stock goes further inside");
+    assert.ok(height("lamps") > 1.5, "floor standard");
+    if (level === 0) {
+      for (const finish of ["glass0", "finish-wood0"]) {
+        for (const key of ["stock-orders", "stock-checkout"]) {
+          assert.ok(
+            doc.materials.some((m) => m.name === key + ":" + finish),
+            key + " " + finish,
+          );
+        }
+      }
+    }
+  }
+});
+
 test("specialty inserts fit a single shelf bay behind the glass", () => {
   const keys =
-    "banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers motors storage listings cinema arcade tattoo beauty spa yoga herbal humidor paint kitchen guitar toys luggage tailor rolls bolts cutting linens catch grill rotisserie cheese sweets paper waiting rehab vet consult drafts archive shared classroom playroom sparring camera exhibit portraits playbills nightlife flyers session pumps curio booth postcards press coldcase banchan spit brunch simmer salad".split(
+    "editions lamps reception shop0 shop1 checkout clothing1 books banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers motors storage listings cinema arcade tattoo beauty spa yoga herbal humidor paint kitchen guitar toys luggage tailor rolls bolts cutting linens catch grill rotisserie cheese sweets paper waiting rehab vet consult drafts archive shared classroom playroom sparring camera exhibit portraits playbills nightlife flyers session pumps curio booth postcards press coldcase banchan spit brunch simmer salad".split(
       " ",
     );
   for (const level of [0, 1, 2]) {

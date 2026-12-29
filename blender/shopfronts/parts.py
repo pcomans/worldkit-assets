@@ -475,25 +475,15 @@ def display(m, c):
             yield j, z
 
     product = ["item", "cream", "gold", "red", "paper", "leaf", "seat"]
-    if use == "checkout":
-        s("metal", 0, 0.57, 0.02, w, 0.59, 0.54)
-        s("black", 0, 0.57, 0.56, w, 0.56, 0.04)
-        s("chrome", -0.28, 0.57, 0.60, 0.068, 0.065, 0.397)
-        s("black", -0.28, 0.56, 0.94, 0.431, 0.09, 0.262)
-        s("screen", -0.28, 0.508, 0.96, 0.396, 0.026, 0.219)
-        for i in range(3):
-            s("red", 0.22, 0.59, 0.6 + 0.046 * i, 0.56, 0.37, 0.164)
-            if not l:
-                for j in range(8):
-                    s(
-                        "black",
-                        0.012 + 0.058 * j,
-                        0.401,
-                        0.63 + 0.046 * i,
-                        0.027,
-                        0.011,
-                        0.079,
-                    )
+    if use in ("shop", "checkout") or (use == "clothing" and alt):
+        import retail
+
+        if use == "checkout":
+            retail.checkout(m)
+        elif use == "clothing":
+            retail.garment_rail(m)
+        else:
+            retail.dry_goods(m, alt)
     elif use == "pickup":
         s("wood", 0, 0.596, 0, w, 0.66, 0.55)
         s("chrome", 0, 0.582, 0.55, w + 0.013, 0.71, 0.053)
@@ -757,74 +747,46 @@ def display(m, c):
             for x in [-0.584, 0.584]:
                 s("wood", x, 0.612, -0.009, 0.033, 0.637, 0.91)
     elif use == "clothing":
-        if alt:
-            for x in [-0.52, 0.52]:
-                post("brass", x, 0.571, 0, 1.53, 0.019)
-            tube("brass", (-0.551, 0.571, 1.51), (0.551, 0.571, 1.51), 0.025)
-            for i in range(7):
-                x = (i - 3) * 0.132
-                r = product[(i + 2) % 7]
-                s(
-                    r,
-                    x,
-                    0.573,
-                    0.342 + 0.127 * (i % 3),
-                    0.102,
-                    0.449,
-                    0.923 - 0.132 * (i % 3),
-                )
-                if not l:
-                    for side in [-1, 1]:
-                        tube(
-                            r,
-                            (x, 0.571, 1.324),
-                            (x, 0.57 + 0.234 * side, 1.196),
-                            0.053,
-                            7,
-                            0.069,
-                        )
-                    post("brass", x, 0.571, 1.306, 1.509, 0.011)
-        else:
-            # Two turned dress forms on stands
-            for i in [-1, 1]:
-                x = 0.285 * i
-                fixture(x, 0.54, 0.62)
-                r = "item" if i > 0 else "garment"
+        # Two turned dress forms on stands
+        for i in [-1, 1]:
+            x = 0.285 * i
+            fixture(x, 0.54, 0.62)
+            r = "item" if i > 0 else "garment"
 
-                def form(t, a):
-                    return [
-                        (
-                            x + a * cos(2 * pi * k / 12),
-                            0.535 + 0.58 * a * sin(2 * pi * k / 12),
-                            t,
-                        )
-                        for k in range(12)
-                    ]
-
-                profile = [
-                    (0.27 if i > 0 else 0.475, 0.244),
-                    (0.826, 0.124),
-                    (1.064, 0.191),
-                    (1.213, 0.222),
-                    (1.302, 0.072),
+            def form(t, a):
+                return [
+                    (
+                        x + a * cos(2 * pi * k / 12),
+                        0.535 + 0.58 * a * sin(2 * pi * k / 12),
+                        t,
+                    )
+                    for k in range(12)
                 ]
-                for j in range(len(profile) - 1):
-                    m.sweep(r, form(*profile[j]), form(*profile[j + 1]), False)
-                last = form(*profile[-1])
-                m.add(r, last, [tuple(range(len(last)))])
-                post("wood", x, 0.535, 1.296, 1.426, 0.06)
-                if not l:
-                    post("gold", x, 0.535, 1.397, 1.448, 0.042)
-                    m.sweep("brass", form(0.804, 0.141), form(0.862, 0.142))
-                    for a in [-1, 1]:
-                        tube(
-                            r,
-                            (x + 0.159 * a, 0.535, 1.173),
-                            (x + 0.237 * a, 0.535, 1.01),
-                            0.065,
-                            9,
-                            0.052,
-                        )
+
+            profile = [
+                (0.27 if i > 0 else 0.475, 0.244),
+                (0.826, 0.124),
+                (1.064, 0.191),
+                (1.213, 0.222),
+                (1.302, 0.072),
+            ]
+            for j in range(len(profile) - 1):
+                m.sweep(r, form(*profile[j]), form(*profile[j + 1]), False)
+            last = form(*profile[-1])
+            m.add(r, last, [tuple(range(len(last)))])
+            post("wood", x, 0.535, 1.296, 1.426, 0.06)
+            if not l:
+                post("gold", x, 0.535, 1.397, 1.448, 0.042)
+                m.sweep("brass", form(0.804, 0.141), form(0.862, 0.142))
+                for a in [-1, 1]:
+                    tube(
+                        r,
+                        (x + 0.159 * a, 0.535, 1.173),
+                        (x + 0.237 * a, 0.535, 1.01),
+                        0.065,
+                        9,
+                        0.052,
+                    )
     elif use == "bank" and alt:
         s("wood", 0, 0.538, 0, 1.018, 0.395, 0.361)
         s("counter", 0, 0.552, 0.324, w, 0.566, 0.089)
@@ -1002,21 +964,19 @@ def display(m, c):
                     tube("red", (-0.214, y, 0.819), (-0.064, y, 0.815), 0.036, 8)
                 s("paper", 0, 0.183, 0.064, 0.321, 0.016, 0.057)
             s("red", 0.313, 0.153, 0.968, 0.123, 0.021, 0.069)
-    else:
-        # Retail stock, with different box rhythms for prescriptions and dry goods
-        med = use == "pharmacy"
+    elif use == "pharmacy":
         for j, z in racks(c["rows"], 0.134, 0.334):
-            count = (8 if med else 6) if not l else 4
+            count = 8 if not l else 4
             for i in range(count):
                 k = (i * i + j + alt * 3 + i * j) % 7
-                r = ("paper" if i % 3 else "cream") if med else product[k]
+                r = "paper" if i % 3 else "cream"
                 x = (i - (count - 1) / 2) * (w - 0.138) / count
                 h = 0.146 + 0.018 * k
                 b = (w - 0.167) / count
                 s(r, x, 0.617, z, b, 0.239, h)
                 if not l:
                     s(
-                        ("accent" if i % 2 else "leaf") if med else "gold",
+                        "accent" if i % 2 else "leaf",
                         x,
                         0.494,
                         z + 0.042,
@@ -1025,6 +985,8 @@ def display(m, c):
                         0.048,
                     )
                     s("ink", x, 0.496, z + h - 0.044, b * 0.72, 0.018, 0.014)
+    else:
+        raise ValueError("Unknown window display " + use)
 
 
 def awning(m, c):

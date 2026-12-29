@@ -694,7 +694,7 @@ def backdrop(level, kind):
             "Lunch": "plaster",
             "Studio": "plaster",
             "Study": "plaster",
-            "Shop": "indigo",
+            "Shop": "umber",
             "Slats": "shade",
             "Drapes": "shade",
             "Hearth": "plaster",
@@ -715,7 +715,7 @@ def backdrop(level, kind):
         # A quiet break between focal pieces, with grazing light on wood.
         for j in range(10 if level else 19):
             x = -1.177 + j * (0.261 if level else 0.13)
-            panel("oak", x, 0, 0.092 if level else 0.048, 2.264)
+            panel("soffit", x, 0, 0.092 if level else 0.048, 2.264)
         panel("plaster", 0, 0.118, 2.38, 0.66, 1.035)
         m.slab("brass", 0, 1.017, 0.776, 2.4, 0.072, 0.031)
         m.slab("glow", 0, 1.027, 2.119, 2.352, 0.059, 0.025)
@@ -963,17 +963,43 @@ def backdrop(level, kind):
                         0.184 + (j % 3) * 0.049,
                     )
         shelf(0.718)
+    elif kind == "Shop":
+        # Separate bays of boxed stock and small hanging packs. Leave room
+        # above the counter and for a little of the wall between categories.
+        panel("walnut", 0, 0, 2.54, 0.702)
+        shelf(0.749)
+        for j, x in enumerate((-0.831, 0.016, 0.844)):
+            for row in range(3):
+                if j == 2 and row == 2:
+                    continue
+                bottom = 0.85 + row * 0.395 + 0.04 * (j == 1)
+                m.slab("walnut", x, 1.01, bottom - 0.031, 0.765, 0.111, 0.031)
+                count = (3, 4, 2)[(2 * row + j) % 3]
+                for k in range(count):
+                    if j == 0 and row == 2 and k == count - 1:
+                        continue
+                    size = 0.706 / count
+                    u = x + (k - (count - 1) * 0.5) * size
+                    paint = ("chalk", "peach", "moss", "slate", "rust")[(row + 2 * j + k // 3) % 5]
+                    h = 0.179 + 0.048 * ((j + 2 * row + k // 2) % 3)
+                    m.slab(paint, u, 1.011, bottom, size * 0.918, 0.106, h)
+                    if not level:
+                        panel(
+                            "shade" if paint in ("chalk", "peach") else "chalk",
+                            u,
+                            bottom + h * 0.59,
+                            size * 0.57,
+                            0.034,
+                            0.956,
+                        )
+                if not level and j != 1:
+                    panel("chalk", x + 0.176, bottom - 0.047, 0.097, 0.064, 0.948)
+            panel("umber", x, 1.97, 0.763, 0.143)
+        for x in (-1.239, -0.406, 0.419, 1.238):
+            m.slab("walnut", x, 1.012, 0, 0.041, 0.111, 2.196)
+        m.slab("glow", 0, 1.004, 2.137, 2.414, 0.071, 0.029)
     else:
-        for j, z in enumerate((0.84, 1.243, 1.657)):
-            shelf(z)
-            for k in range(14):
-                x = (k - 6.5) * 0.172
-                w = 0.137 if k % 3 else 0.112
-                height = 0.201 + ((j * 5 + k * k) % 7) * 0.022
-                paint = ("chalk", "jade", "honey", "coral", "oak")[(k // 2 + j * 3) % 5]
-                m.slab(paint, x, 1.012, z, w, 0.11, height)
-                if level == 0:
-                    panel("chalk", x, z + 0.077, w * 0.62, height * 0.30, 0.954)
+        raise ValueError("Unknown display wall " + kind)
     return m.finish()
 
 

@@ -109,6 +109,14 @@ register. The dipping cases join end to end at a pitch of 1.203 m. A
 separate cone stand sits on one case at 1.31 m. The window ledge has a
 1.032 m top. Keep the stools separate so they can turn towards the street.
 
+The [retail fittings](retail.py) share the same profile tools and finishes.
+A sales counter (`stock-checkout`) and a café register use the same terminal
+and base. The clothing rail, record bins, limited editions on a trestle,
+lamps, reception desk and the two general display stands are stock inserts.
+Preserve the floor contact and the original scale. The taller of the two
+stands belongs further inside. Their groups are present at both near
+levels and are omitted at the two distant levels.
+
 Only the closest level has table service, water tumblers, a condiment
 caddy, coffee cups, cold drinks, straws, wine bottles, flowers and small
 paper notices. The notices have no invented hours, prices or business
