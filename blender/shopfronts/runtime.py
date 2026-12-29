@@ -8,7 +8,7 @@ from pathlib import Path
 import bpy
 import numpy as np
 from fontTools.ttLib import TTFont
-import apartments, parts, elevation, merchandise
+import apartments, parts, elevation, merchandise, interiors
 
 root = Path(__file__).resolve().parent
 sys.path.insert(0, str(Path(sys.argv[1]) / "tools/lib"))
@@ -51,6 +51,23 @@ paints = dict(
     boardPine="8a8775",
     seafoam="84b3a3",
     parchment="f5dea6",
+    parquet="87583b",
+    walnut="674333",
+    soffit="766050",
+    umber="392c25",
+    stucco="ae8768",
+    oxhide="873c30",
+    moss="415445",
+    bottle="2e4026",
+    frost="a2aba2",
+    soil="352b22",
+    lichen="b3b16b",
+    laurel="47623d",
+    leafShadow="2a472e",
+    leafTip="748442",
+    terracotta="994f35",
+    stoneware="917764",
+    linen="cbba9a",
 )
 # Three weathering values and a canvas for each block. These materials
 # sample the same wood and cloth swatches throughout a loaded level.
@@ -98,6 +115,14 @@ for paint, keys in [
 
 
 def surface(key, color):
+    if color in ("walnut", "parquet", "umber", "soffit"):
+        return "wood"
+    if color in ("moss", "oxhide", "linen"):
+        return "cloth"
+    if color in ("stucco", "terracotta", "stoneware", "soil"):
+        return "mineral"
+    if color in ("frost", "bottle"):
+        return "glass"
     if key == "tile":
         return "tile"
     if key == "brick":
@@ -208,7 +233,7 @@ def finish_group(key, color):
 
 def emit(key, groups, level):
     draws = [(paint_role(key, role), v, f) for role, v, f in groups if f]
-    close = level == 0 and key.startswith(("stock-", "back"))
+    close = level == 0 and key.startswith(("stock-", "back", "room", "venue", "potted"))
     # A single-colour finish needs no per-vertex colour buffer. Join
     # paints only when they have the same maps and material properties.
     independent = ("glazing", "glow", "canvas")
@@ -442,6 +467,8 @@ def level_file(level, reach):
         for key in shop:
             if key.startswith(("stock-", "blade-")) or key in ("pot", "menu"):
                 emit(key, parts.make(key, shop[key], level), level)
+        for key, groups in interiors.make(level, shop):
+            emit(key, groups, level)
         for key, groups in merchandise.make(level):
             emit(key, groups, level)
         for face, filename in FONTS.items():
@@ -459,5 +486,5 @@ lods = [level_file(i, reach) for i, reach in enumerate([35, 95, 220, 2000])]
 path = out / "library.json"
 catalogue = json.loads(path.read_text())
 catalogue["variants"] = [v for v in catalogue["variants"] if v["name"] != name]
-catalogue["variants"].append(dict(name=name, config=dict(family="facade", layout=7), lods=lods, collision=[]))
+catalogue["variants"].append(dict(name=name, config=dict(family="facade", layout=8), lods=lods, collision=[]))
 path.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False) + "\n")

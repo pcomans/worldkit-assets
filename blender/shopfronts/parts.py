@@ -167,18 +167,17 @@ def light(m, c):
                     tr - 0.025,
                 )
         return
-    well(m, "liner", w, h, d)
     m.pane("glazing", a, b, 0.064, 0.056, tr - 0.012)
-    m.pane("back", a, b, d, 0, h)
-    if not l:
-        m.pane("liner", a + 0.012, b - 0.012, d - 0.016, 0.02, tr * 0.308)
-        m.box(
-            "wood", a + 0.02, b - 0.02, d - 0.085, d - 0.009, tr * 0.3, tr * 0.3 + 0.048
-        )
-        for i in range(1, n + 1):
-            x = a + w * (i - 0.5) / n
-            m.slab("liner", x, d - 0.031, tr * 0.331, 0.081, 0.056, tr * 0.672)
-    m.pane("transom", a + 0.01, b - 0.01, 0.119, tr - 0.012, h - 0.01)
+    if not c.get("through"):
+        well(m, "liner", w, h, d)
+        m.pane("back", a, b, d, 0, h)
+        if not l:
+            m.pane("liner", a + 0.012, b - 0.012, d - 0.016, 0.02, tr * 0.308)
+            m.box("wood", a + 0.02, b - 0.02, d - 0.085, d - 0.009, tr * 0.3, tr * 0.3 + 0.048)
+            for i in range(1, n + 1):
+                x = a + w * (i - 0.5) / n
+                m.slab("liner", x, d - 0.031, tr * 0.331, 0.081, 0.056, tr * 0.672)
+    m.pane("glazing" if c.get("through") else "transom", a + 0.01, b - 0.01, 0.119, tr - 0.012, h - 0.01)
     for i in range(2):
         x = [a, b][i]
         m.box("frame", x - bar * 0.48, x + bar * 0.52, -0.057, 0.15, -0.014, h + 0.018)
@@ -235,11 +234,12 @@ def entry(m, c):
         return
     # Recess with splayed returns, terrazzo threshold and full glazed door
     rear = c.get("room_depth", d + 0.09)
-    well(m, "liner", w, h, rear)
-    m.pane("back", a, b, rear, 0, h)
+    well(m, "liner", w, h, d if c.get("through") else rear)
+    if not c.get("through"):
+        m.pane("back", a, b, rear, 0, h)
     m.box("paving", a - 0.023, b + 0.023, -0.236, d + 0.028, -c["drop"], 0.016)
     m.box("metal", -dw - 0.01, dw + 0.01, d - 0.192, d + 0.019, 0.014, 0.043)
-    m.pane("glazing" if "room_depth" in c else "glass", -dw, dw, d, 0.12, top + 0.012)
+    m.pane("glazing" if "room_depth" in c or c.get("through") else "glass", -dw, dw, d, 0.12, top + 0.012)
     for i in (-1, 1):
         x1, x2 = i * (b - 0.032), i * (dw + 0.045)
 
@@ -260,7 +260,7 @@ def entry(m, c):
         if not l:
             m.slab("edge", i * b, -0.078, 0.04, 0.056, 0.024, h - 0.055)
             m.slab("pin", i * (dw - 0.098), d - 0.084, 0.30, 0.014, 0.031, top - 0.40)
-    m.pane("transom", a, b, 0.121, top + 0.025, h)
+    m.pane("glazing" if c.get("through") else "transom", a, b, 0.121, top + 0.025, h)
     if h - top > 1.02:
         m.slab("frame", 0, 0.034, h - 0.51, w - 0.028, 0.125, 0.078)
     m.box("frame", a + 0.017, b - 0.017, -0.051, 0.182, h - 0.067, h + 0.02)
@@ -580,23 +580,6 @@ def display(m, c):
     elif use == "restaurant" or (use == "cafe" and alt):
         if l:
             s("gold", 0.026, 0.485, 0.402, 0.077, 0.091, 0.211)
-        if alt or not l:
-            if alt:
-                board(-0.017, 0.83, 0.836, 0.666, 0.622)
-            else:
-                for i in (-1, 1):
-                    s("brass", 0.334 * i, 0.86, 0.81, 0.353, 0.059, 0.55)
-                    s("green", 0.334 * i, 0.824, 0.837, 0.305, 0.022, 0.491)
-                    for j in range(3):
-                        s(
-                            "cream",
-                            0.334 * i,
-                            0.806,
-                            0.961 + j * 0.06,
-                            0.176 - 0.041 * j,
-                            0.023,
-                            0.013,
-                        )
         # Timber banquette, cloth, individual place settings and a bottle
         s("seat", 0, 0.807, 0.009, w, 0.17, 0.523)
         s("wood", 0, 0.808, 0.504, w + 0.008, 0.209, 0.04)

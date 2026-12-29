@@ -42,7 +42,7 @@ Original Blender family designs by the WorldKit project, adapted from its apartm
 
 ## Runtime family
 
-The runtime exporter targets facade layout 7. One kit covers all the
+The runtime exporter targets facade layout 8. One kit covers all the
 buildings in view at its distance. A block chooses a group of three
 wood paints and matching canvas. The player uses those shared material
 handles on the trim and awnings. It fits signs to the frontage, shop
@@ -76,6 +76,21 @@ groups repeated opaque finishes on the products and the walls behind
 them. Shared surface maps retain their UVs, normals and roughness.
 The exporter links finished objects to the Blender scene in one pass
 to avoid updating the scene for every individual glyph.
+
+The [room openings and finishes](interiors.py) and [furniture](furniture.py)
+use the same four files. A pedestal table, a chair, a place setting and a
+pendant are separate pieces. A whole seating arrangement never needs a
+download. The player fits the shell to a safe rectangle inside the lot
+and moves the furniture at its original scale. The pivot of a loose piece
+is its contact point on the floor or table. Both table tops are 0.758 m
+high. Stretch only the pendant cord to meet the ceiling.
+
+The closest two levels share cross-back and bentwood chairs, a channel
+banquette, square and round tables, a host stand, half curtains, a pendant
+and its cord, and three potted plants. Only the closest level has table
+service, coffee cups, wine bottles and flowers. The other two levels show
+the facade alone. A private venue has double doors, screening and a
+programme case or paper bills. No performance equipment sits in the window.
 
 At the two middle levels, opaque details on a common finish share one
 material through linear vertex colours. Display glass, lights, canvas

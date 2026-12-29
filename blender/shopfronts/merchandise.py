@@ -1410,35 +1410,14 @@ def rehab(m):
 
 
 def vet(m):
-    # A ventilated pet carrier on a clinical counter, with a looped handle and front grille.
-    z = table(m, 0.546)
-    m.slab("silver", 0, 0.578, z, 0.922, 0.648, 0.052)
-    m.slab("green", -0.071, 0.596, z + 0.05, 0.728, 0.592, 0.246)
-    silhouette(
-        m,
-        "chalk",
-        -0.071,
-        0.301,
-        z + 0.295,
-        [(-0.365, 0), (0.365, 0), (0.293, 0.281), (0.22, 0.331), (-0.22, 0.331), (-0.293, 0.281)],
-        0.591,
-    )
-    m.slab("seafoam", -0.071, 0.595, z + 0.278, 0.775, 0.642, 0.049)
-    m.slab("iron", -0.085, 0.285, z + 0.094, 0.407, 0.047, 0.428)
-    for i in range(6):
-        m.slab("silver", -0.265 + i * 0.072, 0.253, z + 0.098, 0.014, 0.018, 0.421)
-    for x in (-0.18, 0.04):
-        m.slab("iron", x, 0.561, z + 0.622, 0.033, 0.049, 0.096)
-    m.slab("iron", -0.071, 0.561, z + 0.702, 0.252, 0.056, 0.039)
+    # Low walk-on scale at check-in. An animal carrier belongs with its owner.
+    reception(m)
+    m.slab("slate", 0, 0.224, 0, 0.81, 0.256, 0.042)
+    m.slab("silver", 0, 0.224, 0.042, 0.797, 0.254, 0.009)
     if not m.L:
-        for j in range(3):
-            m.slab("silver", -0.085, 0.244, z + 0.133 + j * 0.166, 0.408, 0.021, 0.014)
-        m.slab("honey", 0.106, 0.227, z + 0.279, 0.074, 0.038, 0.059)
-        for x in [0.186, -0.349]:
-            for j in range(3):
-                m.slab("shade", x, 0.292, z + 0.353 + j * 0.044, 0.069, 0.034, 0.022)
-    turn(m, "rust", 0.442, 0.414, z, 0.083, 0.129, 0.107)
-    turn(m, "silver", 0.442, 0.414, z + 0.081, 0.029, 0.099)
+        m.slab("iron", 0, 0.224, 0.051, 0.741, 0.231, 0.007)
+        for i in range(6):
+            m.slab("slate", 0, 0.135 + i * 0.035, 0.058, 0.699, 0.009, 0.002)
 
 
 def consult(m):
@@ -1653,50 +1632,6 @@ def exhibit(m):
             m.rail("brass", (i * 0.131, 0.628, 1.411), (i * 0.321, 0.627, 1.36), 0.027, 6)
             m.rail("brass", (i * 0.321, 0.627, 1.36), (i * 0.261, 0.628, 1.179), 0.027, 6)
         m.slab("chalk", 0.261, 0.298, 0.7, 0.279, 0.101, 0.117)
-
-
-def stage(m):
-    # Velvet house tabs and footlights over a raised proscenium.
-    m.slab("oak", 0, 0.671, 0, 1.139, 0.609, 0.251)
-    m.slab("iron", 0, 0.943, 0.243, 1.064, 0.069, 1.787)
-    m.slab("wine", 0, 0.686, 1.822, 1.152, 0.558, 0.243)
-    m.slab("honey", 0, 0.396, 1.819, 1.135, 0.066, 0.048)
-    for i in (-1, 1):
-        for j in range(3):
-            x = i * (0.283 + j * 0.094)
-            mid = i * (0.412 + j * 0.055)
-            paint = "rust" if j == 1 else "wine"
-            m.rail(paint, (mid, 0.589, 0.828), (x, 0.518, 1.857), 0.061, 6, 0.113)
-            m.rail(paint, (x, 0.529, 0.246), (mid, 0.589, 0.828), 0.111, 6, 0.062)
-        m.slab("brass", i * 0.455, 0.511, 0.794, 0.244, 0.197, 0.059)
-    for j in range(5):
-        medallion(m, "parchment", (j - 2) * 0.203, 0.337, 0.194, 0.048, 0.056)
-    turn(m, "iron", -0.031, 0.548, 0.245, 0.042, 0.13)
-    turn(m, "silver", -0.031, 0.548, 0.286, 0.986, 0.021)
-    m.rail("slate", (-0.031, 0.661, 1.238), (-0.031, 0.429, 1.319), 0.039, 7, 0.061)
-
-
-def decks(m):
-    # A compact mixing desk, turntables and two loudspeakers.
-    z = table(m, 0.641)
-    for s in (-1, 1):
-        x = s * 0.355
-        m.slab("iron", x, 0.512, z, 0.437, 0.434, 0.103)
-        turn(m, "silver", x, 0.524, z + 0.102, 0.024, 0.187)
-        turn(m, "slate", x, 0.524, z + 0.124, 0.021, 0.179)
-        turn(m, "parchment", x, 0.524, z + 0.145, 0.01, 0.067)
-        m.slab("iron", x, 0.924, z, 0.412, 0.321, 1.075)
-        for h, r in ((0.393, 0.174), (0.811, 0.108)):
-            medallion(m, "slate", x, 0.741, z + h, r, 0.037)
-            medallion(m, "silver", x, 0.716, z + h, r * 0.69, 0.026)
-            medallion(m, "iron", x, 0.696, z + h, r * 0.42, 0.026)
-    m.slab("glass", 0, 0.51, z, 0.253, 0.442, 0.073)
-    for i in range(4):
-        x = (i - 1.5) * 0.055
-        turn(m, "coral" if i == 2 else "honey", x, 0.644, z + 0.071, 0.043, 0.019)
-        if not m.L:
-            m.slab("iron", x, 0.411, z + 0.072, 0.021, 0.177, 0.011)
-            m.slab("silver", x, 0.382 + 0.06 * (i % 2), z + 0.081, 0.039, 0.021, 0.018)
 
 
 def pumps(m):
@@ -2011,8 +1946,6 @@ DISPLAYS = [
     sparring,
     camera,
     exhibit,
-    stage,
-    decks,
     pumps,
     curio,
     booth,

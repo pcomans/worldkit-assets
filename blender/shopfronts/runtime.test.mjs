@@ -4,7 +4,7 @@ import test from "node:test";
 
 test("a library refresh must preserve the agreed layout version", () => {
   const { variants } = JSON.parse(readFileSync(new URL("../../models/structures/library.json", import.meta.url)));
-  assert.deepEqual(variants.find((v) => v.name === "street-front").config, { family: "facade", layout: 7 });
+  assert.deepEqual(variants.find((v) => v.name === "street-front").config, { family: "facade", layout: 8 });
 });
 
 for (let i = 0; i < 4; i++) {
@@ -173,9 +173,102 @@ test("lamps and shelf lights retain warm emission in the two display levels", ()
   }
 });
 
+test("potted plants and furniture are independently placeable, with contact datums in metres", () => {
+  const objects = {
+    roomChair: [0.84, 1, 0.3],
+    roomBentwood: [0.84, 1, 0.3],
+    roomBooth: [0.92, 1.14, 0.81],
+    roomTable: [0.75, 0.77, 0.43],
+    roomRound: [0.75, 0.77, 0.43],
+    pottedSnake: [0.93, 1.52, 0.39],
+    pottedPalm: [1.35, 2.12, 0.65],
+    pottedFig: [1.35, 2.12, 0.65],
+    roomPendant: [0.22, 0.32, 0.23],
+    roomCable: [0.99, 1.01, 0.03],
+    roomBottle: [0.29, 0.34, 0.05],
+    roomService: [0.12, 0.24, 0.21],
+    roomCup: [0.06, 0.13, 0.12],
+    roomPosy: [0.19, 0.36, 0.14],
+  };
+  const near = {};
+  for (const level of [0, 1, 2, 3]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    for (const [key, [low, high, radius]] of Object.entries(objects)) {
+      const parts = doc.meshes[0].primitives.filter((p) => doc.materials[p.material].name.startsWith(key + ":"));
+      const limit = ["roomService", "roomCup", "roomPosy", "roomBottle"].includes(key) ? 1 : 2;
+      assert.equal(parts.length > 0, level < limit, key + " L" + level);
+      if (!parts.length) continue;
+      const points = parts.map((p) => doc.accessors[p.attributes.POSITION]);
+      const bottom = Math.min(...points.map((a) => a.min[1])),
+        top = Math.max(...points.map((a) => a.max[1]));
+      assert.ok(Math.abs(bottom) < 0.001 && top >= low && top <= high, key + " vertical " + bottom + " " + top);
+      assert.ok(
+        points.every((a) => [0, 2].every((i) => a.min[i] >= -radius && a.max[i] <= radius)),
+        key + " footprint",
+      );
+      const faces = parts.reduce((n, p) => n + doc.accessors[p.indices].count / 3, 0);
+      if (level === 0) near[key] = faces;
+      else assert.ok(faces < near[key], key + " should simplify");
+    }
+  }
+});
+
+test("deep storefront openings stay clear all the way to the shared furniture", () => {
+  for (const level of [0, 1, 2, 3]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const shapes = (key) =>
+      doc.meshes[0].primitives
+        .filter((p) => doc.materials[p.material].name.startsWith(key + ":"))
+        .map((p) => doc.accessors[p.attributes.POSITION]);
+    for (const name of [
+      "roomGlass",
+      "roomDoor",
+      "roomShell",
+      "roomCurtain",
+      "roomHost",
+      "roomTable",
+      "roomBooth",
+      "venueBay",
+      "venueDoor",
+      "privacy",
+      "stock-playbills",
+      "stock-nightlife",
+      "stock-flyers",
+    ]) {
+      assert.equal(shapes(name).length > 0, level < 2, name);
+    }
+    if (level >= 2) continue;
+    assert.ok(
+      shapes("roomGlass").every((a) => a.min[2] > -0.65),
+      "display well seals a through window",
+    );
+    assert.ok(
+      shapes("roomDoor").every((a) => a.min[2] > -0.57),
+      "rear wall behind a glazed door",
+    );
+    for (const name of ["roomTable", "roomBooth"]) {
+      const a = shapes(name);
+      assert.ok(Math.min(...a.map((p) => p.min[1])) < 0.001);
+      assert.ok(
+        a.every((p) => p.min[0] >= -0.81 && p.max[0] <= 0.81 && p.min[2] >= -0.74 && p.max[2] <= 0.74),
+        name,
+      );
+    }
+    for (const key of ["stock-stage", "stock-decks"]) assert.deepEqual(shapes(key), []);
+    for (const key of ["stock-restaurant0", "stock-restaurant1", "stock-cafe1"]) {
+      assert.ok(
+        shapes(key).every((a) => a.max[1] < 0.801),
+        "unsupported floating menu in " + key,
+      );
+    }
+  }
+});
+
 test("specialty inserts fit a single shelf bay behind the glass", () => {
   const keys =
-    "banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers motors storage listings cinema arcade tattoo beauty spa yoga herbal humidor paint kitchen guitar toys luggage tailor rolls linens catch grill rotisserie cheese sweets paper waiting rehab vet consult drafts archive shared classroom playroom sparring camera exhibit stage decks pumps curio booth postcards press coldcase banchan spit brunch simmer salad".split(
+    "banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers motors storage listings cinema arcade tattoo beauty spa yoga herbal humidor paint kitchen guitar toys luggage tailor rolls linens catch grill rotisserie cheese sweets paper waiting rehab vet consult drafts archive shared classroom playroom sparring camera exhibit portraits playbills nightlife flyers session pumps curio booth postcards press coldcase banchan spit brunch simmer salad".split(
       " ",
     );
   for (const level of [0, 1, 2]) {
