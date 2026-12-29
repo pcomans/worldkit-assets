@@ -70,6 +70,13 @@ exercise mats, tattoo equipment and vehicles. A group can serve many
 kinds of business. Both close levels need each mapped product key and
 each character of every sign in its selected face or the shared set.
 
+A further 25 groups cover service counters, offices, performance
+venues, education and regional dishes. The closest library also
+groups repeated opaque finishes on the products and the walls behind
+them. Shared surface maps retain their UVs, normals and roughness.
+The exporter links finished objects to the Blender scene in one pass
+to avoid updating the scene for every individual glyph.
+
 At the two middle levels, opaque details on a common finish share one
 material through linear vertex colours. Display glass, lights, canvas
 and lettering keep independent materials. The distant street window

@@ -1337,7 +1337,694 @@ def paper(m):
         m.slab("brass", 0, y - 0.056, z + 0.061, 1.15, 0.038, 0.034)
 
 
+def upholstered(m, x, y, z, w, d, h, finish):
+    # Sewn cushions with clipped corners.
+    r = min(0.053, h * 0.28)
+    silhouette(
+        m,
+        finish,
+        x,
+        y - d / 2,
+        z,
+        [
+            (-w / 2 + r, 0),
+            (w / 2 - r, 0),
+            (w / 2, r),
+            (w / 2, h - r),
+            (w / 2 - r, h),
+            (-w / 2 + r, h),
+            (-w / 2, h - r),
+            (-w / 2, r),
+        ],
+        d,
+    )
+
+
+def waiting(m):
+    # Linked seats with a magazine and a folding privacy screen.
+    m.slab("iron", 0, 0.586, 0.298, 1.138, 0.112, 0.087)
+    for i in (-1, 1):
+        x = i * 0.284
+        m.slab("silver", i * 0.428, 0.59, 0.042, 0.063, 0.092, 0.278)
+        m.slab("iron", i * 0.428, 0.59, 0, 0.085, 0.568, 0.053)
+        upholstered(m, x, 0.529, 0.375, 0.508, 0.48, 0.092, "green")
+        upholstered(m, x, 0.763, 0.463, 0.494, 0.083, 0.409, "green")
+        if not m.L:
+            m.slab("silver", i * 0.547, 0.586, 0.307, 0.032, 0.041, 0.246)
+            m.slab("oak", i * 0.547, 0.546, 0.548, 0.052, 0.303, 0.037)
+            m.slab("plaster", x, 0.713, 0.487, 0.43, 0.022, 0.016)
+    m.slab("parchment", 0.243, 0.481, 0.467, 0.217, 0.306, 0.029)
+    m.slab("indigo", 0.231, 0.49, 0.495, 0.213, 0.291, 0.014)
+    for i in range(3):
+        x = -0.301 + 0.249 * i
+        m.slab("silver", x, 0.969, 0.04, 0.246, 0.061, 1.71)
+        m.slab("chalk", x, 0.925, 0.08, 0.221, 0.028, 1.65)
+        if not m.L:
+            m.slab("seafoam", x, 0.905, 1.287, 0.217, 0.016, 0.082)
+
+
+def rehab(m):
+    # Split treatment bench, bolsters and exercise equipment.
+    for i in (-1, 1):
+        m.slab("oak", 0, 0.609 + i * 0.321, 0.034, 0.834, 0.068, 0.079)
+        for j in (-1, 1):
+            m.slab("oak", j * 0.355, 0.609 + i * 0.321, 0, 0.066, 0.072, 0.512)
+        m.rail("silver", (-0.341, 0.609 + i * 0.321, 0.108), (0.341, 0.609 + i * 0.321, 0.506), 0.022, 6)
+    upholstered(m, 0, 0.489, 0.493, 0.842, 0.712, 0.131, "seafoam")
+    upholstered(m, 0, 0.954, 0.493, 0.842, 0.211, 0.131, "seafoam")
+    medallion(m, "chalk", -0.204, 0.257, 0.72, 0.095, 0.531)
+    medallion(m, "chalk", 0.01, 0.263, 0.72, 0.095, 0.531)
+    if not m.L:
+        for x in (-0.204, 0.01):
+            medallion(m, "plaster", x, 0.247, 0.72, 0.056)
+    # Wall bars and compact hand weights.
+    for x in (-0.437, 0.437):
+        m.slab("oak", x, 1.056, 0, 0.067, 0.059, 1.924)
+    for j in range(7):
+        m.rail("honey", (-0.417, 1.045, 0.788 + j * 0.167), (0.417, 1.045, 0.788 + j * 0.167), 0.026, 7)
+    for j in range(2):
+        z = 0.692 + j * 0.127
+        m.rail("silver", (0.202, 0.472, z), (0.357, 0.472, z), 0.021, 6)
+        for x in (0.167, 0.341):
+            m.rail("jade", (x, 0.472, z), (x + 0.05, 0.472, z), 0.071, 6)
+
+
+def vet(m):
+    # A ventilated pet carrier on a clinical counter, with a looped handle and front grille.
+    z = table(m, 0.546)
+    m.slab("silver", 0, 0.578, z, 0.922, 0.648, 0.052)
+    m.slab("green", -0.071, 0.596, z + 0.05, 0.728, 0.592, 0.246)
+    silhouette(
+        m,
+        "chalk",
+        -0.071,
+        0.301,
+        z + 0.295,
+        [(-0.365, 0), (0.365, 0), (0.293, 0.281), (0.22, 0.331), (-0.22, 0.331), (-0.293, 0.281)],
+        0.591,
+    )
+    m.slab("seafoam", -0.071, 0.595, z + 0.278, 0.775, 0.642, 0.049)
+    m.slab("iron", -0.085, 0.285, z + 0.094, 0.407, 0.047, 0.428)
+    for i in range(6):
+        m.slab("silver", -0.265 + i * 0.072, 0.253, z + 0.098, 0.014, 0.018, 0.421)
+    for x in (-0.18, 0.04):
+        m.slab("iron", x, 0.561, z + 0.622, 0.033, 0.049, 0.096)
+    m.slab("iron", -0.071, 0.561, z + 0.702, 0.252, 0.056, 0.039)
+    if not m.L:
+        for j in range(3):
+            m.slab("silver", -0.085, 0.244, z + 0.133 + j * 0.166, 0.408, 0.021, 0.014)
+        m.slab("honey", 0.106, 0.227, z + 0.279, 0.074, 0.038, 0.059)
+        for x in [0.186, -0.349]:
+            for j in range(3):
+                m.slab("shade", x, 0.292, z + 0.353 + j * 0.044, 0.069, 0.034, 0.022)
+    turn(m, "rust", 0.442, 0.414, z, 0.083, 0.129, 0.107)
+    turn(m, "silver", 0.442, 0.414, z + 0.081, 0.029, 0.099)
+
+
+def consult(m):
+    # A reading chair with timber arms and a brass floor lamp.
+    for side in (-1, 1):
+        for y in (0.312, 0.899):
+            m.slab("oak", -0.171 + side * 0.318, y, 0, 0.057, 0.059, 0.524)
+        m.slab("oak", -0.171 + side * 0.318, 0.619, 0.509, 0.086, 0.702, 0.061)
+    upholstered(m, -0.171, 0.568, 0.235, 0.606, 0.612, 0.149, "peach")
+    upholstered(m, -0.171, 0.873, 0.352, 0.625, 0.141, 0.659, "peach")
+    upholstered(m, -0.117, 0.745, 0.383, 0.376, 0.108, 0.373, "wine")
+    turn(m, "iron", 0.362, 0.75, 0, 0.045, 0.167)
+    turn(m, "brass", 0.362, 0.75, 0.039, 1.382, 0.023)
+    turn(m, "parchment", 0.362, 0.75, 1.278, 0.273, 0.235, 0.154)
+    turn(m, "chalk", 0.362, 0.75, 1.258, 0.021, 0.236)
+    turn(m, "oak", 0.385, 0.339, 0, 0.477, 0.08)
+    turn(m, "oak", 0.385, 0.339, 0.468, 0.043, 0.206)
+    turn(m, "jade", 0.403, 0.344, 0.511, 0.155, 0.063, 0.083)
+
+
+def drafts(m):
+    # Sectional model with roof monitors, a pin-up board and drawing tubes.
+    for x in (-0.494, 0.238):
+        for sign in (-1, 1):
+            m.rail("oak", (x, 0.581 + sign * 0.313, 0.02), (x, 0.581, 0.68), 0.034, 5)
+    m.slab("oak", -0.107, 0.593, 0.63, 0.984, 0.713, 0.064)
+    m.slab("sage", -0.107, 0.593, 0.69, 0.963, 0.691, 0.02)
+    m.slab("chalk", -0.113, 0.535, 0.709, 0.825, 0.47, 0.049)
+    for i in range(3):
+        x = -0.37 + i * 0.237
+        h = 0.149 + (i % 2) * 0.085
+        m.slab("plaster", x, 0.572, 0.754, 0.218, 0.328, h)
+        silhouette(m, "chalk", x, 0.393, 0.753 + h, [(-0.122, 0), (0.122, 0), (0.092, 0.111)], 0.348)
+        if not m.L:
+            m.slab("glass", x, 0.398, 0.803, 0.13, 0.021, 0.069)
+    m.slab("oak", -0.063, 1.023, 0, 0.976, 0.065, 1.84)
+    m.slab("chalk", -0.062, 0.981, 1.179, 0.853, 0.029, 0.589)
+    if not m.L:
+        for k in range(5):
+            m.slab("slate", -0.328 + k * 0.143, 0.959, 1.232, 0.015, 0.016, 0.426)
+        for k in range(3):
+            m.slab("slate", -0.045, 0.955, 1.23 + 0.184 * k, 0.631, 0.016, 0.012)
+    turn(m, "iron", 0.475, 0.487, 0, 0.592, 0.136)
+    for i in range(3):
+        x = 0.474 + 0.068 * cos(i * 2.095)
+        y = 0.481 + 0.068 * sin(i * 2.095)
+        turn(m, ("chalk", "parchment", "silver")[i], x, y, 0.59, 0.488 + 0.145 * i, 0.052)
+
+
+def archive(m):
+    # Law reports and card-index drawers.
+    m.slab("shade", 0, 0.71, 0, 1.089, 0.42, 1.681)
+    for row, z in rack(m, [0.094, 0.542, 0.926, 1.31, 1.694], 0.474):
+        if row == 0:
+            for i in range(3):
+                x = (i - 1) * 0.362
+                m.slab("oak", x, 0.493, z, 0.351, 0.289, 0.374)
+                m.slab("brass", x, 0.337, z + 0.169, 0.127, 0.031, 0.058)
+        elif row < 4:
+            for j in range(9 if not m.L else 5):
+                w = 0.115 if not m.L else 0.206
+                x = -0.517 + (j + 0.5) * w
+                h = 0.268 + 0.022 * ((row + j // 3) % 3)
+                m.slab(("wine", "green", "indigo")[(row + j // 4) % 3], x, 0.456, z, w - 0.009, 0.219, h)
+                m.slab("parchment", x, 0.341, z + h * 0.67, w * 0.76, 0.015, 0.049)
+                if not m.L:
+                    m.slab("brass", x, 0.341, z + 0.041, w * 0.95, 0.017, 0.012)
+    m.slab("oak", 0, 0.606, 1.89, 1.21, 0.51, 0.089)
+
+
+def shared(m):
+    # Bench desk with two screens, coffee and a desk divider.
+    for x in (-0.486, 0.486):
+        m.slab("iron", x, 0.63, 0, 0.047, 0.504, 0.698)
+    m.slab("oak", 0, 0.604, 0.658, 1.177, 0.727, 0.055)
+    m.slab("seafoam", 0, 0.963, 0.711, 1.135, 0.052, 0.678)
+    for i in (-1, 1):
+        monitor(m, i * 0.271, 0.713, 0.483)
+    m.slab("silver", 0, 0.46, 0.718, 0.031, 0.324, 0.29)
+    if not m.L:
+        turn(m, "rust", -0.023, 0.231, 0.714, 0.128, 0.047, 0.063)
+        for i in range(4):
+            m.slab("plaster", 0.398, 0.853, 0.788 + i * 0.139, 0.216, 0.052, 0.096)
+
+
+def classroom(m):
+    # Map board, a globe on a stand and an open exercise book.
+    m.slab("oak", 0, 0.974, 0, 1.133, 0.089, 1.816)
+    m.slab("green", 0, 0.909, 0.917, 1.058, 0.053, 0.829)
+    m.slab("chalk", 0, 0.874, 0.942, 1.08, 0.059, 0.033)
+    if not m.L:
+        for i in range(4):
+            m.slab(
+                "plaster", -0.082 + (i % 2) * 0.135, 0.876, 1.638 - i * 0.116, 0.621 - i * 0.06, 0.018, 0.019
+            )
+    z = table(m, 0.542)
+    turn(m, "brass", -0.292, 0.612, z, 0.091, 0.113, 0.039)
+    sphere(m, "glass", -0.292, 0.612, z + 0.271, 0.188)
+    turn(m, "brass", -0.292, 0.612, z + 0.445, 0.032, 0.024)
+    for s in (-1, 1):
+        m.slab("parchment", 0.207 + s * 0.109, 0.494, z, 0.211, 0.288, 0.045)
+        m.slab("plaster", 0.207 + s * 0.109, 0.494, z + 0.044, 0.197, 0.265, 0.009)
+
+
+def sphere(m, paint, x, y, z, r):
+    n = 3 if m.L else 6
+    for i in range(n):
+        a = i * pi / n
+        b = (i + 1) * pi / n
+        turn(
+            m,
+            paint,
+            x,
+            y,
+            z - r * cos(a),
+            r * (cos(a) - cos(b)),
+            max(0.001, r * sin(a)),
+            max(0.001, r * sin(b)),
+        )
+
+
+def playroom(m):
+    # Low cubbies with fabric bins, a stacker and wooden blocks.
+    for j, z in rack(m, [0.045, 0.411, 0.778]):
+        if j > 1:
+            break
+        for i in range(3):
+            x = (i - 1) * 0.343
+            m.slab(("seafoam", "peach", "ochre", "indigo")[(i + j) % 4], x, 0.568, z, 0.318, 0.319, 0.282)
+            m.slab("parchment", x, 0.407, z + 0.165, 0.146, 0.022, 0.046)
+    turn(m, "oak", -0.216, 0.57, 0.778, 0.589, 0.032)
+    for i in range(5):
+        turn(
+            m,
+            ("jade", "honey", "rust", "seafoam", "indigo")[i],
+            -0.216,
+            0.57,
+            0.778 + i * 0.103,
+            0.098,
+            0.201 - i * 0.025,
+        )
+    for i in range(3):
+        w = 0.117 - i * 0.018
+        m.slab("oak", 0.242, 0.589, 0.778 + 0.119 * i, w * 2, 0.206, 0.116)
+        m.slab("coral" if i % 2 else "chalk", 0.242, 0.473, 0.797 + 0.119 * i, w, 0.031, 0.061)
+
+
+def sparring(m):
+    # Heavy bag on a steel cantilever with tie-down straps, pads and a rolled mat.
+    m.slab("iron", 0.025, 0.989, 0, 0.119, 0.121, 2.13)
+    m.slab("iron", -0.067, 0.748, 2.041, 0.31, 0.61, 0.083)
+    m.rail("silver", (-0.061, 0.961, 1.626), (-0.108, 0.474, 2.049), 0.031, 6)
+    for i in (-1, 1):
+        m.rail("brass", (-0.173, 0.511, 2.051), (-0.173 + i * 0.183, 0.511, 1.652), 0.019, 5)
+    turn(m, "wine", -0.173, 0.511, 0.306, 1.365, 0.247)
+    for z in (0.377, 1.442):
+        turn(m, "iron", -0.173, 0.511, z, 0.123, 0.253)
+    turn(m, "chalk", -0.173, 0.511, 1.362, 0.055, 0.252)
+    turn(m, "indigo", 0.379, 0.797, 0, 0.958, 0.161)
+    turn(m, "plaster", 0.379, 0.797, 0.549, 0.057, 0.166)
+    for i in range(3):
+        upholstered(m, 0.354, 0.39, 0.148 * i, 0.386, 0.297, 0.148, "iron" if i == 1 else "rust")
+
+
+def tripod(m, x, y, z):
+    for i in range(3):
+        a = i * 2 * pi / 3 + 0.491
+        m.rail("iron", (x + cos(a) * 0.259, y + sin(a) * 0.259, 0.016), (x, y, z * 0.755), 0.024, 6)
+    turn(m, "silver", x, y, z * 0.69, z * 0.31, 0.029)
+    m.slab("iron", x, y, z - 0.029, 0.191, 0.127, 0.052)
+
+
+def camera(m):
+    # A portrait camera, barrel lens and bevelled softbox on separate tripods.
+    tripod(m, -0.276, 0.453, 1.117)
+    m.slab("slate", -0.276, 0.46, 1.125, 0.391, 0.219, 0.239)
+    m.slab("iron", -0.318, 0.459, 1.36, 0.183, 0.157, 0.066)
+    medallion(m, "iron", -0.247, 0.164, 1.242, 0.134, 0.24)
+    medallion(m, "silver", -0.247, 0.156, 1.242, 0.138, 0.044)
+    medallion(m, "glass", -0.247, 0.151, 1.242, 0.107)
+    if not m.L:
+        medallion(m, "seafoam", -0.277, 0.143, 1.29, 0.038)
+        turn(m, "silver", -0.144, 0.469, 1.361, 0.038, 0.046)
+    tripod(m, 0.255, 0.719, 1.421)
+    medallion(m, "iron", 0.255, 0.573, 1.702, 0.351, 0.313)
+    medallion(m, "parchment", 0.255, 0.555, 1.702, 0.323, 0.024)
+    if not m.L:
+        medallion(m, "chalk", 0.255, 0.542, 1.702, 0.283)
+
+
+def exhibit(m):
+    # A raised display plinth with a bronze vessel, label block and hood lighting.
+    m.slab("slate", 0, 0.6, 0, 0.906, 0.673, 0.088)
+    m.slab("plaster", 0, 0.6, 0.082, 0.859, 0.641, 0.543)
+    m.slab("oak", 0, 0.6, 0.617, 1.042, 0.797, 0.085)
+    for x in (-0.493, 0.493):
+        for y in (0.24, 0.96):
+            m.slab("brass", x, y, 0.7, 0.041, 0.039, 1.128)
+    m.slab("iron", 0, 0.6, 1.81, 1.044, 0.792, 0.074)
+    m.slab("parchment", 0, 0.527, 1.783, 0.717, 0.304, 0.031)
+    turn(m, "shade", 0, 0.625, 0.7, 0.061, 0.206)
+    for z, h, r, top, paint in [
+        (0.756, 0.102, 0.151, 0.117, "brass"),
+        (0.854, 0.31, 0.114, 0.283, "green"),
+        (1.161, 0.192, 0.283, 0.112, "jade"),
+        (1.35, 0.113, 0.112, 0.117, "green"),
+        (1.461, 0.054, 0.119, 0.167, "brass"),
+    ]:
+        turn(m, paint, 0, 0.625, z, h, r, top)
+    if not m.L:
+        for i in (-1, 1):
+            m.rail("brass", (i * 0.131, 0.628, 1.411), (i * 0.321, 0.627, 1.36), 0.027, 6)
+            m.rail("brass", (i * 0.321, 0.627, 1.36), (i * 0.261, 0.628, 1.179), 0.027, 6)
+        m.slab("chalk", 0.261, 0.298, 0.7, 0.279, 0.101, 0.117)
+
+
+def stage(m):
+    # Velvet house tabs and footlights over a raised proscenium.
+    m.slab("oak", 0, 0.671, 0, 1.139, 0.609, 0.251)
+    m.slab("iron", 0, 0.943, 0.243, 1.064, 0.069, 1.787)
+    m.slab("wine", 0, 0.686, 1.822, 1.152, 0.558, 0.243)
+    m.slab("honey", 0, 0.396, 1.819, 1.135, 0.066, 0.048)
+    for i in (-1, 1):
+        for j in range(3):
+            x = i * (0.283 + j * 0.094)
+            mid = i * (0.412 + j * 0.055)
+            paint = "rust" if j == 1 else "wine"
+            m.rail(paint, (mid, 0.589, 0.828), (x, 0.518, 1.857), 0.061, 6, 0.113)
+            m.rail(paint, (x, 0.529, 0.246), (mid, 0.589, 0.828), 0.111, 6, 0.062)
+        m.slab("brass", i * 0.455, 0.511, 0.794, 0.244, 0.197, 0.059)
+    for j in range(5):
+        medallion(m, "parchment", (j - 2) * 0.203, 0.337, 0.194, 0.048, 0.056)
+    turn(m, "iron", -0.031, 0.548, 0.245, 0.042, 0.13)
+    turn(m, "silver", -0.031, 0.548, 0.286, 0.986, 0.021)
+    m.rail("slate", (-0.031, 0.661, 1.238), (-0.031, 0.429, 1.319), 0.039, 7, 0.061)
+
+
+def decks(m):
+    # A compact mixing desk, turntables and two loudspeakers.
+    z = table(m, 0.641)
+    for s in (-1, 1):
+        x = s * 0.355
+        m.slab("iron", x, 0.512, z, 0.437, 0.434, 0.103)
+        turn(m, "silver", x, 0.524, z + 0.102, 0.024, 0.187)
+        turn(m, "slate", x, 0.524, z + 0.124, 0.021, 0.179)
+        turn(m, "parchment", x, 0.524, z + 0.145, 0.01, 0.067)
+        m.slab("iron", x, 0.924, z, 0.412, 0.321, 1.075)
+        for h, r in ((0.393, 0.174), (0.811, 0.108)):
+            medallion(m, "slate", x, 0.741, z + h, r, 0.037)
+            medallion(m, "silver", x, 0.716, z + h, r * 0.69, 0.026)
+            medallion(m, "iron", x, 0.696, z + h, r * 0.42, 0.026)
+    m.slab("glass", 0, 0.51, z, 0.253, 0.442, 0.073)
+    for i in range(4):
+        x = (i - 1.5) * 0.055
+        turn(m, "coral" if i == 2 else "honey", x, 0.644, z + 0.071, 0.043, 0.019)
+        if not m.L:
+            m.slab("iron", x, 0.411, z + 0.072, 0.021, 0.177, 0.011)
+            m.slab("silver", x, 0.382 + 0.06 * (i % 2), z + 0.081, 0.039, 0.021, 0.018)
+
+
+def pumps(m):
+    # Brass beer engine with turned handles, tap badges and a polished drip tray.
+    z = table(m, 0.697)
+    for x in (-0.349, 0.349):
+        turn(m, "brass", x, 0.707, z, 0.522, 0.057)
+        turn(m, "brass", x, 0.707, z, 0.068, 0.091)
+    m.rail("brass", (-0.407, 0.701, z + 0.514), (0.407, 0.701, z + 0.514), 0.077, 10)
+    m.slab("silver", 0, 0.432, z, 0.926, 0.244, 0.036)
+    for i, paint in enumerate(("wine", "jade", "indigo", "oak")):
+        x = (i - 1.5) * 0.215
+        medallion(m, "brass", x, 0.503, z + 0.522, 0.049, 0.166)
+        turn(m, "iron", x, 0.531, z + 0.302, 0.214, 0.023)
+        turn(m, "oak", x, 0.554, z + 0.548, 0.273, 0.026, 0.051)
+        medallion(m, "brass", x, 0.443, z + 0.687, 0.088, 0.098)
+        medallion(m, paint, x, 0.434, z + 0.687, 0.073)
+        if not m.L:
+            medallion(m, "parchment", x, 0.425, z + 0.687, 0.037)
+            m.slab("slate", x, 0.423, z + 0.035, 0.131, 0.167, 0.009)
+    for x in (-0.46, 0.463):
+        turn(m, "silver", x, 0.611, z, 0.204, 0.056, 0.083)
+
+
+def curio(m):
+    # An astronomical dial and a crystal ball on a draped table.
+    z = table(m)
+    m.slab("indigo", 0, 0.624, z, 1.156, 0.662, 0.037)
+    m.slab("indigo", 0, 0.299, 0.098, 1.154, 0.054, z - 0.067)
+    turn(m, "brass", -0.126, 0.517, z + 0.032, 0.11, 0.202, 0.122)
+    sphere(m, "seafoam", -0.126, 0.517, z + 0.326, 0.21)
+    m.slab("oak", 0.154, 0.953, 0.005, 0.13, 0.087, 1.444)
+    medallion(m, "brass", 0.154, 0.877, 1.433, 0.41, 0.071)
+    medallion(m, "indigo", 0.154, 0.863, 1.433, 0.36)
+    for j in range(12 if not m.L else 6):
+        a = j * pi / (6 if not m.L else 3)
+        medallion(m, "parchment", 0.154 + 0.305 * cos(a), 0.846, 1.433 + 0.305 * sin(a), 0.024)
+    medallion(m, "honey", 0.154, 0.825, 1.433, 0.126, 0.037)
+    medallion(m, "indigo", 0.187, 0.807, 1.461, 0.108, 0.04)
+    for j in range(3):
+        turn(m, "parchment", 0.283 + j * 0.085, 0.424, z + 0.034, 0.136 + 0.039 * j, 0.032)
+
+
+def booth(m):
+    # Ticket counter with a pass-through slot, round talk grille and a fan of leaflets.
+    z = table(m, 0.727)
+    for x in (-0.546, 0.546):
+        m.slab("brass", x, 0.591, z, 0.051, 0.078, 1.251)
+    m.slab("wine", 0, 0.593, 1.846, 1.15, 0.101, 0.206)
+    m.slab("silver", 0, 0.596, z + 0.161, 1.054, 0.054, 0.036)
+    medallion(m, "brass", 0, 0.543, 1.334, 0.178, 0.071)
+    medallion(m, "slate", 0, 0.522, 1.334, 0.139, 0.026)
+    if not m.L:
+        for i in range(-2, 3):
+            m.slab("brass", 0, 0.504, 1.327 + i * 0.043, 0.234 - abs(i) * 0.033, 0.031, 0.017)
+    for i in range(5):
+        m.slab(
+            ("jade", "parchment", "rust", "seafoam", "honey")[i],
+            -0.431 + i * 0.061,
+            0.398,
+            z,
+            0.06,
+            0.135,
+            0.237 - i % 2 * 0.046,
+        )
+    m.slab("oak", -0.301, 0.315, z, 0.366, 0.063, 0.084)
+
+
+def postcards(m):
+    # Freestanding postcard carousel, souvenir globes and a hanging canvas bag.
+    turn(m, "iron", -0.211, 0.554, 0, 0.058, 0.282)
+    turn(m, "brass", -0.211, 0.554, 0.047, 1.811, 0.037)
+    medallion(m, "iron", -0.211, 0.501, 1.749, 0.133, 0.094)
+    medallion(m, "honey", -0.211, 0.493, 1.749, 0.104)
+    for j in range(5 if not m.L else 4):
+        z = 0.29 + j * (0.263 if not m.L else 0.306)
+        width = 0.653
+        turn(m, "shade", -0.211, 0.53, z, 0.027, 0.312)
+        for i in (-1, 0, 1):
+            x = -0.211 + i * 0.218
+            m.slab("parchment", x, 0.341, z + 0.026, 0.211, 0.092, 0.213)
+            m.slab(
+                ("jade", "coral", "indigo", "seafoam", "sage")[(2 * j + i) % 5],
+                x,
+                0.288,
+                z + 0.04,
+                0.191,
+                0.019,
+                0.179,
+            )
+            if not m.L:
+                medallion(m, "honey", x + 0.039, 0.273, z + 0.17, 0.03)
+                silhouette(
+                    m,
+                    "green" if i else "ochre",
+                    x,
+                    0.266,
+                    z + 0.047,
+                    [(-0.094, 0), (0.094, 0), (0.094, 0.042), (-0.027, 0.103), (-0.094, 0.039)],
+                    0.015,
+                )
+        m.slab("brass", -0.211, 0.258, z + 0.036, width, 0.023, 0.029)
+    m.slab("oak", 0.358, 0.59, 0, 0.409, 0.477, 0.298)
+    m.slab("plaster", 0.358, 0.589, 0.293, 0.442, 0.505, 0.053)
+    turn(m, "rust", 0.353, 0.533, 0.343, 0.094, 0.168, 0.129)
+    sphere(m, "seafoam", 0.353, 0.533, 0.57, 0.183)
+    m.slab("oak", 0.359, 0.864, 0, 0.046, 0.054, 1.367)
+    m.slab("oak", 0.359, 0.81, 1.348, 0.246, 0.181, 0.044)
+    m.slab("parchment", 0.354, 0.691, 0.763, 0.393, 0.118, 0.381)
+    for i in (-1, 1):
+        m.rail("oak", (0.355 + i * 0.118, 0.643, 1.108), (0.355 + i * 0.087, 0.733, 1.383), 0.018, 5)
+    medallion(m, "jade", 0.354, 0.612, 0.965, 0.12, 0.031)
+    if not m.L:
+        medallion(m, "honey", 0.32, 0.584, 1.009, 0.051, 0.032)
+
+
+def press(m):
+    # Hand press with a screw, handle, platen and piles of stock.
+    z = table(m)
+    for x in (-0.399, 0.399):
+        m.slab("green", x, 0.637, z, 0.094, 0.347, 0.89)
+    m.slab("green", 0, 0.638, z + 0.822, 0.92, 0.384, 0.109)
+    m.slab("iron", 0, 0.625, z, 0.814, 0.523, 0.056)
+    m.slab("green", 0, 0.626, z + 0.461, 0.706, 0.482, 0.092)
+    turn(m, "brass", 0, 0.606, z + 0.546, 0.709, 0.056)
+    m.rail("iron", (-0.407, 0.606, z + 1.216), (0.407, 0.606, z + 1.216), 0.034, 7)
+    for x in (-0.426, 0.426):
+        sphere(m, "oak", x, 0.606, z + 1.216, 0.059)
+    for j in range(5):
+        m.slab(
+            "parchment" if j % 2 else "plaster",
+            0.018 * (j % 2),
+            0.559,
+            z + 0.056 + j * 0.051,
+            0.599,
+            0.446,
+            0.049,
+        )
+    if not m.L:
+        for j in range(7):
+            turn(m, "silver", 0, 0.606, z + 0.574 + j * 0.036, 0.013, 0.061)
+
+
+def coldcase(m):
+    # Lit upright fridge with a drop-in compressor and several drink sizes.
+    m.slab("glass", 0, 0.713, 0, 1.081, 0.568, 1.917)
+    m.slab("iron", 0, 0.448, 0, 1.131, 0.257, 0.265)
+    m.slab("silver", 0, 0.602, 1.812, 1.16, 0.63, 0.206)
+    m.slab("parchment", 0, 0.274, 1.855, 1.051, 0.04, 0.119)
+    for j in range(4):
+        z = 0.266 + 0.381 * j
+        m.slab("silver", 0, 0.433, z, 1.112, 0.329, 0.03)
+        n = 6 if not m.L else 4
+        step = 1.026 / n
+        for i in range(n):
+            x = (i - (n - 1) / 2) * step
+            paint = ("jade", "honey", "coral", "seafoam", "wine", "plaster", "indigo")[(j * 2 + i // 2) % 7]
+            h = 0.229 + 0.017 * ((i // 2 + j) % 3)
+            if m.L:
+                m.slab(paint, x, 0.357, z + 0.031, step * 0.875, 0.164, h)
+            else:
+                turn(m, paint, x, 0.379, z + 0.03, h, 0.073, 0.065)
+                turn(m, "parchment", x, 0.379, z + 0.097, 0.089, 0.074)
+                turn(m, "silver", x, 0.379, z + 0.027 + h, 0.045, 0.062, 0.036)
+    for x in (-0.541, 0, 0.541):
+        m.slab("iron", x, 0.254, 0.254, 0.046, 0.09, 1.577)
+    if not m.L:
+        m.slab("silver", 0.054, 0.199, 0.873, 0.028, 0.088, 0.369)
+        for i in range(5):
+            m.slab("slate", 0, 0.307, 0.053 + 0.037 * i, 0.97, 0.032, 0.016)
+
+
+def bowl(m, x, y, z, r, food):
+    turn(m, "chalk", x, y, z, r * 0.542, r * 0.52, r)
+    turn(m, food, x, y, z + r * 0.541, r * 0.153, r * 0.94, r * 0.63)
+    if not m.L:
+        for j in range(4):
+            a = j * 1.57
+            turn(
+                m,
+                "sage" if j % 2 else "parchment",
+                x + 0.411 * r * cos(a),
+                y + 0.475 * r * sin(a),
+                z + 0.671 * r,
+                0.156 * r,
+                0.156 * r,
+            )
+
+
+def banchan(m):
+    # Sizzling stone pot on a trivet, rice, pickles, small dishes and metal chopsticks.
+    z = table(m, 0.481)
+    turn(m, "oak", -0.087, 0.667, z, 0.056, 0.224)
+    turn(m, "iron", -0.087, 0.667, z + 0.055, 0.162, 0.146, 0.217)
+    turn(m, "rust", -0.087, 0.667, z + 0.216, 0.041, 0.201)
+    turn(m, "parchment", -0.073, 0.664, z + 0.251, 0.032, 0.108)
+    turn(m, "honey", -0.068, 0.663, z + 0.282, 0.029, 0.067, 0.049)
+    for j, (x, y) in enumerate(
+        [(-0.381, 0.736), (-0.419, 0.473), (-0.182, 0.376), (0.076, 0.394), (0.29, 0.513)]
+    ):
+        bowl(m, x, y, z, 0.113, ("parchment", "jade", "rust", "sage", "ochre")[j])
+    turn(m, "silver", 0.311, 0.754, z, 0.143, 0.112, 0.127)
+    turn(m, "chalk", 0.311, 0.754, z + 0.141, 0.036, 0.122, 0.074)
+    for x in (0.479, 0.514):
+        m.rail("silver", (x, 0.36, z + 0.012), (x, 0.809, z + 0.012), 0.011, 6)
+
+
+def spit(m):
+    # Rotating vertical grill in a three-sided steel hood.
+    z = table(m, 0.517)
+    m.slab("silver", -0.146, 0.805, z, 0.748, 0.149, 1.231)
+    m.slab("iron", -0.146, 0.592, z + 1.186, 0.787, 0.592, 0.085)
+    m.slab("iron", -0.146, 0.608, z, 0.78, 0.591, 0.063)
+    for j in range(5):
+        m.slab("rust", -0.132, 0.71, z + 0.124 + j * 0.196, 0.652, 0.06, 0.164)
+    turn(m, "silver", -0.148, 0.493, z + 0.06, 1.135, 0.029)
+    for i in range(9):
+        r = 0.127 + i * 0.012
+        turn(m, ("oak", "ochre", "peach")[i % 3], -0.148, 0.493, z + 0.146 + i * 0.103, 0.105, r, r + 0.019)
+    for j in range(6):
+        turn(m, "parchment" if j % 2 else "honey", 0.372, 0.621, z + 0.055 * j, 0.054, 0.176)
+
+
+def brunch(m):
+    # A griddle stack with butter and fruit, a coffee service and a syrup flask.
+    z = table(m, 0.486)
+    turn(m, "chalk", -0.13, 0.467, z, 0.047, 0.191, 0.269)
+    for j in range(5):
+        x = -0.127 + 0.012 * cos(j * 1.53)
+        turn(m, "honey", x, 0.477, z + 0.044 + j * 0.047, 0.047, 0.173)
+        turn(m, "ochre", x, 0.477, z + 0.079 + j * 0.047, 0.014, 0.167)
+    m.slab("parchment", -0.149, 0.48, z + 0.282, 0.092, 0.114, 0.049)
+    for j in range(3):
+        sphere(m, "wine", 0.072, 0.407 + 0.068 * j, z + 0.074, 0.038)
+    turn(m, "slate", -0.369, 0.765, z, 0.034, 0.179)
+    turn(m, "seafoam", -0.369, 0.765, z + 0.031, 0.184, 0.095, 0.127)
+    turn(m, "shade", -0.369, 0.765, z + 0.214, 0.009, 0.114)
+    medallion(m, "seafoam", -0.495, 0.742, z + 0.144, 0.071, 0.046)
+    turn(m, "oak", 0.329, 0.731, z, 0.261, 0.123, 0.102)
+    turn(m, "silver", 0.329, 0.731, z + 0.257, 0.086, 0.103, 0.064)
+    m.slab("iron", 0.371, 0.731, z + 0.339, 0.197, 0.093, 0.043)
+    if not m.L:
+        bowl(m, 0.331, 0.399, z, 0.148, "coral")
+
+
+def simmer(m):
+    # Twin broth pan on a portable burner, ladle, greens and stacked plates.
+    z = table(m, 0.46)
+    m.slab("iron", -0.118, 0.601, z, 0.632, 0.541, 0.116)
+    medallion(m, "silver", 0.076, 0.282, z + 0.054, 0.049, 0.056)
+    turn(m, "silver", -0.118, 0.594, z + 0.116, 0.166, 0.22, 0.29)
+    turn(m, "rust", -0.118, 0.594, z + 0.28, 0.026, 0.264)
+    for x in (-0.42, 0.179):
+        m.slab("iron", x, 0.604, z + 0.209, 0.121, 0.077, 0.036)
+    m.slab("silver", -0.121, 0.596, z + 0.301, 0.018, 0.554, 0.024)
+    for j in range(6):
+        a = j * 1.047
+        turn(
+            m,
+            ("parchment", "sage", "coral")[j % 3],
+            -0.121 + 0.172 * cos(a),
+            0.591 + 0.155 * sin(a),
+            z + 0.306,
+            0.049,
+            0.066,
+        )
+    m.rail("silver", (-0.264, 0.681, z + 0.31), (-0.439, 0.801, z + 0.744), 0.017, 6)
+    for i in range(4):
+        turn(m, "chalk", 0.386, 0.652, z + 0.061 * i, 0.044, 0.123, 0.171)
+    bowl(m, 0.347, 0.365, z, 0.122, "sage")
+
+
+def salad(m):
+    # Stainless inserts under a sneeze guard, prep bowls and a paper tub dispenser.
+    z = table(m)
+    for x in (-0.54, 0.54):
+        m.slab("silver", x, 0.584, z, 0.037, 0.042, 0.769)
+    m.slab("silver", 0, 0.567, z + 0.747, 1.153, 0.316, 0.052)
+    m.slab("parchment", 0, 0.417, z + 0.702, 0.873, 0.066, 0.05)
+    for j in range(2):
+        for i in range(3):
+            x = -0.374 + 0.264 * i
+            y = 0.429 + 0.297 * j
+            h = z + 0.145 * j
+            m.slab("silver", x, y, z, 0.255, 0.28, 0.106 + 0.145 * j)
+            turn(
+                m,
+                ("sage", "coral", "green", "honey", "wine", "seafoam")[j * 3 + i],
+                x,
+                y,
+                h + 0.101,
+                0.071,
+                0.124,
+                0.081,
+            )
+            if not m.L:
+                for s in (-1, 1):
+                    turn(m, "parchment" if j else "green", x + s * 0.063, y - 0.031, h + 0.154, 0.046, 0.041)
+    for j in range(6):
+        turn(m, "chalk" if j % 2 else "parchment", 0.384, 0.576, z + 0.071 * j, 0.097, 0.084, 0.123)
+
+
 DISPLAYS = [
+    postcards,
+    press,
+    coldcase,
+    banchan,
+    spit,
+    brunch,
+    simmer,
+    salad,
+    sparring,
+    camera,
+    exhibit,
+    stage,
+    decks,
+    pumps,
+    curio,
+    booth,
+    waiting,
+    rehab,
+    vet,
+    consult,
+    drafts,
+    archive,
+    shared,
+    classroom,
+    playroom,
     motors,
     storage,
     listings,

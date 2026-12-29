@@ -44,6 +44,7 @@ paints = dict(
     canvas="325150",
     vermilion="b64a39",
     midnight="222b38",
+    timberOak="705244",
     boardMist="c8c8b8",
     boardGrey="8c9390",
     boardSand="bbab92",
@@ -103,8 +104,11 @@ def surface(key, color):
         return "brick.1"
     if key in ("slate", "plaster"):
         return "mineral"
-    if key.startswith(("board", "loft", "timber")) and color != "glass":
-        return "wood"
+    if key.startswith(("board", "loft", "timber")):
+        if color in ("oak", "timberOak") or key.startswith("board"):
+            return "wood"
+        if color in ("chalk", "plaster", "shade"):
+            return "paint"
     if key in ("chalk", "peach"):
         return "wood_siding.1"
     if key.startswith("trim") or key in ("green", "iron", "indigo", "jade", "wine", "ochre"):
@@ -139,8 +143,9 @@ def surface(key, color):
 
 
 @cache
-def swatch(name, level):
-    # All parts using a finish share these image bytes, including different paints.
+def swatch(name, level, boards=False):
+    # All four board colours use the same weathered paint over wood grain.
+    # Leave the coarser grain for exposed timber and other narrow trim.
     folder = root.parents[1] / "textures/swatches" / (name if "." in name else "finish." + name)
     tile = name == "tile"
     repeat = 1.8 if tile else json.loads((folder / "texture.json").read_text())["tile_m"]
@@ -162,7 +167,7 @@ def swatch(name, level):
         # their hue. Retain grain, water marks and irregular mineral deposits.
         gray = ImageOps.grayscale(base)
         mean = ImageStat.Stat(gray).mean[0]
-        contrast = {"mineral": 1.45, "wood": 1.8, "glass": 1}.get(name, 1.4)
+        contrast = 0.68 if boards else {"mineral": 1.45, "wood": 1.8, "glass": 1}.get(name, 1.4)
         base = gray.point(lambda x: 224 + (x - mean) * contrast).convert("RGB")
     colour = encode(base, "JPEG")
     if level:
@@ -176,32 +181,49 @@ def swatch(name, level):
 
 
 textures = {}
+pending = []
+
+
+def paint_role(key, role):
+    if role == "oak" and key.startswith("timber"):
+        return "timberOak"
+    elif role == "edge":
+        return "oak" if key.startswith("wood") else "chalk" if key == "lightDoor" else "slate"
+    elif role in ("frame", "door") and key in ("lightDoor", "shadePair", "shadeTrio"):
+        return "slate" if key == "lightDoor" else "iron"
+    elif role in ("frame", "door") and key in ("wood4-2", "splay2"):
+        return "oak"
+    elif key == "lightDoor" and role == "paving":
+        return "chalk"
+    elif role == "shade" and key in ("shadeTrio", "shadePair", "bayBlind"):
+        return "plaster"
+    else:
+        return role if role in paints else roles[role]
+
+
+def finish_group(key, color):
+    # The two zinc treatments have different metalness.
+    return "brass" if color == "brass" else surface(key, color)
 
 
 def emit(key, groups, level):
-    for role, vertices, faces in groups:
-        if not faces:
-            continue
-        if role == "edge":
-            color = "oak" if key.startswith("wood") else "chalk" if key == "lightDoor" else "slate"
-        elif role in ("frame", "door") and key in ("lightDoor", "shadePair", "shadeTrio"):
-            color = "slate" if key == "lightDoor" else "iron"
-        elif role in ("frame", "door") and key in ("wood4-2", "splay2"):
-            color = "oak"
-        elif key == "lightDoor" and role == "paving":
-            color = "chalk"
-        elif role == "shade" and key in ("shadeTrio", "shadePair", "bayBlind"):
-            color = "plaster"
-        else:
-            color = role if role in paints else roles[role]
-        # At street distance keep the full set of PBR surfaces. Once the
-        # details are subpixel, paint the opaque parts of a fixture in
-        # vertex colours. Glass with transparency, light sources, lettering
-        # and runtime swatches stay independent.
+    draws = [(paint_role(key, role), v, f) for role, v, f in groups if f]
+    close = level == 0 and key.startswith(("stock-", "back"))
+    # A single-colour finish needs no per-vertex colour buffer. Join
+    # paints only when they have the same maps and material properties.
+    independent = ("glazing", "glow", "canvas")
+    finishes = {}
+    if close:
+        for color, _, _ in draws:
+            if color not in independent:
+                finishes.setdefault(finish_group(key, color), set()).add(color)
+    for color, vertices, faces in draws:
+        # Distant fittings use one painted finish. Separate light sources,
+        # transparent glazing, runtime colours and reusable lettering.
         batched = (
-            level in (1, 2)
+            color not in independent
+            and (level in (1, 2) or (close and len(finishes[finish_group(key, color)]) > 1))
             and not key.startswith("letter")
-            and color not in ("glazing", "glow", "canvas")
             and key not in paints
             and key not in ("tile", "roofL", "roofR")
         )
@@ -210,7 +232,9 @@ def emit(key, groups, level):
             paint = [1.0] * 3 if key == "tile" else [min(1.0, v / srgb(224 / 255)) for v in paint]
         elif key == "tile":
             paint = [srgb(c / 255) for c in (49, 94, 104)]
-        if batched:
+        if close and batched:
+            label = key + ":finish-" + finish_group(key, color) + str(level)
+        elif batched:
             joined = (
                 "glassJoinery" if key.startswith(("pier", "grid", "ribbon", "arcade", "fluted")) else "paint"
             )
@@ -225,8 +249,8 @@ def emit(key, groups, level):
                 mat["emissiveFactor"] = [0.92, 0.55, 0.19]
             mat.roughness = 0.24 if not batched and color in ("glass", "glazing") else 0.72
             if level < 2 and not key.startswith("letter"):
-                name = "paint" if batched else surface(key, color)
-                textures[label] = swatch(name, level)
+                name = "paint" if batched and not close else surface(key, color)
+                textures[label] = swatch(name, level, key.startswith("board"))
                 mat.metallic = (0.72 if color == "brass" else 0.32) if name == "zinc" else 0.0
                 if not level:
                     mat.roughness = 1.0
@@ -240,7 +264,9 @@ def emit(key, groups, level):
                 "color", np.tile(np.array(paint + [1.0], dtype=np.float32), len(vertices))
             )
         obj = bpy.data.objects.new(label, mesh)
-        bpy.context.collection.objects.link(obj)
+        # Lettering evaluates the dependency graph for each glyph. Keep
+        # finished pieces out of that graph until every glyph is ready.
+        pending.append(obj)
 
 
 CORE = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉè()/:#@%?âæàçêëôöøùûÿÁÍÓÚÑÜÃãÀÈÇÊÔÄÖÅåß–“”‘·×$"
@@ -401,6 +427,7 @@ def level_file(level, reach):
             "Dining",
             "Shop",
             "Studio",
+            "Study",
             "Slats",
             "Hearth",
             "Drapes",
@@ -421,6 +448,9 @@ def level_file(level, reach):
             alphabet(level, face, filename)
         for filename, chars in extra_letters().items():
             alphabet(level, "shared", filename, chars)
+    for obj in pending:
+        bpy.context.collection.objects.link(obj)
+    pending.clear()
     model = write_glb(out / f"{name}-{level}.glb", list(bpy.context.scene.objects), textures)
     return dict(model, until_m=reach)
 

@@ -59,6 +59,29 @@ test("near surfaces share PBR images and drop detail at distance", () => {
   }
 });
 
+test("each close display shares one draw per opaque finish while retaining its paint", () => {
+  const bytes = readFileSync(new URL("../../models/structures/street-front-0.glb", import.meta.url));
+  const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+  const groups = new Set();
+  const combined = new Set();
+  for (const part of doc.meshes[0].primitives) {
+    const material = doc.materials[part.material];
+    const [key] = material.name.split(":");
+    if (!/^(stock-|back[A-Z])/.test(key) || material.alphaMode || material.emissiveFactor) continue;
+    const { baseColorFactor, ...surface } = material.pbrMetallicRoughness;
+    const group = JSON.stringify([key, surface, material.normalTexture]);
+    assert.ok(!groups.has(group), key + " draws the same finish twice");
+    groups.add(group);
+    const { POSITION, COLOR_0 } = part.attributes;
+    if (COLOR_0 === undefined) continue;
+    combined.add(key);
+    assert.deepEqual(baseColorFactor, [1, 1, 1, 1], key);
+    assert.equal(doc.accessors[COLOR_0]?.count, doc.accessors[POSITION].count, key);
+  }
+  for (const key of ["stock-postcards", "stock-coldcase", "backStudy"]) assert.ok(combined.has(key), key);
+  assert.ok(groups.size > 50);
+});
+
 test("both sign levels carry three complete, distinct alphabets", () => {
   for (const level of [0, 1]) {
     const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
@@ -152,13 +175,13 @@ test("lamps and shelf lights retain warm emission in the two display levels", ()
 
 test("specialty inserts fit a single shelf bay behind the glass", () => {
   const keys =
-    "banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers motors storage listings cinema arcade tattoo beauty spa yoga herbal humidor paint kitchen guitar toys luggage tailor rolls linens catch grill rotisserie cheese sweets paper".split(
+    "banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers motors storage listings cinema arcade tattoo beauty spa yoga herbal humidor paint kitchen guitar toys luggage tailor rolls linens catch grill rotisserie cheese sweets paper waiting rehab vet consult drafts archive shared classroom playroom sparring camera exhibit stage decks pumps curio booth postcards press coldcase banchan spit brunch simmer salad".split(
       " ",
     );
   for (const level of [0, 1, 2]) {
     const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
     const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
-    for (const name of ["Atelier", "Workshop", "Gallery", "Stage", "Kitchen"]) {
+    for (const name of ["Atelier", "Workshop", "Gallery", "Stage", "Kitchen", "Study"]) {
       assert.equal(
         doc.materials.some((m) => m.name.startsWith("back" + name + ":")),
         level < 2,
@@ -298,6 +321,7 @@ test("theatre canopy, repair bay and alternate back walls end at their intended 
       "garageLift",
       "garageRoll",
       "backSlats",
+      "backStudy",
       "backDrapes",
       "backHearth",
       "backCellar",

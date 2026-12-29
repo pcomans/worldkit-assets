@@ -692,6 +692,7 @@ def backdrop(level, kind):
             "Cafe": "oak",
             "Dining": "wine",
             "Studio": "plaster",
+            "Study": "plaster",
             "Shop": "indigo",
             "Slats": "shade",
             "Drapes": "shade",
@@ -888,6 +889,30 @@ def backdrop(level, kind):
                 0.112,
                 0.134 + (k % 4) * 0.023,
             )
+    elif kind == "Study":
+        # Shallow shelving beside a pair of framed sheets and a library light.
+        panel("oak", 0, 0, 2.518, 0.747)
+        panel("brass", 0, 0.733, 2.503, 0.028, 1.028)
+        panel("shade", -0.666, 0.778, 1.103, 1.432, 1.04)
+        for row in range(4):
+            z = 0.8 + 0.337 * row
+            m.slab("oak", -0.666, 1.005, z, 1.088, 0.097, 0.047)
+            n = 5 if level else 9
+            for j in range(n):
+                x = -1.164 + (0.5 + j) * 0.988 / n
+                h = 0.204 + (j % 3) * 0.024
+                panel(
+                    ("wine", "indigo", "jade", "oak")[(j // 3 + row) % 4], x, z + 0.047, 0.895 / n, h, 0.991
+                )
+                if not level:
+                    panel("parchment", x, z + h - 0.024, 0.072, 0.028, 0.982)
+        for x, h in ((0.273, 1.061), (0.841, 1.288)):
+            panel("brass", x, h, 0.508, 0.701, 1.036)
+            panel("shade", x, h + 0.024, 0.463, 0.656, 1.022)
+            panel("parchment", x, h + 0.068, 0.371, 0.565, 1.013)
+            panel("plaster", x, h + 0.241, 0.279, 0.292, 1.003)
+        m.slab("brass", 0.51, 1.01, 2.087, 0.935, 0.085, 0.07)
+        m.slab("glow", 0.51, 1.006, 2.045, 0.84, 0.076, 0.045)
     elif kind == "Studio":
         for x in (-0.64, 0.64):
             panel("brass", x, 0.492, 0.868, 1.478)
