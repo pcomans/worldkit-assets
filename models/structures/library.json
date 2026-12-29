@@ -11223,6 +11223,202 @@
           -0.06
         ]
       ]
+    },
+    {
+      "name": "yerba-buena-water-tank",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "yerba-buena-water-tank-0.glb",
+          "bytes": 554336,
+          "sha256": "cef145d5f48a3f71f81a9fccbdd3e4ca78cab474d7bdf61fe6e3121556a142d8",
+          "triangles": 16084
+        },
+        {
+          "until_m": 88,
+          "file": "yerba-buena-water-tank-1.glb",
+          "bytes": 423544,
+          "sha256": "985c5646a867e7861189ddb64e7aa7b1646b457ed9562616814b04f2b848eb8c",
+          "triangles": 11700
+        },
+        {
+          "until_m": 320,
+          "file": "yerba-buena-water-tank-2.glb",
+          "bytes": 131376,
+          "sha256": "61a6e45d46a57571b166a29f8047292878376272ad388ce658549f2267d4b405",
+          "triangles": 5684
+        },
+        {
+          "until_m": 20000,
+          "file": "yerba-buena-water-tank-3.glb",
+          "bytes": 30424,
+          "sha256": "1c431f858f20a3206a49d88f42152da7592d42b94a5b9c0a66a1d8a3cb5a60d1",
+          "triangles": 1128
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -9.899,
+          0.002,
+          -23.598
+        ],
+        [
+          13.779,
+          13.481,
+          0.922
+        ]
+      ]
+    },
+    {
+      "name": "east-cut-two-bay",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "east-cut-two-bay-0.glb",
+          "bytes": 616184,
+          "sha256": "6d67c67a89912c649d4a859c7fee4571f25975105408cfb830a1a3ef78931676",
+          "triangles": 14436
+        },
+        {
+          "until_m": 88,
+          "file": "east-cut-two-bay-1.glb",
+          "bytes": 231208,
+          "sha256": "1967afe1f2e0642170d03ecea42c4066bdc48d944f8cbe13ce0c98abc5afd1dd",
+          "triangles": 5088
+        },
+        {
+          "until_m": 320,
+          "file": "east-cut-two-bay-2.glb",
+          "bytes": 46100,
+          "sha256": "8734e5568ab5048b5517a76ed55f2a1bdf626d8ffd50283d7948c3620a678a92",
+          "triangles": 1336
+        },
+        {
+          "until_m": 20000,
+          "file": "east-cut-two-bay-3.glb",
+          "bytes": 12872,
+          "sha256": "e3e98f91dbf224e24e8f72751b7f97b7bb4c97bc1922c0c12b89160e8490245f",
+          "triangles": 296
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.058,
+          0.002,
+          -5.275
+        ],
+        [
+          12.338,
+          5.466,
+          0.032
+        ]
+      ]
+    },
+    {
+      "name": "east-cut-three-bay",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "east-cut-three-bay-0.glb",
+          "bytes": 875316,
+          "sha256": "920dff36c904b1a0a7ea4d843ebf71c0a0ceb9312ad951e1f27a34d44aaadf3b",
+          "triangles": 20736
+        },
+        {
+          "until_m": 88,
+          "file": "east-cut-three-bay-1.glb",
+          "bytes": 318204,
+          "sha256": "58a956ef1628ddeb0114972dec86b1f03feba4f319d346aa5a19c2a7f2c00589",
+          "triangles": 7300
+        },
+        {
+          "until_m": 320,
+          "file": "east-cut-three-bay-2.glb",
+          "bytes": 62972,
+          "sha256": "544bb4ca681f4e20f612c496acc6deed2793bfe94dd09ffaec1e9d01e34c4062",
+          "triangles": 1884
+        },
+        {
+          "until_m": 20000,
+          "file": "east-cut-three-bay-3.glb",
+          "bytes": 16668,
+          "sha256": "743912745556727026e3c7f75d6db85c18e1bf7d3c14f0183520fb1c5b3c67c9",
+          "triangles": 424
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.058,
+          0.002,
+          -5.275
+        ],
+        [
+          18.479,
+          5.466,
+          0.032
+        ]
+      ]
+    },
+    {
+      "name": "treasure-island-row",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 24,
+          "file": "treasure-island-row-0.glb",
+          "bytes": 372572,
+          "sha256": "37c732440a9f728f73b9c8d7ae057817bee8dab52355319e1d1d3c87ecff590a",
+          "triangles": 9664
+        },
+        {
+          "until_m": 88,
+          "file": "treasure-island-row-1.glb",
+          "bytes": 266184,
+          "sha256": "48d16cfb4923d87d1dfedff5c1cddb57e10135b4a7657a220bac2bc828dfb2d0",
+          "triangles": 5992
+        },
+        {
+          "until_m": 320,
+          "file": "treasure-island-row-2.glb",
+          "bytes": 95472,
+          "sha256": "aaa3d87810678fbcce1e3c4589a34d775faa65b589f4ed8a635e1c073ffceb33",
+          "triangles": 3760
+        },
+        {
+          "until_m": 20000,
+          "file": "treasure-island-row-3.glb",
+          "bytes": 25040,
+          "sha256": "927662a4b971685a033d293f5351d5118b3a08b4dc3b63b7effc50050105ab4d",
+          "triangles": 808
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.462,
+          0.002,
+          -11.579
+        ],
+        [
+          28.362,
+          7.125,
+          1.459
+        ]
+      ]
     }
   ]
 }
