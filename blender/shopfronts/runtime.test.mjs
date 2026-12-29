@@ -4,7 +4,7 @@ import test from "node:test";
 
 test("a library refresh must preserve the agreed layout version", () => {
   const { variants } = JSON.parse(readFileSync(new URL("../../models/structures/library.json", import.meta.url)));
-  assert.deepEqual(variants.find((v) => v.name === "street-front").config, { family: "facade", layout: 4 });
+  assert.deepEqual(variants.find((v) => v.name === "street-front").config, { family: "facade", layout: 5 });
 });
 
 for (let i = 0; i < 4; i++) {
@@ -18,6 +18,9 @@ for (let i = 0; i < 4; i++) {
     const has = (key) => materials.some((m) => m.name.startsWith(key));
     assert.ok(has("iron:"));
     assert.equal(has("landing:"), i < 3);
+    for (const key of ["belt", "arcade1", "arcade3", "fluted1", "fluted3"]) {
+      assert.equal(has(key + ":"), i < 3, key);
+    }
     assert.equal(has("letter"), i < 2);
     assert.equal(has("stock-"), i < 2);
     for (const key of ["bar1", "cafe1", "restaurant1", "grocery1", "bakery1", "clothing1"]) {
@@ -113,17 +116,18 @@ test("shopfront trim, cloth and ink can change colour without another copy of ea
     }
     const pigments = new Set();
     for (const tone of ["ink", "spruce", "earth", "marine", "oxblood", "stone"]) {
-      for (const key of ["cloth-" + tone, ...[0, 1, 2].map(n => "trim-" + tone + n)]) {
-        const [material] = doc.materials.filter(m => m.name.startsWith(key + ":"));
+      for (const key of ["cloth-" + tone, ...[0, 1, 2].map((n) => "trim-" + tone + n)]) {
+        const [material] = doc.materials.filter((m) => m.name.startsWith(key + ":"));
         assert.ok(material, key);
-        const rgb=material.pbrMetallicRoughness.baseColorFactor.slice(0,3).map(x=>x**(1/2.2));
+        const rgb = material.pbrMetallicRoughness.baseColorFactor.slice(0, 3).map((x) => x ** (1 / 2.2));
         assert.ok(Math.max(...rgb) - Math.min(...rgb) < 0.21, key);
         pigments.add(rgb.join(","));
       }
     }
     assert.equal(pigments.size, 24);
-    for(const key of ["hanging", "decal", "frameBoard"]) assert.equal(parts.has(key),level<2,key);
-    for (const key of ["stripe3", "hood", "awning", "valance"]) {
+    for (const key of ["hanging", "decal", "frameBoard", "lantern", "screen", "shopPier", "scroll"])
+      assert.equal(parts.has(key), level < 2, key);
+    for (const key of ["stripe3", "hood", "awning", "valance", "tent"]) {
       assert.equal(doc.materials.filter((m) => m.name === key + ":canvas" + level).length, 1, key);
     }
     for (const key of ["backCafe", "backShop", "backStudio", "backDining"]) {
@@ -228,20 +232,50 @@ test("shared entries and furnished upstairs openings keep their joinery and tran
 
 test("each upper floor module fits the same bay at each visible level", () => {
   for (let level = 0; level < 4; level++) {
-    const data=readFileSync(new URL(`../../models/structures/street-front-${level}.glb`,import.meta.url));
-    const gltf=JSON.parse(data.subarray(20,20+data.readUInt32LE(12)));
-    for(const key of ["pier","grid","ribbon"]) for(const rows of [1,3]){
-      const label=key+rows+":";
-      const parts=gltf.meshes[0].primitives.filter(p=>gltf.materials[p.material].name.startsWith(label));
-      if (level===3) {assert.equal(parts.length,0); continue;}
-      assert.ok(parts.length>0 && parts.length<=6,label);
-      assert.ok(parts.some(p=>gltf.materials[p.material].name.startsWith(label+"glass")));
-      const positions=parts.map(p=>gltf.accessors[p.attributes.POSITION]);
-      for(const pos of positions){
-        assert.ok(pos.min[0]>=-0.001 && pos.max[0]<=9.601);
-        assert.ok(pos.min[1]>=-0.001 && pos.max[1]<=3.5*rows+0.001);
-        assert.ok(pos.min[2]>=-0.001 && pos.max[2]<=0.36);
+    const data = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const gltf = JSON.parse(data.subarray(20, 20 + data.readUInt32LE(12)));
+    for (const key of ["pier", "grid", "ribbon", "arcade", "fluted"])
+      for (const rows of [1, 3]) {
+        const label = key + rows + ":";
+        const parts = gltf.meshes[0].primitives.filter((p) => gltf.materials[p.material].name.startsWith(label));
+        if (level === 3) {
+          assert.equal(parts.length, 0);
+          continue;
+        }
+        assert.ok(parts.length > 0 && parts.length <= 6, label);
+        assert.ok(parts.some((p) => gltf.materials[p.material].name.startsWith(label + "glass")));
+        const positions = parts.map((p) => gltf.accessors[p.attributes.POSITION]);
+        for (const pos of positions) {
+          assert.ok(pos.min[0] >= -0.001 && pos.max[0] <= 9.601);
+          assert.ok(pos.min[1] >= -0.001 && pos.max[1] <= 3.5 * rows + 0.001);
+          assert.ok(pos.min[2] >= -0.001 && pos.max[2] <= 0.36);
+        }
       }
+  }
+});
+
+test("middle distance fixtures instance as one coloured finish plus glass and light", () => {
+  for (const level of [1, 2]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const groups = new Map();
+    for (const prim of doc.meshes[0].primitives) {
+      const [key, role] = doc.materials[prim.material].name.split(":");
+      if (
+        !/^(stock-|back[A-Z]|trio|shadePair|wide4-2|sash|pier\d|grid\d|ribbon\d|streetBay|arcade|fluted|belt)/.test(key)
+      )
+        continue;
+      if (!groups.has(key)) groups.set(key, []);
+      if (role === "glazing" + level || role === "glow" + level) continue;
+      groups.get(key).push(prim);
     }
+    assert.ok(groups.size > (level === 1 ? 60 : 8));
+    for (const [key, prims] of groups) {
+      assert.equal(prims.length, 1, key);
+      const { POSITION, COLOR_0 } = prims[0].attributes;
+      assert.ok(Number.isInteger(COLOR_0), key);
+      assert.equal(doc.accessors[COLOR_0].count, doc.accessors[POSITION].count);
+    }
+    if (level === 2) assert.ok(groups.has("streetBay"));
   }
 });

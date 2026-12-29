@@ -6,6 +6,7 @@ from io import BytesIO
 from PIL import Image, ImageOps, ImageStat
 from pathlib import Path
 import bpy
+import numpy as np
 from fontTools.ttLib import TTFont
 import apartments, parts, elevation, merchandise
 
@@ -108,6 +109,7 @@ def surface(key, color):
         in (
             "canvas",
             "valance",
+            "tent",
             "stripe3",
             "hood",
             "awning",
@@ -186,34 +188,51 @@ def emit(key, groups, level):
             color = "plaster"
         else:
             color = role if role in paints else roles[role]
-        label = key + ":" + color + str(level)
+        # At street distance keep the full set of PBR surfaces. Once the
+        # details are subpixel, paint the opaque parts of a fixture in
+        # vertex colours. Glass with transparency, light sources, lettering
+        # and runtime swatches stay independent.
+        batched = (
+            level in (1, 2)
+            and not key.startswith("letter")
+            and color not in ("glazing", "glow", "canvas")
+            and key not in paints
+            and key not in ("tile", "roofL", "roofR")
+        )
+        paint = [srgb(c / 255) for c in bytes.fromhex(paints[color])]
+        if level < 2 and not key.startswith("letter"):
+            paint = [1.0] * 3 if key == "tile" else [min(1.0, v / srgb(224 / 255)) for v in paint]
+        elif key == "tile":
+            paint = [srgb(c / 255) for c in (49, 94, 104)]
+        if batched:
+            joined = (
+                "glassJoinery" if key.startswith(("pier", "grid", "ribbon", "arcade", "fluted")) else "paint"
+            )
+            label = key + ":" + joined + str(level)
+        else:
+            label = key + ":" + color + str(level)
         mat = bpy.data.materials.get(label)
         if mat is None:
             mat = bpy.data.materials.new(label)
-            mat.diffuse_color = [srgb(c / 255) for c in bytes.fromhex(paints[color])] + [
-                0.15 if color == "glazing" else 1
-            ]
+            mat.diffuse_color = [1.0] * 4 if batched else paint + [0.15 if color == "glazing" else 1.0]
             if color == "glow":
                 mat["emissiveFactor"] = [0.92, 0.55, 0.19]
-            mat.roughness = 0.24 if color in ("glass", "glazing") else 0.72
+            mat.roughness = 0.24 if not batched and color in ("glass", "glazing") else 0.72
             if level < 2 and not key.startswith("letter"):
-                name = surface(key, color)
+                name = "paint" if batched else surface(key, color)
                 textures[label] = swatch(name, level)
-                tint = (
-                    [1.0] * 3
-                    if name == "tile"
-                    else [min(1.0, v / srgb(224 / 255)) for v in mat.diffuse_color[:3]]
-                )
-                mat.diffuse_color = tint + [mat.diffuse_color[3]]
                 mat.metallic = (0.72 if color == "brass" else 0.32) if name == "zinc" else 0.0
                 if not level:
                     mat.roughness = 1.0
-            elif key == "tile":
-                mat.diffuse_color = [srgb(c / 255) for c in (49, 94, 104)] + [1.0]
         mesh = bpy.data.meshes.new(label)
         mesh.from_pydata(vertices, [], faces)
         mesh.update()
         mesh.materials.append(mat)
+        if batched:
+            colors = mesh.color_attributes.new("COLOR_0", "FLOAT_COLOR", "POINT")
+            colors.data.foreach_set(
+                "color", np.tile(np.array(paint + [1.0], dtype=np.float32), len(vertices))
+            )
         obj = bpy.data.objects.new(label, mesh)
         bpy.context.collection.objects.link(obj)
 
@@ -311,14 +330,18 @@ def level_file(level, reach):
         if level == 3:
             continue
         emit("landing" if key == "iron" else key, apartments.make(key, house[key], level), level)
+    if level == 2:
+        emit("streetBay", elevation.street_bay(level), level)
     if level < 3:
-        for kind in ("pier", "grid", "ribbon"):
+        emit("belt", elevation.belt(level), level)
+        for kind in ("pier", "grid", "ribbon", "arcade", "fluted"):
             for rows in (1, 3):
                 emit(kind + str(rows), elevation.upper_storeys(level, kind, rows), level)
         for key in ["steel4-2", "wood4-2", "wide4-2", "stripe3", "sash"]:
             emit(key, parts.make(key, shop[key], level), level)
         for label, key in [("awning", "canvas3"), ("hood", "hood3"), ("roller", "roller4-2")]:
             emit(label, parts.make(key, shop[key], level), level)
+        emit("tent", elevation.tent(level), level)
         emit("marquee", elevation.marquee(level), level)
         valance = dict(shop["canvas3"], width=4.0, depth=1.02, skirt=0.39, fall=0.32)
         emit("valance", parts.make("valance", valance, level), level)
@@ -336,6 +359,10 @@ def level_file(level, reach):
             emit("gate", parts.make("gate4-2", shop["gate4-2"], level), level)
         emit("lamp", elevation.lamp(level), level)
         emit("directory", elevation.directory(level), level)
+        emit("shopPier", elevation.shop_pier(level), level)
+        emit("screen", elevation.screen(level), level)
+        emit("scroll", elevation.scroll(level), level)
+        emit("lantern", elevation.lantern(level), level)
         emit("hanging", elevation.hanging(level), level)
         emit("frameBoard", elevation.frame_board(level), level)
         emit("decal", elevation.decal(level), level)
@@ -367,5 +394,5 @@ lods = [level_file(i, reach) for i, reach in enumerate([35, 95, 220, 2000])]
 path = out / "library.json"
 catalogue = json.loads(path.read_text())
 catalogue["variants"] = [v for v in catalogue["variants"] if v["name"] != name]
-catalogue["variants"].append(dict(name=name, config=dict(family="facade", layout=4), lods=lods, collision=[]))
+catalogue["variants"].append(dict(name=name, config=dict(family="facade", layout=5), lods=lods, collision=[]))
 path.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False) + "\n")

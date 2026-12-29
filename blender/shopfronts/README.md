@@ -42,17 +42,25 @@ Original Blender family designs by the WorldKit project, adapted from its apartm
 
 ## Runtime family
 
-The runtime exporter targets facade layout 4. One kit covers all the
+The runtime exporter targets facade layout 5. One kit covers all the
 buildings in view at its distance. A block chooses a group of three
 wood paints and matching canvas. The player uses those shared material
 handles on the trim and awnings. It fits signs to the frontage, shop
 window, bracket or awning, and locates upper suite names at the entrance.
 Groups of three bays repeat across tall walls. The source keeps their
 piers inside the module to avoid extra seams between instances.
+The fluted and arched modules use the same grid as the glass elevations.
+A double-sided lantern takes vertical lettering. The tent has a 0.50 m
+run and a 0.78 m fall between the attachment rail and the hanging hem.
+
+At the two middle levels, opaque details on a common finish share one
+material through linear vertex colours. Display glass, lights, canvas
+and lettering keep independent materials. The distant street window
+bank replaces individual displays beyond 95 m.
 
 Run `python runtime.py "$WORLDKIT"` from this folder with the same environment plus Pillow and the harness with the packed structure writer. The command regenerates four shared GLBs under `models/structures` and registers one `street-front` variant in the catalogue. The example downloads remain stand-alone Blender studies.
 
-Layout 3 supports multiple entrances and display windows around an irregular footprint. The two unit right triangles in `elevation.py` cover a mapped roof triangle when scaled about the foot of its altitude. This keeps roof holes open. Window wells and doors use their own street elevations. `merchandise.py` supplies the product and fitting inserts that supplement the original shop catalogue. A display name describes a reusable group of objects. The map and game decide which groups to put behind each pane. No business name or logo is part of these inserts.
+This layout supports multiple entrances and display windows around an irregular footprint. The two unit right triangles in `elevation.py` cover a mapped roof triangle when scaled about the foot of its altitude. This keeps roof holes open. Window wells and doors use their own street elevations. `merchandise.py` supplies the product and fitting inserts that supplement the original shop catalogue. A display name describes a reusable group of objects. The map and game decide which groups to put behind each pane. No business name or logo is part of these inserts.
 
 The player selects one library by camera distance to the lot. From near to far the limits are 35, 95, 220 and 2000 metres. Each component can span multiple material slots. The material name has the form `component:paintL` where the digit L identifies the original authored level. Each repeated part uses the same mesh and material handles. The front faces Blender -Y. Unit walls start at their lower left street corner and extend inward along +Y. The storefront inserts and apartment windows are centred at their sill.
 

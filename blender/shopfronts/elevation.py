@@ -14,6 +14,136 @@ def roof(level, left):
     return m.finish()
 
 
+def street_bay(level):
+    """Three distant lights, sill and transom. The trim behind supplies the piers."""
+    m = parts.Mesh(level)
+    for j in range(3):
+        a, b = j / 3 + 0.014, (j + 1) / 3 - 0.014
+        m.pane("glass", a, b, -0.014, 0.094, 0.972)
+        m.pane("shade", a, b, -0.022, 0.809, 0.941)
+        m.pane("iron", a, b, -0.038, 0.782, 0.823)
+        m.pane("slate", a, b, -0.033, 0.076, 0.111)
+        m.pane("iron", a + 0.142, a + 0.156, -0.03, 0.109, 0.788)
+    return m.finish()
+
+
+def belt(level):
+    """Continuous stepped cornice. Scale the metre run, keep the section fixed."""
+    m = parts.Mesh(level)
+    for paint, z, h, depth in [
+        ("slate", 0, 0.067, 0.179),
+        ("plaster", 0.067, 0.166, 0.22),
+        ("chalk", 0.233, 0.087, 0.321),
+        ("slate", 0.32, 0.036, 0.29),
+    ]:
+        if level == 2:
+            m.pane(paint, 0, 1, -depth, z, z + h)
+        else:
+            m.box(paint, 0, 1, -depth, 0, z, z + h, "n")
+    return m.finish()
+
+
+def dressed_stone(level, kind, rows, m, relief):
+    """Three recessed windows in a carved stone frame.
+
+    The fluted pier carries through each floor. At a classical arcade the
+    columns line up below the rectangular lights of the higher storeys.
+    """
+    high = rows * 3.5
+    fluted = kind == "fluted"
+    for i in range(4):
+        x = 3.2 * i
+        half = 0.391 if fluted else 0.308
+        relief("plaster", max(0, x - half), min(9.6, x + half), 0, high, 0.196)
+        if level < 2:
+            relief("chalk", max(0, x - half * 0.74), min(9.6, x + half * 0.74), 0, high, 0.243)
+            for side in (-1, 1):
+                if not 0 < x + 0.13 * side < 9.6:
+                    continue
+                if fluted:
+                    u = x + side * 0.156
+                    relief("plaster", u - 0.047, u + 0.047, 0, high, 0.297)
+                    if not level:
+                        u = x + side * 0.078
+                        m.pane("plaster", u - 0.012, u + 0.012, -0.25, 0, high)
+                else:
+                    for z in (0, high - 0.174):
+                        a, b = sorted((x, x + side * 0.405))
+                        relief("plaster", a, b, z, z + 0.174, 0.278)
+    for j in range(rows):
+        z = 3.5 * j
+        for i in range(3):
+            x = i * 3.2 + 1.6
+            a, b = x - 0.904, x + 0.904
+            sill = z + 0.46
+            # One round-headed stage, with plain windows above it.
+            arch = not fluted and j == 0
+            head = z + (2.337 if arch else 2.978)
+            relief("plaster", a - 0.085, b + 0.085, sill - 0.126, sill, 0.152)
+            m.pane("glass", a, b, -0.045, sill, head)
+            if fluted:
+                # A dark bronze spandrel broken by symmetric stepped ribs.
+                m.pane("iron", a, b, -0.05, head, z + 3.5)
+                if level < 2:
+                    for k in range(-2, 3):
+                        u = x + k * 0.214
+                        relief(
+                            "brass" if not k else "slate",
+                            u - 0.061,
+                            u + 0.061,
+                            head + 0.032,
+                            z + 3.47 - abs(k) * 0.116,
+                            0.079,
+                        )
+            elif arch:
+                n = 14 if not level else 8 if level == 1 else 5
+
+                def arc(k, r, d):
+                    angle = pi * k / n
+                    return (x + r * cos(angle), -d, head + r * 0.888 * sin(angle))
+
+                for k in range(n):
+                    m.add(
+                        "glass",
+                        [(x, -0.045, head), arc(k, 0.904, 0.045), arc(k + 1, 0.904, 0.045)],
+                        [(0, 1, 2)],
+                    )
+                    m.quad(
+                        "chalk",
+                        arc(k, 0.904, 0.15),
+                        arc(k, 1.094, 0.15),
+                        arc(k + 1, 1.094, 0.15),
+                        arc(k + 1, 0.904, 0.15),
+                    )
+                    if level < 2:
+                        m.quad(
+                            "plaster",
+                            arc(k, 0.904, 0.15),
+                            arc(k + 1, 0.904, 0.15),
+                            arc(k + 1, 0.904, 0.044),
+                            arc(k, 0.904, 0.044),
+                        )
+                        if k in (n // 2, n // 4, 3 * n // 4):
+                            m.rail("iron", (x, -0.069, head), arc(k, 0.88, 0.069), 0.025, 4)
+                if level < 2:
+                    relief("plaster", x - 0.099, x + 0.099, head + 0.744, head + 1.077, 0.184)
+            else:
+                relief("chalk", a - 0.12, b + 0.12, head, head + 0.177, 0.205)
+            if level < 2:
+                for u in (a - 0.083, b):
+                    relief("chalk" if arch else "plaster", u, u + 0.083, sill, head, 0.15)
+                relief("iron", a, b, head - 0.085, head, 0.092)
+                for u in (x - 0.379, x + 0.379) if fluted else (x,):
+                    relief("iron", u - 0.032, u + 0.032, sill, head - 0.085, 0.087)
+                h = head - 0.72
+                m.pane("iron", a, b, -0.076, h, h + 0.06)
+                if (2 * i + j) % 3 != 0:
+                    m.pane(
+                        "slate", a, x - (0.398 if fluted else 0.03), -0.057, h + 0.13 * (i + j), head - 0.1
+                    )
+    return m.finish()
+
+
 def upper_storeys(level, kind, rows):
     """A bank of three upper bays on a 3.2 m grid, rising 3.5 m per floor.
 
@@ -29,6 +159,8 @@ def upper_storeys(level, kind, rows):
         else:
             m.box(role, a, b, -depth, -0.004, z, h, "n")
 
+    if kind in ("arcade", "fluted"):
+        return dressed_stone(level, kind, rows, m, relief)
     high = rows * 3.5
     period = kind == "pier"
     dark = kind == "ribbon"
@@ -151,6 +283,91 @@ def lamp(level):
     m.rail("iron", (0, -0.382, 0.204), (0, -0.436, 0.105), 0.025, 7)
     m.rail("iron", (0, -0.431, 0.127), (0, -0.434, 0.0), 0.061, 10, 0.169)
     m.rail("glow", (0, -0.43, 0.012), (0, -0.419, -0.038), 0.152, 10, 0.116)
+    return m.finish()
+
+
+def lantern(level):
+    """Two enamel faces, 0.75 m from the wall. The player sets bracket height."""
+    m = parts.Mesh(level)
+    m.slab("iron", 0, -0.043, -0.471, 0.118, 0.091, 0.964)
+    for z in (-0.395, 0.415):
+        m.slab("iron", 0, -0.223, z, 0.058, 0.445, 0.057)
+    m.slab("wine", 0, -0.75, -0.715, 0.146, 0.633, 1.43)
+    for z in (-0.74, 0.674):
+        m.slab("brass", 0, -0.75, z, 0.189, 0.66, 0.066)
+    for y in (-0.45, -1.052):
+        m.slab("iron", 0, y, -0.707, 0.16, 0.034, 1.414)
+        if not level:
+            for x in (-0.075, 0.075):
+                m.slab("brass", x, y + (0.035 if y < -0.75 else -0.035), -0.661, 0.011, 0.01, 1.322)
+    return m.finish()
+
+
+def tent(level):
+    """A high, steep canvas with a printable slope and a second line on the drop."""
+    m = parts.Mesh(level)
+    for sign in (-1, 1):
+        side = [
+            (2 * sign, y, z) for y, z in [(0, 0), (-0.38, 0), (-0.88, -0.78), (-0.88, -1.145), (0, -1.145)]
+        ]
+        m.add("cloth", side, [(0, 1, 2, 3, 4) if sign > 0 else (4, 3, 2, 1, 0)])
+    m.quad("cloth", (-2, -0.38, 0), (2, -0.38, 0), (2, 0, 0), (-2, 0, 0))
+    # Wind the fall up towards the building. The exposed underside is dark.
+    m.quad("cloth", (-2, -0.88, -0.78), (2, -0.88, -0.78), (2, -0.38, 0), (-2, -0.38, 0))
+    m.pane("cloth", -2, 2, -0.88, -1.145, -0.78)
+    m.quad("shade", (-2, 0, -1.145), (2, 0, -1.145), (2, -0.88, -1.145), (-2, -0.88, -1.145))
+    for z in (-1.145, -0.795):
+        m.pane("binding", -2, 2, -0.889, z, z + 0.018)
+    if level < 2:
+        for x in (-1.91, 1.91):
+            m.rail("binding", (x, -0.89, -0.776), (x, -0.38, 0), 0.014, 6)
+            m.slab("iron", x, -0.442, -1.163, 0.038, 0.855, 0.023)
+        if not level:
+            m.slab("glow", 0, -0.356, -1.165, 2.26, 0.09, 0.02)
+            m.rail("iron", (-2, -0.875, -1.145), (2, -0.875, -1.145), 0.023)
+    return m.finish()
+
+
+def scroll(level):
+    """Flourish below the arc of a hand-lettered show window."""
+    m = parts.Mesh(level)
+    for side in (-1, 1):
+        for j in range(8):
+
+            def point(i, h):
+                return (side * (0.08 + 0.098 * i), 0, -0.238 + 0.02 * sin(i * 0.735) + h * (1 - i / 10))
+
+            path = [point(j, -0.012), point(j + 1, -0.012), point(j + 1, 0.012), point(j, 0.012)]
+            m.quad("brass", *(path if side > 0 else reversed(path)))
+    m.quad("brass", (-0.057, 0, -0.238), (0, 0, -0.284), (0.057, 0, -0.238), (0, 0, -0.192))
+    return m.finish()
+
+
+def shop_pier(level):
+    """Stone pilaster and kick plate between groups of shop windows."""
+    m = parts.Mesh(level)
+    m.slab("plaster", 0, -0.045, 0, 0.38, 0.19, 3)
+    m.slab("slate", 0, -0.075, 0, 0.43, 0.25, 0.357)
+    m.slab("plaster", 0, -0.079, 0.357, 0.422, 0.238, 0.072)
+    m.slab("plaster", 0, -0.073, 2.9, 0.45, 0.24, 0.1)
+    m.slab("slate", 0, -0.09, 2.845, 0.409, 0.183, 0.055)
+    if not level:
+        for x in (-0.128, 0.128):
+            m.slab("chalk", x, -0.14, 0.43, 0.034, 0.052, 2.415)
+    return m.finish()
+
+
+def screen(level):
+    """Roller shade inside an otherwise open display bay, above a dark toe kick."""
+    m = parts.Mesh(level)
+    m.pane("shade", -1.26, 1.26, 0.704, 0.012, 2.51)
+    m.pane("plaster", -1.236, 1.236, 0.358, 0.292, 2.3)
+    m.slab("oak", 0, 0.348, 0.264, 2.453, 0.074, 0.039)
+    if not level:
+        for x in (-1.127, 1.127):
+            m.pane("chalk", x - 0.012, x + 0.012, 0.351, 0.292, 2.3)
+        m.rail("brass", (1.17, 0.285, 2.141), (1.17, 0.285, 0.54), 0.009, 5)
+        m.rail("oak", (1.17, 0.285, 0.54), (1.17, 0.285, 0.439), 0.017, 6, 0.032)
     return m.finish()
 
 
