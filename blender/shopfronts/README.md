@@ -42,6 +42,14 @@ Original Blender family designs by the WorldKit project, adapted from its apartm
 
 ## Runtime family
 
+The runtime exporter targets facade layout 4. One kit covers all the
+buildings in view at its distance. A block chooses a group of three
+wood paints and matching canvas. The player uses those shared material
+handles on the trim and awnings. It fits signs to the frontage, shop
+window, bracket or awning, and locates upper suite names at the entrance.
+Groups of three bays repeat across tall walls. The source keeps their
+piers inside the module to avoid extra seams between instances.
+
 Run `python runtime.py "$WORLDKIT"` from this folder with the same environment plus Pillow and the harness with the packed structure writer. The command regenerates four shared GLBs under `models/structures` and registers one `street-front` variant in the catalogue. The example downloads remain stand-alone Blender studies.
 
 Layout 3 supports multiple entrances and display windows around an irregular footprint. The two unit right triangles in `elevation.py` cover a mapped roof triangle when scaled about the foot of its altitude. This keeps roof holes open. Window wells and doors use their own street elevations. `merchandise.py` supplies the product and fitting inserts that supplement the original shop catalogue. A display name describes a reusable group of objects. The map and game decide which groups to put behind each pane. No business name or logo is part of these inserts.

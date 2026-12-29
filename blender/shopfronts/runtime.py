@@ -27,7 +27,7 @@ paints = dict(
     glazing="85a5b0",
     oak="885436",
     shade="423731",
-    peach="ce896a",
+    peach="c7a18b",
     green="34635d",
     glow="ffe1a0",
     rust="b64a36",
@@ -40,12 +40,27 @@ paints = dict(
     sage="86a051",
     coral="e57670",
     silver="afb3b3",
-    canvas="255e55",
-    vermilion="bf3b2f",
+    canvas="325150",
+    vermilion="b64a39",
     midnight="222b38",
-    seafoam="73b59d",
+    seafoam="84b3a3",
     parchment="f5dea6",
 )
+# Three weathering values and a canvas for each block. These materials
+# sample the same wood and cloth swatches throughout a loaded level.
+tones = {
+    "ink": ["2D3030", "393C3C", "494C49", "3b3e3d"],
+    "spruce": ["2A3E38", "385049", "496058", "364b44"],
+    "earth": ["473E38", "584C43", "6C5D51", "645647"],
+    "marine": ["303D49", "3D4D5B", "4E5F6B", "384860"],
+    "oxblood": ["513638", "644545", "765351", "67423f"],
+    "stone": ["B0A390", "C4B8A5", "D5C9B9", "d6cab8"],
+}
+shop_paints = {"trim": "45453f"}
+for tone, values in tones.items():
+    shop_paints.update({f"trim-{tone}{i}": value for i, value in enumerate(values[:3])})
+    shop_paints["cloth-" + tone] = values[3]
+paints.update(shop_paints)
 roles = {}
 for paint, keys in [
     ("glass", "upperGlass lobbyGlass doorShade farGlass transom glass distant pane glazing window shade"),
@@ -85,19 +100,21 @@ def surface(key, color):
         return "mineral"
     if key in ("chalk", "peach"):
         return "wood_siding.1"
-    if key in ("green", "iron", "indigo", "jade", "wine", "ochre"):
+    if key.startswith("trim") or key in ("green", "iron", "indigo", "jade", "wine", "ochre"):
         return "wood"
-    if key in (
-        "canvas",
-        "vermilion",
-        "midnight",
-        "seafoam",
-        "parchment",
-        "stripe3",
-        "hood",
-        "awning",
-        "marquee",
-    ) or color in ("green", "rust"):
+    if (
+        key.startswith("cloth-")
+        or key
+        in (
+            "canvas",
+            "valance",
+            "stripe3",
+            "hood",
+            "awning",
+            "marquee",
+        )
+        or color in ("green", "rust")
+    ):
         return "cloth"
     if key.startswith("wood") and color == "slate":
         return "wood"
@@ -283,13 +300,9 @@ def level_file(level, reach):
         "wine",
         "jade",
         "ochre",
-        "canvas",
-        "vermilion",
-        "midnight",
-        "seafoam",
-        "parchment",
+        *shop_paints,
     ]:
-        if level == 3 and color in ("tile", "canvas", "vermilion", "midnight", "seafoam", "parchment"):
+        if level == 3 and (color == "tile" or color in shop_paints):
             continue
         m = parts.Mesh(level)
         m.box("chalk" if color == "tile" else color, 0, 1, 0, 1, 0, 1)
@@ -299,11 +312,16 @@ def level_file(level, reach):
             continue
         emit("landing" if key == "iron" else key, apartments.make(key, house[key], level), level)
     if level < 3:
+        for kind in ("pier", "grid", "ribbon"):
+            for rows in (1, 3):
+                emit(kind + str(rows), elevation.upper_storeys(level, kind, rows), level)
         for key in ["steel4-2", "wood4-2", "wide4-2", "stripe3", "sash"]:
             emit(key, parts.make(key, shop[key], level), level)
         for label, key in [("awning", "canvas3"), ("hood", "hood3"), ("roller", "roller4-2")]:
             emit(label, parts.make(key, shop[key], level), level)
         emit("marquee", elevation.marquee(level), level)
+        valance = dict(shop["canvas3"], width=4.0, depth=1.02, skirt=0.39, fall=0.32)
+        emit("valance", parts.make("valance", valance, level), level)
         lighter = dict(shop["shallow2"], leaf=1.21, notice="hours", head=2.38, depth=0.425)
         for key in ["shallow2", "splay2", "lightDoor"]:
             emit(key, elevation.door(level, lighter if key == "lightDoor" else shop[key], key), level)
@@ -318,7 +336,9 @@ def level_file(level, reach):
             emit("gate", parts.make("gate4-2", shop["gate4-2"], level), level)
         emit("lamp", elevation.lamp(level), level)
         emit("directory", elevation.directory(level), level)
-        emit("signRail", elevation.sign_rail(level), level)
+        emit("hanging", elevation.hanging(level), level)
+        emit("frameBoard", elevation.frame_board(level), level)
+        emit("decal", elevation.decal(level), level)
         emit("suiteWell", elevation.suite_well(level), level)
         emit("suiteSash", elevation.glazed(parts.make("sash", shop["sash"], level)), level)
         for key in ["baySolo", "pair", "trio"]:
@@ -347,5 +367,5 @@ lods = [level_file(i, reach) for i, reach in enumerate([35, 95, 220, 2000])]
 path = out / "library.json"
 catalogue = json.loads(path.read_text())
 catalogue["variants"] = [v for v in catalogue["variants"] if v["name"] != name]
-catalogue["variants"].append(dict(name=name, config=dict(family="facade", layout=3), lods=lods, collision=[]))
+catalogue["variants"].append(dict(name=name, config=dict(family="facade", layout=4), lods=lods, collision=[]))
 path.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False) + "\n")

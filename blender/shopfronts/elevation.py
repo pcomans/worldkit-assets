@@ -14,6 +14,74 @@ def roof(level, left):
     return m.finish()
 
 
+def upper_storeys(level, kind, rows):
+    """A bank of three upper bays on a 3.2 m grid, rising 3.5 m per floor.
+
+    The kit holds one row and one three-row section per treatment. Side
+    piers belong inside the module so two copies form a single mullion.
+    The wall below supplies the spandrel colour on the masonry scheme.
+    """
+    m = parts.Mesh(level)
+
+    def relief(role, a, b, z, h, depth):
+        if level == 2:
+            m.pane(role, a, b, -depth, z, h)
+        else:
+            m.box(role, a, b, -depth, -0.004, z, h, "n")
+
+    high = rows * 3.5
+    period = kind == "pier"
+    dark = kind == "ribbon"
+    if period:
+        for i in range(4):
+            x = i * 3.2
+            relief("plaster", max(0, x - 0.185), min(9.6, x + 0.185), 0, high, 0.214)
+            if not level:
+                for side in (-1, 1):
+                    a = x + side * 0.121
+                    if 0 < a < 9.6:
+                        m.pane("chalk", a - 0.03, a + 0.03, -0.219, 0, high)
+    else:
+        m.pane("slate", 0, 9.6, -0.018, 0, high)
+    for j in range(rows):
+        z = j * 3.5
+        sill = z + (0.64 if period else 0.52 if dark else 0.32)
+        head = z + (2.99 if period else 3.2 if dark else 3.3)
+        if not period:
+            m.pane("glass", 0, 9.6, -0.039, sill, head)
+            relief("silver" if dark else "plaster", 0, 9.6, z, z + (0.09 if dark else 0.27), 0.171)
+            if level < 2:
+                m.pane("iron", 0, 9.6, -0.048, head - 0.15, head)
+                m.pane("silver", 0, 9.6, -0.054, head - 0.16, head - 0.13)
+        for i in range(3):
+            x = i * 3.2
+            if period:
+                m.pane("glass", x + 0.43, x + 2.77, -0.045, sill, head)
+                relief("chalk", x + 0.35, x + 2.85, sill - 0.14, sill, 0.188)
+                if level < 2:
+                    relief("plaster", x + 0.23, x + 2.97, head, head + 0.18, 0.113)
+                    m.pane("iron", x + 0.43, x + 2.77, -0.062, head - 0.65, head - 0.58)
+                    for u in (1.18, 1.96):
+                        relief("iron", x + u, x + u + 0.065, sill, head, 0.092)
+            else:
+                if not dark:
+                    relief("plaster", x, x + 0.191, z + 0.27, z + 3.5, 0.227)
+                if level < 2:
+                    if dark:
+                        relief("iron", x, x + 0.055, z, z + 3.5, 0.181)
+                    relief("silver" if dark else "iron", x + 1.585, x + 1.645, sill, head, 0.109)
+            if level < 2 and (i + j * 2) % 3 != 1:
+                # A roller shade and a strip of reflected light behind
+                # the projecting trim. Light and dark openings alternate.
+                a, b = (0.46, 1.18) if period else (0.21, 1.585)
+                h = head - (0.44 if (i + j) % 2 else 1.31)
+                m.pane("slate", x + a, x + b, -0.051, h, head - 0.17)
+                if not level:
+                    m.pane("silver", x + a, x + b, -0.054, h, h + 0.028)
+                    m.pane("iron", x + a, x + b, -0.054, sill, sill + 0.062)
+    return m.finish()
+
+
 def fanlight(level):
     # Segmental masonry arch, 1.19 m opening. Dress the head of the sash.
     m = parts.Mesh(level)
@@ -83,6 +151,51 @@ def lamp(level):
     m.rail("iron", (0, -0.382, 0.204), (0, -0.436, 0.105), 0.025, 7)
     m.rail("iron", (0, -0.431, 0.127), (0, -0.434, 0.0), 0.061, 10, 0.169)
     m.rail("glow", (0, -0.43, 0.012), (0, -0.419, -0.038), 0.152, 10, 0.116)
+    return m.finish()
+
+
+def hanging(level):
+    """A two-sided enamel blade, hung on a cast bracket. Pivot at the wall."""
+    m = parts.Mesh(level)
+    m.slab("iron", 0, -0.037, 0.17, 0.134, 0.076, 0.45)
+    m.slab("iron", 0, -0.783, 0.46, 0.061, 1.56, 0.061)
+    m.rail("iron", (0, -0.057, 0.224), (0, -0.51, 0.475), 0.023, 7)
+    for y in (-0.48, -1.20):
+        m.rail("brass", (0, y, 0.287), (0, y, 0.464), 0.017, 7)
+    # Faces at +/- 44 mm. Leave space for two instances of the same lettering.
+    m.slab("iron", 0, -0.84, -0.293, 0.088, 1.24, 0.586)
+    for z in (-0.289, 0.261):
+        m.slab("brass", 0, -0.84, z, 0.1, 1.26, 0.028)
+    if not level:
+        for y in (-0.234, -1.446):
+            m.slab("brass", 0, y, -0.272, 0.092, 0.019, 0.544)
+        m.rail("brass", (0, -1.541, 0.49), (0, -1.619, 0.49), 0.047)
+    return m.finish()
+
+
+def decal(level):
+    """A pair of pinstripes with a lozenge on each end, applied to glass."""
+    m = parts.Mesh(level)
+    for z in (-0.251, 0.251):
+        m.pane("brass", -0.81, 0.81, 0, z - 0.009, z + 0.009)
+        for x in (-0.87, 0.87):
+            m.quad("brass", (x - 0.044, 0, z), (x, 0, z - 0.031), (x + 0.044, 0, z), (x, 0, z + 0.031))
+    return m.finish()
+
+
+def frame_board(level):
+    """Built-up shop joinery. Face at 52 mm, centred on the lintel."""
+    m = parts.Mesh(level)
+    m.slab("plaster", 0, -0.026, -0.288, 2.74, 0.052, 0.576)
+    for z in (-0.31, 0.263):
+        m.slab("iron", 0, -0.048, z, 2.86, 0.112, 0.047)
+    for x in (-1.37, 1.37):
+        m.slab("iron", x, -0.046, -0.267, 0.063, 0.094, 0.534)
+    if not level:
+        for z in (-0.244, 0.23):
+            m.slab("brass", 0, -0.057, z, 2.67, 0.018, 0.014)
+        for x in (-1.295, 1.295):
+            m.rail("brass", (x, -0.064, 0), (x, -0.075, 0), 0.023)
     return m.finish()
 
 
@@ -202,19 +315,6 @@ def directory(level):
             for z in (0.073, 0.933):
                 x = 0.461 * sign
                 m.rail("brass", (x, -0.049, z), (x, -0.066, z), 0.009, 7)
-    return m.finish()
-
-
-def sign_rail(level):
-    """A unit wide enamel plaque mounted just outside a window."""
-    m = parts.Mesh(level)
-    m.slab("iron", 0, -0.013, 0, 1, 0.041, 1)
-    for z in (0, 0.938):
-        m.slab("brass", 0, -0.032, z, 1.018, 0.023, 0.064)
-    if not level:
-        for sign in (-1, 1):
-            x = sign * 0.463
-            m.slab("iron", x, 0.069, 0.105, 0.036, 0.163, 0.796)
     return m.finish()
 
 
