@@ -3,7 +3,7 @@
 The original Blender files of the models in [`models/structures/`](../models/structures).
 Each has the same name as its GLB files. Saved with Blender 5.3.
 
-- [`landmarks/`](landmarks): 113 San Francisco buildings
+- [`landmarks/`](landmarks): 137 San Francisco buildings
 - [`painted-ladies/`](painted-ladies): the script that makes the seven Painted Ladies, and new houses like them
 - [`structures/`](structures): fuel stations, bus shelters, bike docks and other street structures
 - [`street-objects/`](street-objects): San Francisco's fire hydrants, the ordinary one and the
@@ -22,6 +22,19 @@ have no Blender file. Their GLB files import into Blender.
   others in the Outliner.
 - A material is named after its texture in [`textures/swatches/`](../textures/swatches). The file
   holds a small copy of the color picture. That folder has the full size, with normal and roughness maps.
+
+## Make housing, skybridges and industrial buildings
+
+[Island Works](island-works/island_works.py) creates a new collection in
+Blender 5.3. Open it in the Text Editor, choose a `DESIGN` from the list in
+the script and run it. The 24 presets correspond to the packed files in
+landmarks. Only the nearest level is visible on creation.
+
+Dimensions are in metres. For example, in a brick link the four arguments
+are span, depth, deck elevation and top elevation. Filter beds take length,
+width, cells per bank and wall height. Change those parameters in the
+design list to adapt a model. The sources use simple material colours.
+The matching Blender files contain packed swatches.
 
 ## Make a canopy
 
