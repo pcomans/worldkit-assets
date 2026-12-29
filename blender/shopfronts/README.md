@@ -70,6 +70,15 @@ exercise mats, tattoo equipment and vehicles. A group can serve many
 kinds of business. Both close levels need each mapped product key and
 each character of every sign in its selected face or the shared set.
 
+A fabric shop can line a wall with `stock-bolts`, put `stock-rolls` by
+the window and use `stock-cutting` once in the room. The folded cloth
+and draped cutting bench share the kit's cloth swatch. The stepped
+`stock-beauty` stand holds jars, dispensers and cartons. Its bottles
+use the same glass finish as the dining room. All three inserts fit
+the existing 1.26 m bay at the two closest levels. The exterior
+`plaster` block uses a light paint on the store's `painted_smooth.0`
+swatch. The interior plaster keeps its warmer tint.
+
 A further 25 groups cover service counters, offices, performance
 venues, education and regional dishes. The closest library also
 groups repeated opaque finishes on the products and the walls behind
