@@ -357,6 +357,112 @@ def shop_pier(level):
     return m.finish()
 
 
+def garage_bay(level, door):
+    """A sectional door or corrugated shutter between shared column tracks."""
+    m = parts.Mesh(level)
+    for sign in (-1, 1):
+        x = sign * 1.643
+        m.slab("slate", x, 0.51, 0, 0.114, 1.119, 2.80)
+        m.slab("silver", x, 0.032, 0, 0.034, 0.28, 2.799)
+    m.slab("shade", 0, 0.541, 0, 3.23, 1.09, 0.031)
+    m.slab("shade", 0, 0.541, 2.719, 3.23, 1.09, 0.081)
+    m.slab("iron", 0, 0.094, 2.557, 3.347, 0.244, 0.183)
+    m.slab("silver", 0, 0.027, 2.617, 3.383, 0.247, 0.137)
+    if door != "sectional":
+        # A rolled shutter leaves the unit deep enough to see the workbench.
+        # A low safety chain keeps the display behind the line of collision.
+        lifted = door == "lift"
+        foot = 2.095 if lifted else 0.031
+        m.slab("slate", 0, 0.141, foot, 3.211, 0.122, 2.559 - foot)
+        rows = (4 if lifted else 23) if not level else (2 if lifted else 10)
+        step = (2.552 - foot) / rows
+        for j in range(rows):
+            z = foot + step * j
+            m.slab("silver", 0, 0.077, z + 0.013, 3.197, 0.026, step - 0.019)
+            if not level:
+                m.pane("iron", -1.588, 1.588, 0.061, z + 0.009, z + 0.017)
+        m.slab("iron", 0, 0.054, foot, 3.215, 0.123, 0.067)
+        m.slab("silver", 0, -0.014, foot + 0.023, 3.177, 0.028, 0.031)
+        if lifted:
+            m.slab("glow", 0, 0.758, 2.591, 2.117, 0.079, 0.052)
+            for sign in (-1, 1):
+                x = 1.389 * sign
+                m.slab("iron", x, 0.064, 0.026, 0.281, 0.23, 0.093)
+                m.rail("honey", (x, 0.063, 0.116), (x, 0.063, 0.891), 0.082)
+                for z in (0.441, 0.712):
+                    m.rail("slate", (x, 0.063, z), (x, 0.063, z + 0.104), 0.087)
+
+            def point(j):
+                return (1.39 * j / 8, 0.058, 0.541 + 0.193 * (j / 8) ** 2)
+
+            for j in range(-8, 8):
+                m.rail("honey" if j % 2 else "iron", point(j), point(j + 1), 0.017, 5)
+        else:
+            for x in (-1.01, 1.01):
+                m.slab("iron", x, 0.024, 0.361, 0.321, 0.113, 0.07)
+                m.slab("silver", x, -0.044, 0.38, 0.271, 0.036, 0.037)
+            m.slab("slate", 0, 0.018, 0.048, 0.081, 0.134, 0.204)
+            m.slab("brass", 0, -0.054, 0.072, 0.093, 0.067, 0.081)
+        return m.finish()
+
+    for j in range(5):
+        z = 0.031 + j * 0.509
+        glazed = j in (2, 3)
+        m.slab("iron", 0, 0.106, z, 3.21, 0.126, 0.055)
+        m.slab("silver", 0, 0.102, z + 0.009, 3.19, 0.142, 0.021)
+        if glazed:
+            m.pane("glazing", -1.591, 1.591, 0.108, z + 0.051, z + 0.509)
+        else:
+            m.slab("slate", 0, 0.144, z + 0.052, 3.207, 0.084, 0.457)
+        for i in range(4):
+            x = (i - 1.5) * 0.793
+            if not glazed:
+                m.slab("silver", x, 0.097, z + 0.118, 0.677, 0.055, 0.317)
+                if not level:
+                    m.pane("slate", x - 0.298, x + 0.298, 0.067, z + 0.151, z + 0.389)
+            if i < 3:
+                m.slab("iron", x + 0.397, 0.118, z + 0.048, 0.051, 0.144, 0.461)
+            if not level and j != 4:
+                m.slab("silver", x + 0.309, 0.046, z + 0.454, 0.053, 0.054, 0.104)
+    m.slab("iron", 0, 0.02, 0.674, 0.351, 0.082, 0.079)
+    m.slab("silver", 0, -0.042, 0.697, 0.276, 0.109, 0.035)
+    m.slab("glow", 0, 0.76, 2.604, 2.767, 0.087, 0.044)
+    return m.finish()
+
+
+def ticket_canopy(level):
+    """Stepped metal theatre marquee. The broad front leaves room for type."""
+    m = parts.Mesh(level)
+
+    def tier(paint, width, reach, z, height):
+        # Rounded leading shoulders return into the sides of the canopy.
+        a = width * 0.5
+        arc = [
+            (a - 0.248 + 0.248 * sin(i * pi / 8), -reach + 0.248 - 0.248 * cos(i * pi / 8)) for i in range(5)
+        ]
+        ring = arc + [(a, 0), (-a, 0)] + [(-x, y) for x, y in reversed(arc)]
+        m.sweep(paint, [(x, y, z) for x, y in ring], [(x, y, z + height) for x, y in ring])
+
+    tier("shade", 3.932, 1.478, 0.011, 0.072)
+    tier("wine", 4.0, 1.53, 0.079, 0.089)
+    tier("indigo", 3.902, 1.443, 0.168, 0.464)
+    tier("wine", 4.0, 1.531, 0.631, 0.086)
+    if level < 2:
+        tier("brass", 3.987, 1.537, 0.075, 0.037)
+        tier("brass", 3.993, 1.534, 0.688, 0.038)
+        for i in range(-11, 12):
+            m.rail("glow", (0.149 * i, -1.541, 0.143), (0.149 * i, -1.566, 0.143), 0.023, 6)
+        for i in (-1, 0, 1):
+            m.slab("glow", i * 1.149, -0.785, 0.0, 0.611, 0.091, 0.011)
+        if not level:
+            for sign in (-1, 1):
+                for i in range(7):
+                    m.slab("glow", sign * 1.973, -0.194 - i * 0.159, 0.117, 0.05, 0.044, 0.041)
+                for i, h in enumerate((0.258, 0.338, 0.418, 0.498)):
+                    m.slab("brass", sign * 1.955, -0.739, h, 0.021, 0.791 - i * 0.11, 0.024)
+    return m.finish()
+
+
 def screen(level):
     """Roller shade inside an otherwise open display bay, above a dark toe kick."""
     m = parts.Mesh(level)
@@ -443,14 +549,171 @@ def backdrop(level, kind):
             m.slab("glow", 0, 1.003, z - 0.059, 2.286, 0.029, 0.014)
 
     panel(
-        {"Cafe": "oak", "Dining": "wine", "Studio": "plaster", "Shop": "indigo"}[kind],
+        {
+            "Cafe": "oak",
+            "Dining": "wine",
+            "Studio": "plaster",
+            "Shop": "indigo",
+            "Slats": "shade",
+            "Drapes": "shade",
+            "Hearth": "plaster",
+            "Cellar": "shade",
+            "Atelier": "plaster",
+            "Gallery": "plaster",
+            "Workshop": "oak",
+            "Kitchen": "silver",
+            "Stage": "iron",
+        }[kind],
         0,
         0,
         2.54,
         2.27,
         1.068,
     )
-    if kind == "Dining":
+    if kind == "Slats":
+        # A quiet break between focal pieces, with grazing light on wood.
+        for j in range(10 if level else 19):
+            x = -1.177 + j * (0.261 if level else 0.13)
+            panel("oak", x, 0, 0.092 if level else 0.048, 2.264)
+        panel("plaster", 0, 0.118, 2.38, 0.66, 1.035)
+        m.slab("brass", 0, 1.017, 0.776, 2.4, 0.072, 0.031)
+        m.slab("glow", 0, 1.027, 2.119, 2.352, 0.059, 0.025)
+    elif kind == "Drapes":
+        for i in range(13):
+            x = (i - 6) * 0.187
+            panel("plaster" if i % 2 else "chalk", x, 0.14, 0.183, 2.04, 1.043 - (i % 2) * 0.014)
+            if not level:
+                panel("peach", x - 0.075, 0.14, 0.025, 2.04, 1.019)
+        m.slab("brass", 0, 1.017, 2.138, 2.51, 0.122, 0.044)
+        m.slab("oak", 0, 1.027, 0.076, 2.443, 0.126, 0.051)
+    elif kind == "Hearth":
+        panel("slate", 0, 0.031, 2.51, 0.75)
+        panel("chalk", 0, 0.782, 2.51, 1.453)
+        panel("silver", 0, 1.095, 2.51, 0.637, 1.031)
+        m.slab("oak", 0, 1.021, 0.796, 2.50, 0.111, 0.102)
+        m.slab("glow", 0, 1.001, 1.758, 2.41, 0.071, 0.033)
+        for i, x in enumerate((-0.917, -0.31, 0.31, 0.917)):
+            panel("jade" if i % 2 else "slate", x, 1.838, 0.56, 0.377, 1.028)
+            if not level:
+                panel("brass", x + 0.195, 1.888, 0.101, 0.025, 1.021)
+                for j in range(3):
+                    y = 0.947 + j * 0.041
+                    panel("plaster", x, y, 0.416, 0.037, 1.024)
+                    panel("iron", x, y, 0.302, 0.011, 1.016)
+    elif kind == "Cellar":
+        panel("shade", 0, 0, 2.53, 2.21)
+        for i, z in enumerate((0.722, 1.222, 1.723)):
+            shelf(z)
+            for j in range(12):
+                x = (j - 5.5) * 0.199
+                c = ("green", "ochre", "wine", "jade")[(i * 2 + j // 3) % 4]
+                if (i + j * 7) % 11 == 0:
+                    continue
+                h = 0.227 + (j % 3) * 0.046
+                panel(c, x, z, 0.121, h, 1.025)
+                panel(c, x, z + h, 0.047, 0.103, 1.026)
+                if not level:
+                    panel("plaster" if j % 2 else "peach", x, z + h * 0.26, 0.106, h * 0.439, 1.021)
+                    panel("honey", x, z + h + 0.074, 0.051, 0.025, 1.018)
+    elif kind == "Atelier":
+        # A rail of clothes behind the mannequins. The gap in the rail
+        # exposes the warmly lit fitting-room wall behind the window.
+        panel("oak", 0, 0.0, 2.54, 0.19)
+        for x in (-1.10, 1.10):
+            m.slab("brass", x, 1.00, 0.18, 0.024, 0.04, 1.87)
+        m.slab("brass", 0, 1.017, 1.88, 2.32, 0.054, 0.035)
+        for i in range(9):
+            x = (i - 4) * 0.212 + (-0.12 if i < 4 else 0.12)
+            c = ("shade", "wine", "rust", "peach", "chalk", "chalk", "indigo", "jade", "indigo")[i]
+            bottom = 0.51 + ((i * 3) % 5) * 0.123
+            panel("iron", x, 1.74, 0.017, 0.15, 1.025)
+            m.quad(
+                c,
+                (x - 0.105, 1.014, bottom),
+                (x + 0.093, 1.014, bottom),
+                (x + 0.075, 1.014, 1.725),
+                (x - 0.034, 1.014, 1.785),
+            )
+            if not level:
+                panel("shade", x + 0.076, bottom + 0.023, 0.014, 1.635 - bottom, 1.009)
+                panel("oak", x, 1.719, 0.194, 0.023, 1.01)
+        shelf(2.057)
+    elif kind == "Gallery":
+        # Quiet plaster recess with vertical oak fluting, a pooled light,
+        # and an asymmetric, framed abstract print.
+        for i in range(7 if not level else 4):
+            panel("oak", -1.195 + i * (0.077 if not level else 0.142), 0, 0.047 if not level else 0.081, 2.27)
+        panel("brass", 0.48, 0.705, 0.852, 1.217)
+        panel("chalk", 0.48, 0.732, 0.79, 1.163, 1.038)
+        panel("green", 0.48, 0.805, 0.641, 0.451, 1.028)
+        m.rail("ochre", (0.58, 1.023, 1.5), (0.58, 1.017, 1.5), 0.198, 10 if level else 22)
+        if not level:
+            m.rail("honey", (0.356, 1.013, 1.505), (0.356, 1.007, 1.505), 0.116, 16)
+            panel("slate", 0.346, 0.975, 0.069, 0.464, 0.995)
+        m.slab("glow", 0.48, 1.009, 2.003, 0.574, 0.062, 0.026)
+    elif kind == "Workshop":
+        panel("slate", 0, 0.794, 2.48, 1.27)
+        for i in range(7 if not level else 4):
+            panel("iron", 0, 0.897 + i * (0.171 if not level else 0.311), 2.48, 0.025, 1.037)
+        panel("wine", 0, 0, 2.48, 0.82)
+        for i in range(3):
+            x = i * 0.818 - 0.818
+            panel("iron", x, 0.05, 0.775, 0.693, 1.037)
+            for k in range(3):
+                panel("slate", x, 0.064 + k * 0.227, 0.755, 0.204, 1.029)
+                panel("silver", x, 0.207 + k * 0.227, 0.40, 0.021, 1.021)
+        shelf(0.845)
+        for i in range(7):
+            x = -0.94 + i * 0.146
+            h = 0.595 - i * 0.043
+            panel("silver", x, 1.82 - h, 0.052, h, 1.028)
+            panel("rust" if i % 3 else "honey", x, 1.82 - h, 0.072, h * 0.35, 1.020)
+            if not level:
+                panel("silver", x, 1.776, 0.124, 0.057, 1.016)
+        panel("oak", 0.795, 1.077, 0.491, 0.313, 1.019)
+        panel("brass", 0.795, 1.217, 0.426, 0.037, 1.011)
+        m.slab("glow", 0, 1.009, 2.023, 1.91, 0.05, 0.035)
+    elif kind == "Kitchen":
+        panel("chalk", 0, 0.72, 2.53, 1.33)
+        for i in range(7):
+            panel("plaster", 0, 0.76 + i * 0.187, 2.53, 0.014, 1.042)
+            if not level:
+                for j in range(-3, 3):
+                    panel("plaster", (j + 0.5 * (i % 2)) * 0.378, 0.76 + i * 0.187, 0.01, 0.186, 1.042)
+        shelf(0.94)
+        m.slab("silver", 0, 1.009, 1.944, 2.41, 0.055, 0.029)
+        for i in range(5):
+            x = (i - 2) * 0.395
+            z = 1.41 + (i % 3) * 0.08
+            panel("iron", x, z, 0.044, 1.956 - z, 1.016)
+            m.rail(
+                "ochre" if i % 2 else "shade",
+                (x, 1.03, z),
+                (x, 0.997, z),
+                0.162 - i * 0.011,
+                8 if level else 14,
+            )
+            if not level:
+                m.rail("oak" if i % 2 else "iron", (x, 0.996, z), (x, 0.99, z), 0.128 - i * 0.011, 14)
+        m.slab("slate", 0, 1.012, 2.06, 2.5, 0.096, 0.102)
+        m.slab("glow", 0, 1.001, 2.044, 2.31, 0.037, 0.016)
+    elif kind == "Stage":
+        # Heavy curtain folds on both sides of a lit alcove.
+        panel("shade", 0, 0, 2.48, 2.211)
+        for sign in (-1, 1):
+            for i in range(7 if not level else 4):
+                x = sign * (1.25 - i * (0.096 if not level else 0.181))
+                m.quad(
+                    "wine" if i % 2 else "rust",
+                    (x - 0.058, 1.023, 0),
+                    (x + 0.058, 1.023, 0),
+                    (x * 0.81 + 0.071, 1.023, 2.22),
+                    (x * 0.81 - 0.071, 1.023, 2.22),
+                )
+            panel("brass", sign * 0.878, 0.965, 0.641, 0.065, 1.012)
+            m.slab("glow", sign * 0.425, 1.012, 1.331, 0.055, 0.06, 0.357)
+        m.slab("brass", 0, 1.009, 2.106, 2.54, 0.05, 0.052)
+    elif kind == "Dining":
         # A rhythm of wood wainscot, framed prints and brass picture lights.
         panel("oak", 0, 0, 2.54, 0.79)
         m.slab("brass", 0, 1.031, 0.775, 2.53, 0.052, 0.021)

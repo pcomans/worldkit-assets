@@ -4,7 +4,7 @@ import test from "node:test";
 
 test("a library refresh must preserve the agreed layout version", () => {
   const { variants } = JSON.parse(readFileSync(new URL("../../models/structures/library.json", import.meta.url)));
-  assert.deepEqual(variants.find((v) => v.name === "street-front").config, { family: "facade", layout: 5 });
+  assert.deepEqual(variants.find((v) => v.name === "street-front").config, { family: "facade", layout: 6 });
 });
 
 for (let i = 0; i < 4; i++) {
@@ -152,12 +152,19 @@ test("lamps and shelf lights retain warm emission in the two display levels", ()
 
 test("specialty inserts fit a single shelf bay behind the glass", () => {
   const keys =
-    "banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers".split(
+    "banquet wok tacos sandwich burgers pasta espresso scoops gallery pottery bicycle sofa pet clinic lodging mail billiards desks records computers motors storage listings cinema arcade tattoo beauty spa yoga herbal humidor paint kitchen guitar toys luggage tailor rolls linens catch grill rotisserie cheese sweets paper".split(
       " ",
     );
   for (const level of [0, 1, 2]) {
     const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
     const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    for (const name of ["Atelier", "Workshop", "Gallery", "Stage", "Kitchen"]) {
+      assert.equal(
+        doc.materials.some((m) => m.name.startsWith("back" + name + ":")),
+        level < 2,
+        name,
+      );
+    }
     for (const key of keys) {
       const pieces = doc.meshes[0].primitives.filter((p) =>
         doc.materials[p.material].name.startsWith("stock-" + key + ":"),
@@ -277,5 +284,39 @@ test("middle distance fixtures instance as one coloured finish plus glass and li
       assert.equal(doc.accessors[COLOR_0].count, doc.accessors[POSITION].count);
     }
     if (level === 2) assert.ok(groups.has("streetBay"));
+  }
+});
+
+test("theatre canopy, repair bay and alternate back walls end at their intended distance", () => {
+  for (const level of [0, 1, 2, 3]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const parts = (key) => doc.meshes[0].primitives.filter((p) => doc.materials[p.material].name.startsWith(key + ":"));
+    for (const key of [
+      "ticketCanopy",
+      "garageBay",
+      "garageLift",
+      "garageRoll",
+      "backSlats",
+      "backDrapes",
+      "backHearth",
+      "backCellar",
+    ]) {
+      const pieces = parts(key);
+      assert.equal(pieces.length > 0, level < (key === "ticketCanopy" ? 3 : 2), key);
+      for (const p of pieces) {
+        const { min, max } = doc.accessors[p.attributes.POSITION];
+        if (key === "ticketCanopy") {
+          assert.ok(min[0] >= -2.001 && max[0] <= 2.001 && min[1] >= 0 && max[1] <= 0.74 && max[2] <= 1.63);
+        } else if (key.startsWith("garage")) {
+          assert.ok(min[0] >= -1.71 && max[0] <= 1.71 && min[1] >= 0 && max[1] <= 2.81 && min[2] >= -1.18);
+        } else {
+          assert.ok(
+            min[0] >= -1.271 && max[0] <= 1.271 && min[1] >= 0 && max[1] <= 2.3 && min[2] >= -1.115 && max[2] <= -0.93,
+            key,
+          );
+        }
+      }
+    }
   }
 });

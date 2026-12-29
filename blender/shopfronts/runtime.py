@@ -333,6 +333,7 @@ def level_file(level, reach):
     if level == 2:
         emit("streetBay", elevation.street_bay(level), level)
     if level < 3:
+        emit("ticketCanopy", elevation.ticket_canopy(level), level)
         emit("belt", elevation.belt(level), level)
         for kind in ("pier", "grid", "ribbon", "arcade", "fluted"):
             for rows in (1, 3):
@@ -360,6 +361,8 @@ def level_file(level, reach):
         emit("lamp", elevation.lamp(level), level)
         emit("directory", elevation.directory(level), level)
         emit("shopPier", elevation.shop_pier(level), level)
+        for key, door in (("garageBay", "sectional"), ("garageLift", "lift"), ("garageRoll", "roll")):
+            emit(key, elevation.garage_bay(level, door), level)
         emit("screen", elevation.screen(level), level)
         emit("scroll", elevation.scroll(level), level)
         emit("lantern", elevation.lantern(level), level)
@@ -375,7 +378,21 @@ def level_file(level, reach):
             if key == "baySolo":
                 emit("bayDrapes", elevation.bay_drapes(level, unit), level)
                 emit("bayBlind", apartments.make(key, dict(house[key], shade=0.41), level), level)
-        for kind in ("Cafe", "Dining", "Shop", "Studio"):
+        for kind in (
+            "Cafe",
+            "Dining",
+            "Shop",
+            "Studio",
+            "Slats",
+            "Hearth",
+            "Drapes",
+            "Cellar",
+            "Atelier",
+            "Gallery",
+            "Workshop",
+            "Kitchen",
+            "Stage",
+        ):
             emit("back" + kind, elevation.backdrop(level, kind), level)
         for key in shop:
             if key.startswith(("stock-", "blade-")) or key in ("pot", "menu"):
@@ -394,5 +411,5 @@ lods = [level_file(i, reach) for i, reach in enumerate([35, 95, 220, 2000])]
 path = out / "library.json"
 catalogue = json.loads(path.read_text())
 catalogue["variants"] = [v for v in catalogue["variants"] if v["name"] != name]
-catalogue["variants"].append(dict(name=name, config=dict(family="facade", layout=5), lods=lods, collision=[]))
+catalogue["variants"].append(dict(name=name, config=dict(family="facade", layout=6), lods=lods, collision=[]))
 path.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False) + "\n")

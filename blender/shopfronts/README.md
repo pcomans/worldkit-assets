@@ -42,7 +42,7 @@ Original Blender family designs by the WorldKit project, adapted from its apartm
 
 ## Runtime family
 
-The runtime exporter targets facade layout 5. One kit covers all the
+The runtime exporter targets facade layout 6. One kit covers all the
 buildings in view at its distance. A block chooses a group of three
 wood paints and matching canvas. The player uses those shared material
 handles on the trim and awnings. It fits signs to the frontage, shop
@@ -52,6 +52,14 @@ piers inside the module to avoid extra seams between instances.
 The fluted and arched modules use the same grid as the glass elevations.
 A double-sided lantern takes vertical lettering. The tent has a 0.50 m
 run and a 0.78 m fall between the attachment rail and the hanging hem.
+
+The close libraries also supply a stepped cinema canopy, sectional
+service doors, raised and closed roller shutters and alternate walls behind the display shelves. Fit these
+at the same distances as their shops. The 25 additional product groups
+in `merchandise.py` include instruments, bolts of fabric, fish counters,
+exercise mats, tattoo equipment and vehicles. A group can serve many
+kinds of business. Both close levels need each mapped product key and
+each character of every sign in its selected face or the shared set.
 
 At the two middle levels, opaque details on a common finish share one
 material through linear vertex colours. Display glass, lights, canvas
