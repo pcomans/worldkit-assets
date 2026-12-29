@@ -357,6 +357,145 @@ def shop_pier(level):
     return m.finish()
 
 
+def loft_window(level, opened, blind=False):
+    """A paired timber sash inside vertical battens. 3.20 m bay, 3.12 m storey."""
+    m = parts.Mesh(level)
+    # The backing wall behind this insert is cut only for an occupied room.
+    for side in (-1, 1):
+        m.slab("plaster", side * 1.535, -0.051, 0, 0.13, 0.104, 3.12)
+        if level < 2:
+            m.slab("chalk", side * 1.535, -0.111, 0, 0.087, 0.023, 3.12)
+    # Batten spacing is independent of the spacing of mullions.
+    for j in range(-5, 6):
+        x = j * 0.263
+        spans = [(0.0, 0.57), (2.551, 3.12)] if abs(x) < 1.0 else [(0.0, 3.12)]
+        for z, end in spans:
+            if level < 2:
+                m.slab("plaster", x, -0.016, z, 0.056, 0.034, end - z)
+                if not level:
+                    m.pane("chalk", x - 0.026, x + 0.005, -0.036, z, end)
+            else:
+                m.pane("plaster", x - 0.02, x + 0.02, -0.024, z, end)
+    if not opened:
+        m.pane("glass", -0.842, 0.842, -0.055, 0.661, 2.43)
+        for i in (-1, 1):
+            x = i * 0.409
+            if blind:
+                bottom = 1.167 if i == -1 else 1.465
+                m.pane("plaster", x - 0.377, x + 0.377, -0.065, bottom, 2.371)
+                if level < 2:
+                    m.slab("iron", x, -0.071, bottom, 0.754, 0.018, 0.031)
+                    if not level:
+                        for j in range(1, 10):
+                            z = 2.371 - j * 0.121
+                            if z > bottom:
+                                m.pane("shade", x - 0.376, x + 0.376, -0.067, z, z + 0.018)
+            elif level < 2:
+                m.pane("shade", x - 0.377, x + 0.377, -0.065, 1.913 if i == 1 else 2.195, 2.371)
+    for i in (-1, 1):
+        m.slab("chalk", i * 0.899, -0.059, 0.625, 0.142, 0.121, 1.878)
+        m.slab("oak", i * 0.815, -0.078, 0.657, 0.061, 0.051, 1.739)
+    m.slab("chalk", 0, -0.097, 2.378, 1.995, 0.196, 0.173)
+    m.slab("iron", 0, -0.103, 2.546, 2.034, 0.207, 0.027)
+    m.slab("plaster", 0, -0.065, 0.48, 1.818, 0.128, 0.133)
+    m.slab("chalk", 0, -0.123, 0.57, 2.013, 0.248, 0.124)
+    m.slab("chalk", 0, -0.092, 0.664, 0.104, 0.128, 1.746)
+    m.slab("chalk", 0, -0.102, 1.512, 1.652, 0.094, 0.073)
+    if level < 2:
+        for i in (-1, 1):
+            m.slab("chalk", i * 0.423, -0.09, 1.568, 0.029, 0.038, 0.844)
+        m.slab("chalk", 0, -0.096, 1.967, 1.633, 0.049, 0.029)
+        if not level:
+            for z in (0.54, 2.414):
+                m.slab("slate", 0, -0.132, z, 1.825, 0.041, 0.029)
+            for side in (-1, 1):
+                m.slab("chalk", side * 0.756, -0.08, 0.371, 0.109, 0.161, 0.157)
+    return m.finish()
+
+
+def loft_vent(level):
+    """Battens and a hooded louvre between the window head and the eaves."""
+    m = parts.Mesh(level)
+    for side in (-1, 1):
+        m.slab("plaster", side * 1.535, -0.051, 0, 0.13, 0.104, 1.6)
+        if level < 2:
+            m.slab("chalk", side * 1.535, -0.111, 0, 0.087, 0.023, 1.6)
+    for j in range(-5, 6):
+        x = j * 0.263
+        if level < 2:
+            m.slab("plaster", x, -0.016, 0, 0.056, 0.034, 1.6)
+        else:
+            m.pane("plaster", x - 0.02, x + 0.02, -0.024, 0, 1.6)
+    m.slab("slate", 0, -0.053, 0.454, 1.134, 0.091, 0.536)
+    m.slab("chalk", 0, -0.086, 0.392, 1.319, 0.173, 0.073)
+    m.slab("chalk", 0, -0.086, 0.982, 1.319, 0.173, 0.073)
+    m.slab("iron", 0, -0.106, 1.05, 1.39, 0.214, 0.023)
+    for side in (-1, 1):
+        m.slab("chalk", side * 0.593, -0.074, 0.45, 0.092, 0.141, 0.55)
+    if level < 2:
+        for j in range(5):
+            m.slab("plaster", 0, -0.126, 0.485 + 0.102 * j, 1.123, 0.087, 0.047)
+    return m.finish()
+
+
+def timber_eave(level):
+    """Metal drip edge, wood soffit and rafter tails on a 3.2 m run."""
+    m = parts.Mesh(level)
+    m.box("plaster", 0, 3.2, -0.522, 0.001, -0.178, -0.062)
+    m.box("chalk", 0, 3.2, -0.597, -0.515, -0.201, -0.023)
+    m.box("slate", 0, 3.2, -0.627, 0.001, -0.061, 0.0)
+    if level < 2:
+        m.box("iron", 0, 3.2, -0.632, -0.608, -0.074, -0.024)
+        m.box("plaster", 0, 3.2, -0.063, 0.001, -0.259, -0.123)
+        for j in range(4):
+            x = (j + 0.5) * 0.8
+            m.slab("chalk", x, -0.262, -0.34, 0.132, 0.525, 0.192)
+            m.slab("plaster", x, -0.163, -0.388, 0.115, 0.283, 0.051)
+            if not level:
+                m.slab("slate", x, -0.518, -0.293, 0.044, 0.018, 0.052)
+    return m.finish()
+
+
+def timber_gallery(level, end):
+    """Repeat between end returns. The balcony is decorative, like a fire escape."""
+    m = parts.Mesh(level)
+    if end:
+        m.slab("oak", 0.062, -0.51, -0.197, 0.124, 1.0, 0.184)
+        m.slab("oak", 0.062, -0.503, 0.958, 0.124, 1.0, 0.119)
+        m.slab("iron", 0.062, -0.514, 1.071, 0.124, 1.03, 0.042)
+        if level < 2:
+            for j in range(5):
+                m.slab("oak", 0.064, -0.1 - j * 0.179, -0.003, 0.059, 0.065, 0.979)
+        return m.finish()
+    m.box("shade", 0, 2.4, -1.002, 0.001, -0.171, -0.042)
+    m.box("oak", 0, 2.4, -1.046, -0.937, -0.214, 0.014)
+    m.box("brass", 0, 2.4, -1.053, -1.011, -0.054, -0.024)
+    m.box("oak", 0, 2.4, -0.979, -0.813, 0.083, 0.148)
+    m.box("oak", 0, 2.4, -0.995, -0.822, 0.933, 1.035)
+    m.box("slate", 0, 2.4, -1.018, -0.803, 1.031, 1.083)
+    for side in (0.071, 2.329):
+        m.slab("oak", side, -0.902, -0.133, 0.14, 0.163, 1.222)
+        m.slab("slate", side, -0.902, 1.063, 0.142, 0.168, 0.078)
+        if level < 2:
+            m.slab("oak", side, -0.433, -0.302, 0.128, 0.862, 0.158)
+            if not level:
+                for z in (0.17, 0.793):
+                    m.rail("brass", (side, -0.969, z), (side, -1.005, z), 0.018, 6)
+    n = 11 if level < 2 else 6
+    for j in range(n):
+        x = 0.139 + (j + 0.5) * 2.122 / n
+        if level == 2:
+            m.pane("oak", x - 0.044, x + 0.044, -0.914, 0.119, 0.954)
+        else:
+            m.slab("oak", x, -0.898, 0.116, 0.061, 0.071, 0.837)
+            if not level:
+                m.slab("brass", x, -0.935, 0.19, 0.018, 0.013, 0.649)
+    if level < 2:
+        for j in range(5):
+            m.box("oak", 0, 2.4, -0.187 - j * 0.182, -0.01 - j * 0.182, -0.052, 0.0)
+    return m.finish()
+
+
 def garage_bay(level, door):
     """A sectional door or corrugated shutter between shared column tracks."""
     m = parts.Mesh(level)

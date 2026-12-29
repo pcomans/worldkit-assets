@@ -4,7 +4,7 @@ import test from "node:test";
 
 test("a library refresh must preserve the agreed layout version", () => {
   const { variants } = JSON.parse(readFileSync(new URL("../../models/structures/library.json", import.meta.url)));
-  assert.deepEqual(variants.find((v) => v.name === "street-front").config, { family: "facade", layout: 6 });
+  assert.deepEqual(variants.find((v) => v.name === "street-front").config, { family: "facade", layout: 7 });
 });
 
 for (let i = 0; i < 4; i++) {
@@ -316,6 +316,39 @@ test("theatre canopy, repair bay and alternate back walls end at their intended 
             key,
           );
         }
+      }
+    }
+  }
+});
+
+test("timber windows, galleries and eaves have a common footprint at each useful distance", () => {
+  for (const level of [0, 1, 2, 3]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    const parts = (key) => doc.meshes[0].primitives.filter((p) => doc.materials[p.material].name.startsWith(key + ":"));
+    for (const key of ["boardMist", "boardSand", "boardGrey", "boardPine"]) {
+      const [part] = parts(key);
+      assert.ok(part, key);
+      if (level < 2) assert.ok(doc.materials[part.material].pbrMetallicRoughness.baseColorTexture);
+    }
+    for (const key of ["loftVent", "loftBlind", "loftPair", "loftRoom", "timberEave", "timberRail", "timberEnd"]) {
+      const pieces = parts(key);
+      assert.equal(pieces.length > 0, level < (key === "loftRoom" ? 2 : 3), key);
+      if (!pieces.length) continue;
+      if (level > 0) assert.equal(pieces.length, 1, key);
+      const pos = pieces.map((p) => doc.accessors[p.attributes.POSITION]);
+      const range = (i) => [Math.min(...pos.map((a) => a.min[i])), Math.max(...pos.map((a) => a.max[i]))];
+      const [left, right] = range(0),
+        [base, top] = range(1),
+        [back, front] = range(2);
+      assert.ok(back >= -0.002 && front <= 1.09, key);
+      if (key.startsWith("loft")) {
+        if (key === "loftVent") assert.ok(Math.abs(top - 1.6) < 0.001, key);
+        assert.ok(Math.abs(left + 1.6) < 0.01 && Math.abs(right - 1.6) < 0.01 && base >= -0.001 && top <= 3.121, key);
+      } else if (key === "timberEave") {
+        assert.ok(left >= -0.001 && right <= 3.201 && base >= -0.391 && top <= 0.001 && front >= 0.4, key);
+      } else {
+        assert.ok(left >= -0.01 && right <= 2.401 && base >= -0.35 && top <= 1.16 && front >= 0.94, key);
       }
     }
   }

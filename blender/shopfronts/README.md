@@ -42,7 +42,7 @@ Original Blender family designs by the WorldKit project, adapted from its apartm
 
 ## Runtime family
 
-The runtime exporter targets facade layout 6. One kit covers all the
+The runtime exporter targets facade layout 7. One kit covers all the
 buildings in view at its distance. A block chooses a group of three
 wood paints and matching canvas. The player uses those shared material
 handles on the trim and awnings. It fits signs to the frontage, shop
@@ -52,6 +52,15 @@ piers inside the module to avoid extra seams between instances.
 The fluted and arched modules use the same grid as the glass elevations.
 A double-sided lantern takes vertical lettering. The tent has a 0.50 m
 run and a 0.78 m fall between the attachment rail and the hanging hem.
+
+For low wooden buildings the four board finishes use the same timber
+grain. Each loft bay includes battens and a pair of sashes. The open
+version leaves its centre clear for a fitted room. A blind changes
+the appearance of an unoccupied bay. An optional 1.60 m louvred
+panel fills tall storeys above the windows. The 3.20 m eave
+sections repeat to the wall ends. A mapped upper walk can carry a line
+of 2.40 m railing sections with separate end returns. The player fits
+the rail to a measured span. These parts stop at the third level of detail.
 
 The close libraries also supply a stepped cinema canopy, sectional
 service doors, raised and closed roller shutters and alternate walls behind the display shelves. Fit these
