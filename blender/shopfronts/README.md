@@ -103,9 +103,16 @@ shelf are loose pieces, each centred on its own footprint. This lets the
 player put a till beside a deli case or a drinks cooler, or leave an aisle
 for orders without setting tables. The mat belongs just inside the door.
 
+The espresso machine, tea brewer and cup sealer stand on the work side
+of a café counter. The juice blender uses the same window datum as the
+register. The dipping cases join end to end at a pitch of 1.203 m. A
+separate cone stand sits on one case at 1.31 m. The window ledge has a
+1.032 m top. Keep the stools separate so they can turn towards the street.
+
 Only the closest level has table service, water tumblers, a condiment
-caddy, coffee cups, wine bottles, flowers and small paper notices. The
-notices have no invented hours, prices or business marks. The two farthest
+caddy, coffee cups, cold drinks, straws, wine bottles, flowers and small
+paper notices. The notices have no invented hours, prices or business
+marks. The two farthest
 levels show the facade alone. A private venue has double doors, screening and a
 programme case or paper bills. No performance equipment sits in the window.
 
