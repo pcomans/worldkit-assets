@@ -6,7 +6,7 @@ from PIL import Image, ImageOps, ImageStat
 from pathlib import Path
 import bpy
 from fontTools.ttLib import TTFont
-import apartments, parts
+import apartments, parts, elevation, merchandise
 
 root = Path(__file__).resolve().parent
 sys.path.insert(0, str(Path(sys.argv[1]) / "tools/lib"))
@@ -18,10 +18,12 @@ house = json.loads((root / "apartments.json").read_text())
 name = "street-front"
 paints = dict(iron="292b2c", brass="c49552", plaster="b3aa99", slate="565f65",
               chalk="e0ddcf", glass="374651", glazing="85a5b0", oak="885436", shade="423731",
-              peach="ce896a", green="34635d", glow="ffe1a0", rust="873f33")
+              peach="ce896a", green="34635d", glow="ffe1a0", rust="b64a36",
+              brick="b47955", wine="842b39", jade="1a6155", indigo="253957", ochre="a2541f",
+              honey="efac43", sage="86a051", coral="e57670", silver="afb3b3")
 roles = {}
 for paint, keys in [
-    ("glass","lobbyGlass doorShade farGlass transom glass distant pane glazing window shade"),
+    ("glass","upperGlass lobbyGlass doorShade farGlass transom glass distant pane glazing window shade"),
     ("chalk","ink sill cornice cream bay trim sash hood surround white lintel panel stripe"),
     ("oak","wood bread crust shelf"),
     ("glow","lamp glow light"),
@@ -29,7 +31,13 @@ for paint, keys in [
     ("rust","seat red fruit tomato"),
     ("brass","metal gold pin handle"),
     ("shade","back liner floor"),
-    ("plaster","wall stone paper counter"),
+    ("plaster","wall stone paper counter blind"),
+    ("jade","ceramic glassGreen"),
+    ("silver","chrome shutter"),
+    ("rust","pot"),
+    ("honey","orange yellow"),
+    ("coral","pink"),
+    ("indigo","blue"),
 ]:
     roles.update(dict.fromkeys(keys.split(),paint))
 
@@ -37,13 +45,15 @@ for paint, keys in [
 def surface(key, color):
     if key == "tile":
         return "tile"
+    if key == "brick":
+        return "brick.1"
     if key in ("slate", "plaster"):
         return "mineral"
     if key in ("chalk", "peach"):
         return "wood_siding.1"
-    if key == "green" or key == "iron":
+    if key in ("green", "iron", "indigo", "jade", "wine", "ochre"):
         return "wood"
-    if key == "stripe3" or color in ("green", "rust"):
+    if key in ("stripe3","hood","awning") or color in ("green", "rust"):
         return "cloth"
     if key.startswith("wood") and color == "slate":
         return "wood"
@@ -58,7 +68,7 @@ def swatch(name, level):
     folder = root.parents[1] / "textures/swatches" / (name if "." in name else "finish." + name)
     tile = name == "tile"
     repeat = 1.8 if tile else json.loads((folder / "texture.json").read_text())["tile_m"]
-    size = 96 if level else (512 if name in ("tile", "mineral", "wood", "wood_siding.1") else 256)
+    size = 96 if level else (512 if name in ("tile", "mineral", "wood", "wood_siding.1", "brick.1") else 256)
 
     def read(channel, pixels):
         path = root / f"tile.{channel}.png" if tile else folder / f"{channel}.png"
@@ -129,7 +139,7 @@ def alphabet(level, face, filename):
     # side bearings in em units. The player only needs the advance in 1/1000 em.
     with TTFont(Path(f"~/.worldkit-cache/fonts/{filename}").expanduser()) as font:
         em = font["head"].unitsPerEm
-        for char in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉ":
+        for char in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉè()/:#@%?âæàçêëôöøùûÿÁÍÓÚÑÜÃãÀÈÇÊÔÄÖÅåß–“”‘·×$":
             glyph = font.getBestCmap()[ord(char)]
             g = font["glyf"][glyph]
             g.recalcBounds(font["glyf"])
@@ -143,7 +153,9 @@ def alphabet(level, face, filename):
 def level_file(level, reach):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     # A unit of wall has its origin at the lower left corner of the front.
-    for color in ["plaster","slate","chalk","iron","green","peach","tile"]:
+    for key in ["roofL","roofR"]:
+        emit(key, elevation.roof(level, key=="roofL"),level)
+    for color in ["plaster","slate","chalk","iron","green","peach","tile","brick","indigo","wine","jade","ochre"]:
         if level==3 and color=="tile":
             continue
         m = parts.Mesh(level)
@@ -153,15 +165,23 @@ def level_file(level, reach):
         if level == 3:
             continue
         emit("landing" if key=="iron" else key, apartments.make(key,house[key],level),level)
-    for key in ["steel4-2","wood4-2","splay2","stripe3"]:
-        if level < 3:
+    if level < 3:
+        for key in ["steel4-2","wood4-2","wide4-2","splay2","shallow2","stripe3","sash"]:
             emit(key, parts.make(key,shop[key],level),level)
+        for label, key in [("awning","canvas3"), ("hood","hood3"), ("roller","roller4-2")]:
+            emit(label, parts.make(key,shop[key],level),level)
+        emit("fanlight", elevation.fanlight(level),level)
+        for key in ("blind", "curtain"):
+            emit(key, elevation.blind(level,key=="curtain"),level)
     if level < 2:
         if not level:
             emit("gate", parts.make("gate4-2",shop["gate4-2"],level),level)
+        emit("lamp",elevation.lamp(level),level)
         for key in shop:
-            if key.startswith("stock-") and (not key.endswith("1") or key[6:-1] in {"bar", "cafe", "restaurant", "grocery", "bakery", "clothing"}):
+            if key.startswith(("stock-","blade-")) or key in ("pot","menu"):
                 emit(key, parts.make(key,shop[key],level),level)
+        for key, groups in merchandise.make(level):
+            emit(key,groups,level)
         alphabet(level, "sans", "OpenSans-SemiBold.ttf")
         alphabet(level, "slab", "Arvo-Bold.ttf")
         alphabet(level, "narrow", "Anton-Regular.ttf")
@@ -173,5 +193,5 @@ lods = [level_file(i,reach) for i,reach in enumerate([35,95,220,2000])]
 path = out / "library.json"
 catalogue = json.loads(path.read_text())
 catalogue["variants"] = [v for v in catalogue["variants"] if v["name"] != name]
-catalogue["variants"].append(dict(name=name,config=dict(family="facade",layout=1),lods=lods,collision=[]))
+catalogue["variants"].append(dict(name=name,config=dict(family="facade",layout=2),lods=lods,collision=[]))
 path.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False)+"\n")

@@ -4,7 +4,7 @@ import test from "node:test";
 
 test("a library refresh must preserve the agreed layout version", () => {
   const { variants } = JSON.parse(readFileSync(new URL("../../models/structures/library.json", import.meta.url)));
-  assert.deepEqual(variants.find(v => v.name === "street-front").config, { family: "facade", layout: 1 });
+  assert.deepEqual(variants.find(v => v.name === "street-front").config, { family: "facade", layout: 2 });
 });
 
 for (let i = 0; i < 4; i++) {
@@ -36,7 +36,7 @@ test("near surfaces share PBR images and drop detail at distance", () => {
     const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
     const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
     const images = doc.images ?? [];
-    assert.ok(images.length <= [27, 9, 0, 0][level]);
+    assert.ok(images.length <= [30, 10, 0, 0][level]);
     if (level > 1) continue;
     const seen = new Set();
     for (const {bufferView} of images) {
@@ -65,11 +65,36 @@ test("both sign levels carry three complete, distinct alphabets", () => {
     for (const face of ["sans", "slab", "narrow"]) {
       const glyphs = letters.filter(m => m.name.startsWith(`letter${face}-`));
       const codes = glyphs.map(m => +m.name.split("-")[1]);
-      for (const ch of "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉ") {
+      for (const ch of "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789&.-'’+!,éñáíóúüÉè()/:#@%") {
         assert.ok(codes.includes(ch.codePointAt(0)), face + " missing " + ch);
       }
       advances.add(glyphs.find(m => m.name.startsWith(`letter${face}-77-`)).name.split("-")[2]);
     }
     assert.equal(advances.size, 3);
+  }
+});
+
+test("a single small kit covers nonrectangular roofs, stepped shopfronts and merchandise", () => {
+  const goods = "dim_sum noodles sushi pastries tea produce fresh bottles shoes jewels accessories books flowers plants phones workbench reception nails salon glasses";
+  for (const level of [0,1,2,3]) {
+    const bytes=readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    assert.ok(bytes.length <= 10*1024*1024);
+    const doc=JSON.parse(bytes.subarray(20,20+bytes.readUInt32LE(12)));
+    const parts=new Set(doc.materials.map(m=>m.name.split(":")[0]));
+    for (const part of ["roofL","roofR","brick","ochre","wine","indigo","jade"]) assert.ok(parts.has(part), part);
+    for (const part of ["roller","awning","hood","wide4-2","fanlight","blind","sash"]) assert.equal(parts.has(part),level<3,part);
+    for (const part of ["menu","pot","blade-cafe","blade-bakery", ...goods.split(" ").map(t=>"stock-"+t)]) {
+      assert.equal(parts.has(part), level<2, part);
+    }
+    if (level===0) {
+      // Changing a tag should change the visible model, not just its label.
+      const seen=new Set();
+      for (const type of goods.split(" ")) {
+        const pieces=doc.meshes[0].primitives.filter(p=>doc.materials[p.material].name.startsWith("stock-"+type+":"));
+        const counts=pieces.map(p=>doc.accessors[p.indices].count).join(",");
+        assert.ok(!seen.has(counts),type);
+        seen.add(counts);
+      }
+    }
   }
 });
