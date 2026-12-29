@@ -3,7 +3,7 @@
 The original Blender files of the models in [`models/structures/`](../models/structures).
 Each has the same name as its GLB files. Saved with Blender 5.3.
 
-- [`landmarks/`](landmarks): 106 San Francisco buildings
+- [`landmarks/`](landmarks): 113 San Francisco buildings
 - [`painted-ladies/`](painted-ladies): the script that makes the seven Painted Ladies, and new houses like them
 - [`structures/`](structures): fuel stations, bus shelters, bike docks and other street structures
 - [`street-objects/`](street-objects): San Francisco's fire hydrants, the ordinary one and the
@@ -22,6 +22,19 @@ have no Blender file. Their GLB files import into Blender.
   others in the Outliner.
 - A material is named after its texture in [`textures/swatches/`](../textures/swatches). The file
   holds a small copy of the color picture. That folder has the full size, with normal and roughness maps.
+
+## Make a canopy
+
+[East Cut shelter kit](east-cut/east_cut.py) builds a row of one to
+sixteen bays in Blender 5.3. Open the script in the Text Editor and
+choose Run Script. It adds a collection without deleting the scene.
+Set `BAYS` for the number of bays, `PITCH` for the distance between
+ribs, `DEPTH` for the canopy depth, `CROWN` for the ridge height and
+`SCALLOP` for the inward curve of the rear hem. Dimensions are in metres.
+
+The script includes four levels and collision with plain materials.
+For the textured versions, open the two-bay or three-bay Blender file
+in landmarks. The posts extend below grade for placement on slopes.
 
 ## Make your own Victorian
 
