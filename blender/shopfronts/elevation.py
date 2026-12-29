@@ -691,6 +691,7 @@ def backdrop(level, kind):
         {
             "Cafe": "oak",
             "Dining": "wine",
+            "Lunch": "plaster",
             "Studio": "plaster",
             "Study": "plaster",
             "Shop": "indigo",
@@ -853,6 +854,28 @@ def backdrop(level, kind):
             panel("brass", sign * 0.878, 0.965, 0.641, 0.065, 1.012)
             m.slab("glow", sign * 0.425, 1.012, 1.331, 0.055, 0.06, 0.357)
         m.slab("brass", 0, 1.009, 2.106, 2.54, 0.05, 0.052)
+    elif kind == "Lunch":
+        # A framed ink landscape, above a washable wood dado.
+        panel("walnut", 0, 0, 2.54, 0.771)
+        m.slab("umber", 0, 1.032, 0.759, 2.54, 0.059, 0.056)
+        panel("umber", 0, 1.103, 1.766, 0.796)
+        panel("chalk", 0, 1.133, 1.706, 0.736, 1.04)
+        panel("peach", 0, 1.202, 1.552, 0.593, 1.036)
+        if not level:
+            m.rail("parchment", (0.343, 1.034, 1.607), (0.343, 1.03, 1.607), 0.135, 18)
+        for i, (color, heights) in enumerate(
+            [
+                ("sage", [0.32, 0.47, 0.33, 0.284, 0.29, 0.34, 0.287, 0.43, 0.378]),
+                ("moss", [0.311, 0.275, 0.226, 0.279, 0.189, 0.14, 0.16, 0.224, 0.309]),
+                ("jade", [0.083, 0.16, 0.115, 0.07, 0.114, 0.096, 0.139, 0.159, 0.163]),
+            ]
+        ):
+            y = 1.026 - i * 0.005
+            for j, (a, b) in enumerate(zip(heights, heights[1:])):
+                x = -0.776 + 0.194 * j
+                m.quad(
+                    color, (x, y, 1.202), (x + 0.194, y, 1.202), (x + 0.194, y, 1.202 + b), (x, y, 1.202 + a)
+                )
     elif kind == "Dining":
         # A rhythm of wood wainscot, framed prints and brass picture lights.
         panel("oak", 0, 0, 2.54, 0.79)
@@ -860,9 +883,17 @@ def backdrop(level, kind):
         for i, x in enumerate((-0.752, 0, 0.752)):
             panel("brass", x, 1.04, 0.56, 0.796)
             panel("chalk", x, 1.06, 0.52, 0.756, 1.043)
-            panel("jade", x, 1.116, 0.41, 0.644, 1.038)
+            panel(("jade", "indigo", "moss")[i], x, 1.116, 0.41, 0.644, 1.038)
             if level == 0:
-                m.rail("honey", (x, 1.035, 1.552), (x, 1.030, 1.552), 0.159, 16)
+                cx = x + (i - 1) * 0.058
+                high = 1.575 - i * 0.041
+                m.rail(
+                    ("peach", "honey", "coral")[i],
+                    (cx, 1.035, high),
+                    (cx, 1.030, high),
+                    0.106 + 0.036 * (i == 1),
+                    16,
+                )
                 for k in range(4):
                     panel("oak", x, 1.12 + (3 - k) * 0.05, 0.405, 0.047, 1.026 - k * 0.002)
                 m.slab("glow", x, 0.976, 1.902, 0.407, 0.088, 0.031)

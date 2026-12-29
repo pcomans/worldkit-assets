@@ -236,12 +236,13 @@ def paint_role(key, role):
 
 def finish_group(key, color):
     # The two zinc treatments have different metalness.
-    return "brass" if color == "brass" else surface(key, color)
+    swatch_name = surface(key, color)
+    return "brass" if color == "brass" and swatch_name == "zinc" else swatch_name
 
 
 def emit(key, groups, level):
     draws = [(paint_role(key, role), v, f) for role, v, f in groups if f]
-    close = level == 0 and key.startswith(("stock-", "back", "room", "venue", "potted"))
+    close = level == 0 and not key.startswith(("letter", "cluster-"))
     # A single-colour finish needs no per-vertex colour buffer. Join
     # paints only when they have the same maps and material properties.
     independent = ("glazing", "glow", "canvas")
@@ -465,6 +466,7 @@ def level_file(level, reach):
         for kind in (
             "Cafe",
             "Dining",
+            "Lunch",
             "Shop",
             "Studio",
             "Study",

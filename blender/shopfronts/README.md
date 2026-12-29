@@ -91,18 +91,27 @@ use the same four files. A pedestal table, a chair, a place setting and a
 pendant are separate pieces. A whole seating arrangement never needs a
 download. The player fits the shell to a safe rectangle inside the lot
 and moves the furniture at its original scale. The pivot of a loose piece
-is its contact point on the floor or table. Both table tops are 0.758 m
+is its contact point on the floor or table. All table tops are 0.758 m
 high. Stretch only the pendant cord to meet the ceiling.
 
 The closest two levels share cross-back and bentwood chairs, a channel
-banquette, square and round tables, a host stand, half curtains, a pendant
-and its cord, and three potted plants. Only the closest level has table
-service, coffee cups, wine bottles and flowers. The other two levels show
-the facade alone. A private venue has double doors, screening and a
+banquette, two- and four-seat tables, a host stand, half curtains, a pendant
+and its cord, and three potted plants. The register (`stock-orders`) is a
+window insert with a 1.2 m wide counter centred 0.506 m behind its origin.
+The curved case (`roomCase`), drinks cooler, packet rack and collection
+shelf are loose pieces, each centred on its own footprint. This lets the
+player put a till beside a deli case or a drinks cooler, or leave an aisle
+for orders without setting tables. The mat belongs just inside the door.
+
+Only the closest level has table service, water tumblers, a condiment
+caddy, coffee cups, wine bottles, flowers and small paper notices. The
+notices have no invented hours, prices or business marks. The two farthest
+levels show the facade alone. A private venue has double doors, screening and a
 programme case or paper bills. No performance equipment sits in the window.
 
-At the two middle levels, opaque details on a common finish share one
-material through linear vertex colours. Display glass, lights, canvas
+Up close, opaque details on a single piece with the same texture maps
+and metalness share a draw through linear vertex colours. At the two middle
+levels the colours share the coarser surface of each piece. Display glass, lights, canvas
 and lettering keep independent materials. The distant street window
 bank replaces individual displays beyond 95 m.
 

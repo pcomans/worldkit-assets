@@ -73,9 +73,9 @@ def bend(m, material, points, r, axis=(0, 1, 0), n=7):
     loft(m, material, rings)
 
 
-def table(m, circular):
+def pedestal(m, x):
     if m.L:
-        spun(m, "slate", [(0, 0.254), (0.052, 0.235), (0.092, 0.052), (0.693, 0.055)], 12)
+        spun(m, "slate", [(0, 0.254), (0.052, 0.235), (0.092, 0.052), (0.693, 0.055)], 12, x)
     else:
         spun(
             m,
@@ -93,6 +93,7 @@ def table(m, circular):
                 (0.674, 0.202),
             ],
             18,
+            x,
         )
         for base in (0.119, 0.588):
             spun(
@@ -100,16 +101,22 @@ def table(m, circular):
                 "brass",
                 [(base, 0.052), (base + 0.007, 0.061), (base + 0.018, 0.058), (base + 0.022, 0.05)],
                 12,
+                x,
             )
+
+
+def table(m, circular=False, width=0.808):
+    for x in (-0.347, 0.347) if width > 1 else (0,):
+        pedestal(m, x)
     if circular:
         spun(m, "walnut", [(0.667, 0.28), (0.69, 0.342), (0.711, 0.37), (0.749, 0.37), (0.758, 0.36)], 24)
         if not m.L:
             spun(m, "brass", [(0.709, 0.371), (0.72, 0.371)], 24, caps=False)
     else:
-        edge(m, "walnut", 0, 0, 0.79, 0.732, 0.055, [(0.662, 0.044), (0.703, 0), (0.72, 0)])
+        edge(m, "walnut", 0, 0, width - 0.018, 0.732, 0.055, [(0.662, 0.044), (0.703, 0), (0.72, 0)])
         if not m.L:
-            edge(m, "brass", 0, 0, 0.795, 0.736, 0.05, [(0.702, 0), (0.714, 0)])
-        edge(m, "chalk", 0, 0, 0.808, 0.748, 0.046, [(0.718, 0.008), (0.731, 0), (0.752, 0), (0.758, 0.006)])
+            edge(m, "brass", 0, 0, width - 0.013, 0.736, 0.05, [(0.702, 0), (0.714, 0)])
+        edge(m, "chalk", 0, 0, width, 0.748, 0.046, [(0.718, 0.008), (0.731, 0), (0.752, 0), (0.758, 0.006)])
 
 
 def chair(m, bent):
@@ -511,6 +518,294 @@ def cafe_curtain(m):
                 m.slab("linen", side * (0.19 + 0.154 * i), 0.145, 0.582, 0.032, 0.022, 0.055)
 
 
+def caddy(m):
+    """Chrome diner napkin holder and a removable pair of squeeze bottles."""
+    edge(m, "iron", 0, 0, 0.336, 0.149, 0.023, [(0, 0.01), (0.008, 0), (0.018, 0.002)])
+    edge(m, "silver", -0.091, 0, 0.125, 0.126, 0.022, [(0.017, 0), (0.156, 0), (0.165, 0.008)])
+    for sign in (-1, 1):
+        m.slab("slate", -0.091, sign * 0.064, 0.053, 0.089, 0.004, 0.091)
+        # A fresh folded napkin sticks out through the front slot.
+        m.slab("chalk", -0.091, sign * 0.067, 0.06, 0.078, 0.003, 0.077)
+        m.quad(
+            "chalk",
+            (-0.127, sign * 0.068, 0.091),
+            (-0.054, sign * 0.068, 0.095),
+            (-0.06, sign * 0.084, 0.067),
+            (-0.114, sign * 0.082, 0.064),
+        )
+    for x, y, color in [(0.027, -0.014, "vermilion"), (0.112, 0.015, "ochre")]:
+        spun(m, color, [(0.018, 0.031), (0.025, 0.035), (0.134, 0.033), (0.15, 0.02)], 12, x, y)
+        spun(m, "chalk", [(0.147, 0.021), (0.164, 0.021), (0.167, 0.011), (0.205, 0.004)], 12, x, y)
+    for sign in (-1, 1):
+        m.rail("silver", (-0.021, sign * 0.061, 0.071), (0.15, sign * 0.061, 0.071), 0.004, 5)
+        m.rail("silver", (0.15, sign * 0.061, 0.071), (0.15, sign * 0.061, 0.014), 0.004, 5)
+
+
+def tumbler(m):
+    # Thick base, flared wall, rolled lip. Opaque inset avoids another
+    # layer of transparent draws behind the glass storefront.
+    spun(
+        m,
+        "frost",
+        [(0, 0.026), (0.008, 0.032), (0.112, 0.039), (0.115, 0.038), (0.115, 0.035), (0.083, 0.033)],
+        16,
+    )
+    spun(m, "glass", [(0.08, 0.032), (0.084, 0.033)], 16)
+
+
+def door_mat(m):
+    edge(m, "iron", 0, 0, 1.176, 0.697, 0.031, [(0, 0), (0.008, 0.004)])
+    edge(m, "moss", 0, 0, 1.124, 0.645, 0.018, [(0.008, 0), (0.013, 0.003)])
+    if not m.L:
+        for i in range(-7, 8):
+            m.slab("slate", 0, i * 0.042, 0.012, 1.09, 0.008, 0.002)
+
+
+def counter_base(m, height):
+    # One module with a recessed plinth, inset walnut face and a curved
+    # stainless lip. Leave 18 cm from its edge to the shallow display glass.
+    m.slab("iron", 0, 0.54, 0, 1.109, 0.534, 0.147)
+    edge(m, "umber", 0, 0.519, 1.194, 0.621, 0.032, [(0.103, 0.019), (0.136, 0), (height - 0.032, 0)])
+    m.slab("walnut", 0, 0.204, 0.166, 1.115, 0.018, height - 0.27)
+    if not m.L:
+        for i in range(-6, 7):
+            m.slab("oak", i * 0.085, 0.19, 0.165, 0.022, 0.011, height - 0.27)
+    edge(
+        m, "silver", 0, 0.506, 1.2, 0.677, 0.027, [(height - 0.043, 0), (height - 0.008, 0), (height, 0.008)]
+    )
+
+
+def takeaway_bag(m, x, y, z, height, size=1):
+    """Gusseted paper bag with a folded rim, ticket and two twisted handles."""
+    w, d = 0.163 * size, 0.126 * size
+    h = z + height
+    edge(m, "peach", x, y, w, d, 0.014, [(z, 0), (h - 0.02, 0.002), (h, 0.009)])
+    if m.L:
+        return
+    edge(m, "umber", x, y, w - 0.027, d - 0.027, 0.008, [(h, 0), (h + 0.003, 0)])
+    m.slab("chalk", x + 0.019, y - d / 2, h - 0.129, 0.058, 0.006, 0.119)
+    m.slab("slate", x + 0.019, y - d / 2 - 0.003, h - 0.048, 0.043, 0.002, 0.013)
+    for side in (-1, 1):
+        b = y + side * d * 0.287
+        handle = [
+            (x + a * size, b, h + c)
+            for a, c in [
+                (-0.037, 0),
+                (-0.035, 0.054),
+                (-0.022, 0.068),
+                (0.021, 0.068),
+                (0.034, 0.054),
+                (0.037, 0),
+            ]
+        ]
+        bend(m, "linen", handle, 0.0047, n=4)
+
+
+def handoff(m):
+    """Open pickup shelves. Leave space between orders and room to reach in."""
+    for x in (-0.698, 0.698):
+        for y in (-0.196, 0.196):
+            edge(m, "iron", x, y, 0.04, 0.04, 0.009, [(0, 0), (1.26, 0)])
+        if not m.L:
+            for z in (0.654, 1.109):
+                m.rail("slate", (x, -0.202, z), (x, 0.205, z), 0.009, 6)
+    for z in (0.106, 0.489, 0.928, 1.246):
+        edge(m, "walnut", 0, 0, 1.464, 0.487, 0.029, [(z, 0.006), (z + 0.032, 0)])
+        m.slab("umber", 0, 0.224, z + 0.023, 1.449, 0.023, 0.056)
+    m.slab("slate", 0, 0.217, 0.123, 1.414, 0.019, 1.126)
+    takeaway_bag(m, -0.463, -0.061, 0.521, 0.297, 1.39)
+    takeaway_bag(m, 0.332, 0.012, 0.521, 0.257, 1.18)
+    takeaway_bag(m, 0.551, -0.082, 0.521, 0.228)
+    # Paper cartons at the upper collection point.
+    for i in range(1 if m.L else 3):
+        z = 0.96 + 0.064 * i
+        edge(
+            m,
+            "parchment",
+            -0.164,
+            -0.043,
+            0.284,
+            0.198,
+            0.023,
+            [(z, 0.018), (z + 0.046, 0), (z + 0.064, 0.009)],
+        )
+    if not m.L:
+        for z in (0.473, 0.917):
+            for i in (-1, 0, 1):
+                m.slab("chalk", i * 0.449, -0.246, z, 0.144, 0.009, 0.049)
+
+
+def rack(m):
+    """Wire stand. Change the seams and fullness across the rows of packets."""
+    for x in (-0.324, 0.324):
+        path = [(x, -0.234, 0.017), (x, 0.171, 0.017), (x, 0.19, 0.046), (x, 0.19, 1.573)]
+        bend(m, "iron", path, 0.017, (1, 0, 0))
+        # Levelling pads contact the floor even at the coarser bend resolution.
+        for y in (-0.182, 0.141):
+            m.slab("iron", x, y, 0, 0.052, 0.07, 0.022)
+        m.rail("slate", (x, -0.192, 0.063), (x, -0.118, 1.442), 0.011, 5)
+    m.slab("umber", 0, 0.19, 1.456, 0.67, 0.035, 0.122)
+    for j in range(4):
+        z = 0.138 + j * 0.334
+        y = -0.095 + j * 0.022
+        m.slab("iron", 0, y + 0.088, z - 0.025, 0.694, 0.325, 0.025)
+        m.rail("silver", (-0.344, y - 0.086, z + 0.052), (0.344, y - 0.086, z + 0.052), 0.008, 5)
+        for i in range(3):
+            if i == 1 and j == 1:
+                continue
+            x = (i - 1) * 0.208
+            h = 0.262 + ((i + j) % 3) * 0.014
+            color = ("honey", "indigo", "vermilion", "jade", "ochre")[(j + int(i == 2)) % 5]
+            rings = []
+            for u, half, depth in [
+                (0, 0.085, 0.012),
+                (0.21, 0.092, 0.062),
+                (0.82, 0.082, 0.051),
+                (1, 0.09, 0.009),
+            ]:
+                mid = y + u * 0.085
+                rings.append(
+                    [
+                        (x + a * half, mid + b * depth, z + u * h)
+                        for a, b in [(1, 0), (0.73, 0.86), (-0.75, 1), (-1, 0), (-0.77, -0.92), (0.71, -1)]
+                    ]
+                )
+            loft(m, color, rings)
+            if not m.L:
+                m.slab("linen", x, y + 0.086, z + h - 0.009, 0.18, 0.023, 0.014)
+                m.rail("parchment", (x, y - 0.032, z + h * 0.52), (x, y - 0.007, z + h * 0.52), 0.051, 8)
+                m.slab("wine", x, y - 0.037, z + h * 0.49, 0.096, 0.009, 0.026)
+
+
+def notices(m):
+    # Pinboard made directly on the inside of the glass. Graphic layout
+    # only, without invented offers, health grades, hours or marks.
+    for i, (x, z, w, h, color) in enumerate(
+        [
+            (-0.148, 0.093, 0.348, 0.465, "parchment"),
+            (0.158, 0.315, 0.226, 0.303, "chalk"),
+            (0.17, 0, 0.236, 0.272, "peach"),
+        ]
+    ):
+        y = -i * 0.001
+        a, b = x - w / 2, x + w / 2
+        m.pane(color, a, b, y, z, z + h)
+        m.pane(("wine", "indigo", "moss")[i], a + 0.015, b - 0.015, y - 0.002, z + h * 0.639, z + h - 0.021)
+        for side in (-1, 1):
+            u = x + side * (w * 0.5 - 0.013)
+            v = z + h - 0.013
+            m.quad(
+                "linen",
+                (u, y - 0.006, v - 0.026),
+                (u + 0.025, y - 0.006, v - 0.017),
+                (u, y - 0.006, v + 0.026),
+                (u - 0.025, y - 0.006, v + 0.017),
+            )
+        for line in range(5):
+            t = z + h * (0.553 - line * 0.096)
+            m.pane("slate", a + 0.028, b - (0.042 + 0.026 * ((line + i) % 3)), y - 0.003, t, t + 0.009)
+        if not i:
+            for j in range(7):
+                u = a + 0.014 + j * 0.045
+                m.pane("chalk", u, u + 0.04, y - 0.004, z - 0.052, z + 0.03)
+
+
+def register(m):
+    counter_base(m, 0.949)
+    # Cast stand with a glass terminal, customer read-out and card reader.
+    edge(m, "iron", 0.123, 0.579, 0.306, 0.227, 0.023, [(0.949, 0), (0.969, 0.012)])
+    m.rail("slate", (0.123, 0.579, 0.962), (0.123, 0.545, 1.166), 0.037, 7)
+    m.slab("iron", 0.123, 0.544, 1.126, 0.356, 0.066, 0.185)
+    m.slab("glass", 0.123, 0.509, 1.16, 0.238, 0.009, 0.104)
+    m.slab("iron", 0.237, 0.286, 0.948, 0.094, 0.087, 0.088)
+    m.rail("slate", (0.175, 0.286, 1.035), (0.299, 0.286, 1.035), 0.078, 6)
+    m.slab("glass", 0.237, 0.209, 1.037, 0.104, 0.02, 0.054)
+    # Nested paper cups, folded takeaway bags and a short stack of menus.
+    for i in range(2):
+        x = -0.471 + 0.181 * i
+        top = 1.22 - i * 0.046
+        takeaway_bag(m, x, 0.624, 0.949, top - 0.949)
+    for x, n in [(-0.361, 4), (-0.24, 2)]:
+        z = 1.044 + n * 0.014
+        spun(m, "chalk", [(0.949, 0.031), (1.04, 0.044), (z, 0.046)], 12, x, 0.319)
+        if not m.L:
+            for i in range(n):
+                spun(m, "parchment", [(z - i * 0.014, 0.047), (z - i * 0.014 + 0.005, 0.047)], 12, x, 0.319)
+    if not m.L:
+        m.slab("linen", 0.431, 0.517, 0.949, 0.206, 0.282, 0.029)
+        m.slab("chalk", 0.432, 0.519, 0.978, 0.201, 0.28, 0.002)
+        m.slab("wine", 0.431, 0.581, 0.98, 0.158, 0.075, 0.002)
+
+
+def pastry_case(m):
+    # Counter-height, curved sneeze guard with two trays. The frame is an
+    # extrusion following the same profile as the glass.
+    counter_base(m, 0.78)
+    profile = [(0.213, 0.773), (0.213, 1.051), (0.24, 1.157), (0.313, 1.254), (0.45, 1.295), (0.806, 1.295)]
+    for side in (-1, 1):
+        x = side * 0.575
+        bend(m, "slate", [(x, y, z) for y, z in profile], 0.019, (1, 0, 0))
+        m.rail("slate", (x, 0.806, 0.78), (x, 0.806, 1.3), 0.016, 6)
+    for (a, b), (c, d) in zip(profile, profile[1:]):
+        m.quad("glazing", (-0.575, a, b), (0.575, a, b), (0.575, c, d), (-0.575, c, d))
+    m.slab("silver", 0, 0.728, 1.283, 1.164, 0.173, 0.027)
+    for row, z in enumerate((0.812, 1.061)):
+        y = 0.512 + row * 0.055
+        m.slab("slate", 0, y, z - 0.026, 1.16, 0.404, 0.026)
+        for sign in (-1, 1):
+            edge(m, "silver", sign * 0.277, y, 0.526, 0.357, 0.03, [(z, 0.019), (z + 0.027, 0)])
+            if not m.L:
+                m.slab("parchment", sign * 0.277, y - 0.207, z - 0.009, 0.123, 0.018, 0.063)
+            for i in range(3):
+                x = sign * (0.104 + i * 0.171)
+                h = z + 0.03
+                color = ("ochre", "peach", "honey", "umber")[row * 2 + int(sign > 0)]
+                if row:
+                    spun(m, color, [(h, 0.065), (h + 0.032, 0.074), (h + 0.071, 0.043)], 10, x, y - 0.055)
+                else:
+                    edge(m, color, x, y, 0.143, 0.284, 0.019, [(h, 0), (h + 0.071, 0.013)])
+
+
+def drinks_fridge(m):
+    """Slim reach-in with a compressor grille, door pull and rows of soft drinks."""
+    edge(m, "iron", 0, 0.407, 0.738, 0.683, 0.028, [(0, 0.013), (0.046, 0), (1.909, 0), (1.92, 0.01)])
+    m.slab("silver", 0, 0.057, 0.208, 0.674, 0.024, 1.534)
+    m.slab("glass", 0, 0.038, 0.246, 0.613, 0.017, 1.45)
+    m.slab("chalk", 0, 0.057, 1.765, 0.672, 0.021, 0.121)
+    if not m.L:
+        for i in range(4):
+            m.slab("slate", 0, 0.057, 0.049 + i * 0.032, 0.631, 0.026, 0.014)
+    for row in range(5):
+        z = 0.274 + row * 0.279
+        m.slab("silver", 0, -0.018, z, 0.613, 0.108, 0.018)
+        for i in range(5):
+            x = (i - 2) * 0.113
+            color = ("jade", "wine", "ochre", "frost", "indigo")[(row + (i + 1) // 3) % 5]
+            h = z + 0.018
+            if m.L:
+                m.slab(color, x, -0.019, h, 0.084, 0.074, 0.179)
+            else:
+                spun(
+                    m,
+                    color,
+                    [(h, 0.04), (h + 0.141, 0.042), (h + 0.176, 0.021), (h + 0.21, 0.018)],
+                    9,
+                    x,
+                    -0.019,
+                )
+                spun(m, "parchment", [(h + 0.059, 0.043), (h + 0.108, 0.043)], 9, x, -0.019, False)
+    for side in (-1, 1):
+        m.slab("iron", side * 0.332, -0.032, 0.219, 0.043, 0.15, 1.505)
+    m.pane("glazing", -0.325, 0.325, -0.085, 0.233, 1.716)
+    bend(
+        m,
+        "silver",
+        [(0.288, -0.073, 0.897), (0.288, -0.159, 0.929), (0.288, -0.159, 1.278), (0.288, -0.073, 1.307)],
+        0.014,
+        (1, 0, 0),
+    )
+
+
 def models(level):
     objects = {
         "roomHost": host,
@@ -519,7 +814,14 @@ def models(level):
         "roomBentwood": lambda m: chair(m, True),
         "roomBooth": bench,
         "roomRound": lambda m: table(m, True),
-        "roomTable": lambda m: table(m, False),
+        "roomTable": table,
+        "roomFamily": lambda m: table(m, width=1.34),
+        "roomMat": door_mat,
+        "roomRack": rack,
+        "roomHandoff": handoff,
+        "roomCase": pastry_case,
+        "roomCooler": drinks_fridge,
+        "stock-orders": register,
         "roomPendant": pendant,
         "roomCable": cord,
         "pottedPalm": palm,
@@ -527,8 +829,22 @@ def models(level):
         "pottedSnake": snake,
     }
     if level == 0:
-        objects.update(roomBottle=bottle, roomService=service, roomPosy=posy, roomCup=cup)
+        objects.update(
+            roomCaddy=caddy,
+            roomTumbler=tumbler,
+            roomBottle=bottle,
+            roomService=service,
+            roomPosy=posy,
+            roomCup=cup,
+            roomNotice=notices,
+        )
     for name, draw in objects.items():
         m = parts.Mesh(level)
         draw(m)
+        # Only stock inserts use the shop window as their datum. The loose
+        # case and fridge pivot on their own footprints, flush with the register.
+        if name in ("roomCase", "roomCooler"):
+            center = 0.506 if name == "roomCase" else 0.407
+            for vertices, _ in m.groups.values():
+                vertices[:] = [(x, y - center, z) for x, y, z in vertices]
         yield name, m.finish()
