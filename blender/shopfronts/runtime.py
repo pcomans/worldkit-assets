@@ -322,7 +322,12 @@ def extra_letters():
         raise ValueError("expected unique sorted character sequences")
     missing = set(codes) - {(ord(c),) for c in CORE}
     assignments = {}
-    for filename in [*FONTS.values(), "WenQuanYiZenHei.ttf", "NotoSansBengali-Regular.ttf"]:
+    for filename in [
+        *FONTS.values(),
+        "WenQuanYiZenHei.ttf",
+        "NotoSansBengali-Regular.ttf",
+        "DroidSansFallbackFull.ttf",
+    ]:
         with TTFont(FONT_DIR / filename, lazy=True) as font:
             cmap = font.getBestCmap()
             supported = sorted(seq for seq in missing if all(n in cmap for n in seq))
@@ -499,7 +504,14 @@ def level_file(level, reach):
     for obj in pending:
         bpy.context.collection.objects.link(obj)
     pending.clear()
-    model = write_glb(out / f"{name}-{level}.glb", list(bpy.context.scene.objects), textures)
+    # Leave geometry exact. Trimming sub-texel UV and normal noise makes
+    # room for more shared scripts in the two levels that carry signs.
+    model = write_glb(
+        out / f"{name}-{level}.glb",
+        list(bpy.context.scene.objects),
+        textures,
+        surface_bits=16 if level < 2 else None,
+    )
     return dict(model, until_m=reach)
 
 

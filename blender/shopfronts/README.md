@@ -143,6 +143,14 @@ For Bengali, cache [Noto Sans Bengali Regular 2.002](https://github.com/notofont
 as `NotoSansBengali-Regular.ttf` in the same folder. Its SHA-256 is
 `6300c5370cd688b0641343de4c786de6d412bb6c578d129dae75e93a0322dcab`.
 
+The last face is `DroidSansFallbackFull.ttf` from the Android Droid
+fallback fonts (Debian package `fonts-droid-fallback`, SHA-256
+`acb6440a713d880a13a21b468ba7cd43f5a2b2934972e51be791c880730777b8`).
+Cache it beside the other faces for half-width Japanese punctuation.
+The close exports use the harness writer’s 16-bit fractional grid for
+surface normals and texture coordinates. All glyph positions, advances
+and triangle order retain their modelling precision.
+
 To extend the shared alphabet, pipe one or more map extracts through
 [sign-characters.mjs](sign-characters.mjs) before running the exporter.
 The file stores a sorted array of Unicode code point arrays, one per
