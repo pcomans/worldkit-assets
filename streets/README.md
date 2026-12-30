@@ -1,8 +1,8 @@
 # Street files
 
 What the WorldKit Bevy player needs to draw lived-in streets: worn ground,
-paint, parked cars, street furniture and rock armour, for downtown
-San Francisco, Telegraph Hill, North Beach and Treasure Island. A harness checkout installs the commit
+paint, parked cars, street furniture and rock armour, for the northern half
+of San Francisco and Treasure Island. A harness checkout installs the commit
 its `assets.lock.json` names, into `player/streets`:
 
 ```sh
@@ -31,11 +31,10 @@ Credit for the CC BY files: "3D assets by Philipp Comans (https://worldkit.build
 (https://creativecommons.org/licenses/by/4.0/)". If you changed something, add "modified".
 [More about the license](../README.md#license-and-credit).
 
-## Telegraph Hill and North Beach
+## What is painted
 
-The northern extension uses the December 22, 2026 Northern California
-extract from Geofabrik, with surveyed street corrections. The street
-study painter added 624 maps at levels 16–18 and repainted 20 overlapping
-maps at the downtown seam. The combined index covers 860 maps. The
-paired direction rasters and the street object list belong to the same
-paint run. The models and ground materials are unchanged.
+All of the world as of December 30, 2026: 10,430 maps at levels 16 to 18,
+painted in one run from the world's own pinned map and survey. They replace
+the 860 maps of downtown, Telegraph Hill, North Beach and Treasure Island.
+The direction rasters and `objects.json`, with 89,729 things, are from the
+same run. `rocks.json`, the models and the ground materials are unchanged.
