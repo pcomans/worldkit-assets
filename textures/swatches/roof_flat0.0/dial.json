@@ -1,0 +1,11 @@
+{
+ "swatch": "roof_flat0.0",
+ "target_colour": "#c2bfb5",
+ "roughness_target": 0.8,
+ "even": 0.24,
+ "contrast": 2.8,
+ "relief": 1.6,
+ "gloss": 1.0,
+ "weather": 0.135,
+ "blocks": null
+}

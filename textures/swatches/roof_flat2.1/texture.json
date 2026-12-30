@@ -1,0 +1,8 @@
+{
+ "format": "worldkit/swatch-texture",
+ "version": 1,
+ "swatch": "roof_flat2.1",
+ "tile_m": 3,
+ "roughness_mean": 0.91,
+ "source": "fal-ai/patina/material roof2"
+}
