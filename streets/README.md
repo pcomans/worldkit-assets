@@ -1,6 +1,6 @@
 # Street files
 
-What the WorldKit Bevy player needs to draw lived-in streets: worn ground,
+What the Worldkit Bevy player needs to draw lived-in streets: worn ground,
 paint, parked cars, street furniture and rock armour, for the northern half
 of San Francisco and Treasure Island. A harness checkout installs the commit
 its `assets.lock.json` names, into `player/streets`:
