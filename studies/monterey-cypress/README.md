@@ -53,7 +53,7 @@ Use Python 3.13 with bpy 5.2.4 and NumPy 2.5.5; no add-ons are needed.
 Blender runs as a separate tool, its output used as data. Set `WK_PYTHON`
 (that Python), `WK_LABEL_FONT` (a TrueType font for sheet labels),
 `WK_SCRATCH` (scratch folder), `WK_HARNESS` (a checkout of
-[the WorldKit harness](https://github.com/pcomans/worldkit), for its machine
+[the Worldkit harness](https://github.com/pcomans/worldkit), for its machine
 lock and its game export) and `WK_MACHINE_LOCK` (the machine lock file).
 Growing and rendering a tree needs nothing from the harness: leave out the
 `machine-lock.mjs` prefix to run without the lock. From this folder:

@@ -6,7 +6,7 @@ Open a [ready-made example](examples/) or regenerate it. Each Blender download i
 
 ## Build
 
-Use Blender 5.3's Python module (bpy), fonttools, NumPy, ImageMagick 7 and Node 26. Keep this folder inside the assets checkout so the script can pack the swatches. Use a [WorldKit checkout](https://github.com/pcomans/worldkit-harness) for its palette and Blender lettering helper. Put Open Sans SemiBold in the WorldKit font cache as described below. Run in a fresh Python process from this folder. The script resets the scene for each lot.
+Use Blender 5.3's Python module (bpy), fonttools, NumPy, ImageMagick 7 and Node 26. Keep this folder inside the assets checkout so the script can pack the swatches. Use a [Worldkit checkout](https://github.com/pcomans/worldkit-harness) for its palette and Blender lettering helper. Put Open Sans SemiBold in the Worldkit font cache as described below. Run in a fresh Python process from this folder. The script resets the scene for each lot.
 
 ```sh
 node --test family.test.mjs levels.test.mjs
@@ -32,11 +32,11 @@ One input describes one building. Supply a single resolved tenant and frontage. 
 
 Level 0 is visible when the file opens. Switch collections to compare the same building at distance. The intended upper distances are 40, 120 and 400 m, followed by the last mesh. The GLBs are separate downloads. Loading distances are the responsibility of the engine.
 
-The tile set comes from fal PATINA. [tile.json](tile.json) records the prompt and seed. The other textured walls and roofs use the asset store's existing swatches. The script uses WorldKit's Blender lettering helper for all words, including small door notices. Missing glyphs stop the build. The typeface is [Open Sans](https://github.com/googlefonts/opensans), SemiBold version 3.003, cached as `~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf` (SHA-256 `4a413711684a9dd564ef0f1c10cb62b5d9f7eb6df2cff962f5341a6ecd5f64ae`). The font is not distributed here.
+The tile set comes from fal PATINA. [tile.json](tile.json) records the prompt and seed. The other textured walls and roofs use the asset store's existing swatches. The script uses Worldkit's Blender lettering helper for all words, including small door notices. Missing glyphs stop the build. The typeface is [Open Sans](https://github.com/googlefonts/opensans), SemiBold version 3.003, cached as `~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf` (SHA-256 `4a413711684a9dd564ef0f1c10cb62b5d9f7eb6df2cff962f5341a6ecd5f64ae`). The font is not distributed here.
 
 ## Credits
 
-Original Blender family designs by the WorldKit project, adapted from its apartment and shopfront studies. All lots in the download are fictional. The new glazed ceramic material was generated with fal PATINA. No reference photographs or font files are embedded.
+Original Blender family designs by the Worldkit project, adapted from its apartment and shopfront studies. All lots in the download are fictional. The new glazed ceramic material was generated with fal PATINA. No reference photographs or font files are embedded.
 
 3D assets by Philipp Comans (https://worldkit.build), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Give credit and indicate changes. See [license and attribution](../../README.md).
 
