@@ -11443,15 +11443,15 @@
         },
         {
           "file": "street-front-2.glb",
-          "bytes": 75840,
-          "sha256": "683db251bc3140a0bb49b04077750fd6d292d37d681332bfb27f932d829377ef",
+          "bytes": 75836,
+          "sha256": "456070c3713cf2c41d15855ad884904b1bc55d4fb442a202b2c7507e260667da",
           "triangles": 2084,
           "until_m": 220
         },
         {
           "file": "street-front-3.glb",
           "bytes": 6176,
-          "sha256": "528f02d89cd12f36aba6a117cf928d94a6029ab25ee46b0f5e5771b9bd0785bd",
+          "sha256": "d86bf13c37b80b514b3cd7d1de7651f0e62959803eebe6b9191ddb71dfc56b16",
           "triangles": 182,
           "until_m": 2000
         }
