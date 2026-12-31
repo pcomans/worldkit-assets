@@ -567,3 +567,20 @@ test("timber windows, galleries and eaves have a common footprint at each useful
     }
   }
 });
+
+test("distant roof triangles match the close flat roof swatch", () => {
+  const dial = JSON.parse(readFileSync(new URL("../../textures/swatches/roof_flat3.0/dial.json", import.meta.url)));
+  const target = Buffer.from(dial.target_colour.slice(1), "hex");
+  for (const level of [2, 3]) {
+    const bytes = readFileSync(new URL(`../../models/structures/street-front-${level}.glb`, import.meta.url));
+    const doc = JSON.parse(bytes.subarray(20, 20 + bytes.readUInt32LE(12)));
+    for (const key of ["roofL", "roofR"]) {
+      const roof = doc.materials.find(m => m.name.split(":")[0] === key);
+      const rgb = roof.pbrMetallicRoughness.baseColorFactor.slice(0, 3);
+      rgb.forEach((value, i) => {
+        const srgb = value <= 0.0031308 ? 12.92 * value : 1.055 * value ** (1 / 2.4) - 0.055;
+        assert.ok(Math.abs(255 * srgb - target[i]) < 6, `${key} level ${level} channel ${i} differs from roof paint`);
+      });
+    }
+  }
+});

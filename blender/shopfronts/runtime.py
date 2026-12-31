@@ -240,6 +240,17 @@ def finish_group(key, color):
     return "brass" if color == "brass" and swatch_name == "zinc" else swatch_name
 
 
+@cache
+def distant_roof():
+    # The two far shells have no textures. Average the same albedo the
+    # player projects nearby, in linear light like the final mip level.
+    path = root.parents[1] / "textures/swatches/roof_flat3.0/basecolor.png"
+    with Image.open(path) as image:
+        counts = np.array(image.convert("RGB").histogram()).reshape(3, 256)
+    linear = np.array([srgb(i / 255) for i in range(256)])
+    return (counts @ linear / counts.sum(axis=1)).tolist()
+
+
 def emit(key, groups, level):
     draws = [(paint_role(key, role), v, f) for role, v, f in groups if f]
     close = level == 0 and not key.startswith(("letter", "cluster-"))
@@ -267,6 +278,8 @@ def emit(key, groups, level):
         paint = [srgb(c / 255) for c in bytes.fromhex(tint)]
         if level < 2 and not key.startswith(("letter", "cluster-")):
             paint = [1.0] * 3 if key == "tile" else [min(1.0, v / srgb(224 / 255)) for v in paint]
+        elif level >= 2 and key in ("roofL", "roofR"):
+            paint = distant_roof()
         elif key == "tile":
             paint = [srgb(c / 255) for c in (49, 94, 104)]
         if close and batched:
