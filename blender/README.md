@@ -1,9 +1,9 @@
 # Blender files
 
 The original Blender files of the models in [`models/structures/`](../models/structures).
-Each has the same name as its GLB files. Saved with Blender 5.3.
+Each has the same name as its GLB files. Most were saved with Blender 5.3. Delphi Park, The Marquee and Pacific Crest use Blender 5.2.
 
-- [`landmarks/`](landmarks): 141 San Francisco buildings
+- [`landmarks/`](landmarks): 145 San Francisco buildings
 - [`painted-ladies/`](painted-ladies): the script that makes the seven Painted Ladies, and new houses like them
 - [`structures/`](structures): fuel stations, bus shelters, bike docks and other street structures
 - [`street-objects/`](street-objects): San Francisco's fire hydrants, the ordinary one and the
