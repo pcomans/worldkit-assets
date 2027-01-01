@@ -14423,16 +14423,16 @@
         {
           "until_m": 40,
           "file": "pacific-crest-0.glb",
-          "bytes": 952744,
-          "sha256": "00726d60a7b6b0ce6c8fc7a808803f80eb5bd9e376709797d1ef2a32db9c01d0",
-          "triangles": 30432
+          "bytes": 983724,
+          "sha256": "e45f0d7db69dc67d7de11e45769573a41b96975a8f39c20a8b865a8a677c12ca",
+          "triangles": 31578
         },
         {
           "until_m": 200,
           "file": "pacific-crest-1.glb",
-          "bytes": 783184,
-          "sha256": "5282721ada7de3b197c2e9e49175dbf45571b2034e1bcfe5600f53b3ae7f93cc",
-          "triangles": 22308
+          "bytes": 814292,
+          "sha256": "cbe98def054c5a3c968d546b845b157a10aa9e7769fa8fb92fd103e48659ebaa",
+          "triangles": 23454
         },
         {
           "until_m": 700,
