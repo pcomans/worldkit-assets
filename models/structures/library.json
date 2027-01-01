@@ -14364,6 +14364,55 @@
           ]
         }
       ]
+    },
+    {
+      "name": "spear-street-pier",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 55,
+          "file": "spear-street-pier-0.glb",
+          "bytes": 167396,
+          "sha256": "7da88ed611643b63753259afd00bdbe9db30bb7f1904b92844cc5004f651cb0a",
+          "triangles": 5392
+        },
+        {
+          "until_m": 180,
+          "file": "spear-street-pier-1.glb",
+          "bytes": 136768,
+          "sha256": "ab66b6f7dbbc8e185ed29348de377a84a6e5896b38e2b2eff21001fb4e5bef05",
+          "triangles": 4096
+        },
+        {
+          "until_m": 550,
+          "file": "spear-street-pier-2.glb",
+          "bytes": 7248,
+          "sha256": "88c9b7030cef330264aff3693c89ca460d0041cbb1405a4534340c77a6fae9b5",
+          "triangles": 240
+        },
+        {
+          "until_m": 3500,
+          "file": "spear-street-pier-3.glb",
+          "bytes": 6320,
+          "sha256": "fc24b23fcfd5bcb1b83812202f6dd522e1608b7e6364c43e2f930fb7ad53119f",
+          "triangles": 192
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -16.12,
+          0.0,
+          -5.02
+        ],
+        [
+          16.12,
+          50.38,
+          5.02
+        ]
+      ]
     }
   ]
 }
