@@ -14472,16 +14472,16 @@
         {
           "until_m": 40,
           "file": "the-marquee-0.glb",
-          "bytes": 2977188,
-          "sha256": "b4036a8a511d362158ecc5a6105bf9a0ac1dde9910d10dac491699f2a6b240ca",
-          "triangles": 84709
+          "bytes": 2965216,
+          "sha256": "d3ec53305ca1b52f66d6ad96b5ad0a516a5ab2533f4400344cf958fc8a41e7e8",
+          "triangles": 84256
         },
         {
           "until_m": 200,
           "file": "the-marquee-1.glb",
-          "bytes": 1900976,
-          "sha256": "bd6a906ec0540a53b7fb8b9e9599360fec0039640c5b4033bcce1ec013099a53",
-          "triangles": 52348
+          "bytes": 1894352,
+          "sha256": "cbfc496aacadc3064386b743a2e2248c11593339895d81c3ea331e7b83165cf5",
+          "triangles": 52096
         },
         {
           "until_m": 700,
