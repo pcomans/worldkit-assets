@@ -14521,30 +14521,30 @@
         {
           "until_m": 40,
           "file": "delphi-park-0.glb",
-          "bytes": 1814880,
-          "sha256": "c5b8124590adb9f30066f2bb4cae27bcd6b8a59b08f4a89400e6e11f154ae80b",
-          "triangles": 37422
+          "bytes": 1849768,
+          "sha256": "d0a6a55cb83c16f5af8cbe4a941fb18b3de260700448b51e016299cc7ae3ab7f",
+          "triangles": 38094
         },
         {
           "until_m": 200,
           "file": "delphi-park-1.glb",
-          "bytes": 1469768,
-          "sha256": "737153beeed125524e54cd75f8de89024b0d3dd753bf3bb4e8eba8021d096c55",
-          "triangles": 28913
+          "bytes": 1499140,
+          "sha256": "1e6a41605c9744a6daac448d2d51ed1544cbf426fe83e9954d84df7537c77571",
+          "triangles": 29483
         },
         {
           "until_m": 700,
           "file": "delphi-park-2.glb",
-          "bytes": 329144,
-          "sha256": "4a327e1e71a3ed77f62020516be35cd8863e2de486f3436a3d924e5b1ec814c0",
-          "triangles": 8615
+          "bytes": 330308,
+          "sha256": "b550dae9d23f8449e70fdb549ff6cdded96e2671ad65821acfb7dbdaf83f6823",
+          "triangles": 8647
         },
         {
           "until_m": 20000,
           "file": "delphi-park-3.glb",
-          "bytes": 101444,
-          "sha256": "233b347a970aaf15aa8c4d10640c4505027c77e7b8dcbe86811288e1e5760f63",
-          "triangles": 2324
+          "bytes": 102364,
+          "sha256": "8dec83c14a8cece8d7e1f8275ec1590df844fe631a394d619a823b6162f8dc00",
+          "triangles": 2356
         }
       ],
       "collision": [],
