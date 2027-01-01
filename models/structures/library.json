@@ -14374,30 +14374,30 @@
         {
           "until_m": 55,
           "file": "spear-street-pier-0.glb",
-          "bytes": 167396,
-          "sha256": "7da88ed611643b63753259afd00bdbe9db30bb7f1904b92844cc5004f651cb0a",
-          "triangles": 5392
+          "bytes": 189352,
+          "sha256": "b835ff81fa6ef7912f886aaf8e04a94dcb378f347c35e64f874777a572605ecc",
+          "triangles": 6528
         },
         {
           "until_m": 180,
           "file": "spear-street-pier-1.glb",
-          "bytes": 136768,
-          "sha256": "ab66b6f7dbbc8e185ed29348de377a84a6e5896b38e2b2eff21001fb4e5bef05",
-          "triangles": 4096
+          "bytes": 155196,
+          "sha256": "581e209dfa9859b5139b9a8a82460aaef8e7c7e080b6a8e5f379f1583b08240d",
+          "triangles": 4976
         },
         {
           "until_m": 550,
           "file": "spear-street-pier-2.glb",
-          "bytes": 7248,
-          "sha256": "88c9b7030cef330264aff3693c89ca460d0041cbb1405a4534340c77a6fae9b5",
-          "triangles": 240
+          "bytes": 9580,
+          "sha256": "87f83539da30e6ac42888386412186f73522a761245f638014ccf2606288d297",
+          "triangles": 344
         },
         {
           "until_m": 3500,
           "file": "spear-street-pier-3.glb",
-          "bytes": 6320,
-          "sha256": "fc24b23fcfd5bcb1b83812202f6dd522e1608b7e6364c43e2f930fb7ad53119f",
-          "triangles": 192
+          "bytes": 8476,
+          "sha256": "29d719cd9e9158bb9ecb899aed31d5a09e737274d828323ba0d6a139d08e06b3",
+          "triangles": 280
         }
       ],
       "collision": [],
@@ -14409,7 +14409,7 @@
         ],
         [
           16.12,
-          50.38,
+          55.911,
           5.02
         ]
       ]
