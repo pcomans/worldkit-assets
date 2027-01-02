@@ -14707,6 +14707,153 @@
           0.03
         ]
       ]
+    },
+    {
+      "name": "isle-garage",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "isle-garage-0.glb",
+          "bytes": 416664,
+          "sha256": "00c1c53f3de0a51573de4dd82bb85ab7923a7db4c2d300b6d9e33d43ae3ecb69",
+          "triangles": 10064
+        },
+        {
+          "until_m": 235,
+          "file": "isle-garage-1.glb",
+          "bytes": 416664,
+          "sha256": "00c1c53f3de0a51573de4dd82bb85ab7923a7db4c2d300b6d9e33d43ae3ecb69",
+          "triangles": 10064
+        },
+        {
+          "until_m": 700,
+          "file": "isle-garage-2.glb",
+          "bytes": 77608,
+          "sha256": "2c4fdadb4be26066e4a8db4dc51699fdcc454b1d429f9d86b44f31f4c9ebaa40",
+          "triangles": 2768
+        },
+        {
+          "until_m": 20000,
+          "file": "isle-garage-3.glb",
+          "bytes": 49592,
+          "sha256": "4f7bc0ed3cab2eb400bbd0b76ab03fc6fd470742c4f8ab5ac14ebe4a95c35a97",
+          "triangles": 1724
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.042,
+          0.0,
+          -76.791
+        ],
+        [
+          51.964,
+          10.62,
+          5.655
+        ]
+      ]
+    },
+    {
+      "name": "elm-court",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "elm-court-0.glb",
+          "bytes": 1024048,
+          "sha256": "5a149824c7d7c059302363d76056fbf006d9f606136f475e7c2bbd3c58e07052",
+          "triangles": 28296
+        },
+        {
+          "until_m": 235,
+          "file": "elm-court-1.glb",
+          "bytes": 546992,
+          "sha256": "f10f1281c07048577f6b5113132b6b5d470f3961e0a26c39b35d8b70235f3674",
+          "triangles": 15096
+        },
+        {
+          "until_m": 700,
+          "file": "elm-court-2.glb",
+          "bytes": 172696,
+          "sha256": "0d5b9d3f24fa435012c1919c7b9c9e3a44953c0488cbef46973deacb33e1a46b",
+          "triangles": 6444
+        },
+        {
+          "until_m": 20000,
+          "file": "elm-court-3.glb",
+          "bytes": 52588,
+          "sha256": "dbe59496f7b37715edbe752b2471b6409ddc7b73dbaca976d5e9bf975d327fed",
+          "triangles": 1968
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -2.746,
+          0.0,
+          -40.761
+        ],
+        [
+          50.096,
+          24.09,
+          0.22
+        ]
+      ]
+    },
+    {
+      "name": "emerson-roof",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "emerson-roof-0.glb",
+          "bytes": 208340,
+          "sha256": "95ecd7a3a2b556e3485eb82ecef75530da6162c9a9e3c5b290758bdb8e7aae50",
+          "triangles": 4400
+        },
+        {
+          "until_m": 235,
+          "file": "emerson-roof-1.glb",
+          "bytes": 178552,
+          "sha256": "b5379dd5f1526df53f456fa6a937baa0fea7f32085bacd07584c20fb0c4cfe28",
+          "triangles": 3560
+        },
+        {
+          "until_m": 700,
+          "file": "emerson-roof-2.glb",
+          "bytes": 42700,
+          "sha256": "5bc4638a0689245d5909f5a1805eedcc5dc96d9f79cbb84b0f7a7d579fdaa3e1",
+          "triangles": 1412
+        },
+        {
+          "until_m": 20000,
+          "file": "emerson-roof-3.glb",
+          "bytes": 8540,
+          "sha256": "faba8683619e350abff5d13aeb3136e70dfa0c0486703d153123ae296c8ac01c",
+          "triangles": 184
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.134,
+          0.0,
+          -39.495
+        ],
+        [
+          42.235,
+          11.231,
+          0.077
+        ]
+      ]
     }
   ]
 }
