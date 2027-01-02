@@ -14805,6 +14805,55 @@
           0.854
         ]
       ]
+    },
+    {
+      "name": "stockton-garage",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "stockton-garage-0.glb",
+          "bytes": 1434816,
+          "sha256": "55f90b96cae4d1c7e0d5bf1e55e93312eba151263e79ef6dc00bd7504af60df9",
+          "triangles": 37996
+        },
+        {
+          "until_m": 235,
+          "file": "stockton-garage-1.glb",
+          "bytes": 441352,
+          "sha256": "b4ef1ae9a92595c4ae2dbeb0be8116817933af5a930c998f19677551e037bea9",
+          "triangles": 10348
+        },
+        {
+          "until_m": 700,
+          "file": "stockton-garage-2.glb",
+          "bytes": 77800,
+          "sha256": "ba2937393d629eba662a412deb52c0ce4f688bd536748732aa081fb6478b3485",
+          "triangles": 2704
+        },
+        {
+          "until_m": 20000,
+          "file": "stockton-garage-3.glb",
+          "bytes": 62584,
+          "sha256": "214931f129a8bc92f1b5e0b0af7df1f81bf78b4053107badd7877b181fc66e9a",
+          "triangles": 2128
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          -83.808
+        ],
+        [
+          81.648,
+          31.703,
+          0.374
+        ]
+      ]
     }
   ]
 }
