@@ -14560,6 +14560,349 @@
           1.474
         ]
       ]
+    },
+    {
+      "name": "fine-arts-north",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "fine-arts-north-0.glb",
+          "bytes": 1581572,
+          "sha256": "1b08528f9189ee7974778b138c0ae16a27a7b85f254ea4f115033137f2941861",
+          "triangles": 49388
+        },
+        {
+          "until_m": 235,
+          "file": "fine-arts-north-1.glb",
+          "bytes": 798944,
+          "sha256": "5019ddcdc4e24ccb15c709541b1e302482441f9e30dbdc3dfd28121c3dcc956f",
+          "triangles": 23700
+        },
+        {
+          "until_m": 700,
+          "file": "fine-arts-north-2.glb",
+          "bytes": 337636,
+          "sha256": "a0717256fbfa7477bce7da9297e8ccafa27220e7dab10bdde20e9c4181087b20",
+          "triangles": 13912
+        },
+        {
+          "until_m": 20000,
+          "file": "fine-arts-north-3.glb",
+          "bytes": 81392,
+          "sha256": "d6cf29542a7e3867653d65d253b3ad24196c0f22714b62e6293336b601c61bd9",
+          "triangles": 3072
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.07,
+          0.0,
+          -95.476
+        ],
+        [
+          47.642,
+          22.54,
+          3.33
+        ]
+      ]
+    },
+    {
+      "name": "fine-arts-north-gate",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "fine-arts-north-gate-0.glb",
+          "bytes": 364112,
+          "sha256": "2d16ca5ee604d2a88e776fe92edada2630dd319fc6963d50083737dd6abdaec1",
+          "triangles": 9836
+        },
+        {
+          "until_m": 235,
+          "file": "fine-arts-north-gate-1.glb",
+          "bytes": 190448,
+          "sha256": "5e5b5c84d4a9d969c49c83880f58dd57c7c5dd938f7bdb52ea2575b2ae86ad87",
+          "triangles": 4428
+        },
+        {
+          "until_m": 700,
+          "file": "fine-arts-north-gate-2.glb",
+          "bytes": 73716,
+          "sha256": "f68622f3fdf2d5deeb059d39aba505d306c2d3bc8d10f3590adb5fdbd6db3f2b",
+          "triangles": 2692
+        },
+        {
+          "until_m": 20000,
+          "file": "fine-arts-north-gate-3.glb",
+          "bytes": 9056,
+          "sha256": "08e0032caa4792e4a219644ff0794c97cb732f618680db0ea80b6450a8b89f44",
+          "triangles": 192
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -1.294,
+          0.0,
+          -8.702
+        ],
+        [
+          6.392,
+          22.54,
+          1.267
+        ]
+      ]
+    },
+    {
+      "name": "fine-arts-rotunda",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "fine-arts-rotunda-0.glb",
+          "bytes": 2246380,
+          "sha256": "babaeb33a75005fd854d209907158bccfb5036c83d3d2ed3966710911253c00c",
+          "triangles": 62856
+        },
+        {
+          "until_m": 235,
+          "file": "fine-arts-rotunda-1.glb",
+          "bytes": 1343688,
+          "sha256": "e02f6ddfbd03dcd619e1ca124d2af89f03c5f7ead45d5df3ddb45aa4c54664f2",
+          "triangles": 35096
+        },
+        {
+          "until_m": 700,
+          "file": "fine-arts-rotunda-2.glb",
+          "bytes": 514984,
+          "sha256": "6d7cfdb8ad1ff23507833759ade917a5b14f7ea561388d234f750d2ccf74eba2",
+          "triangles": 19592
+        },
+        {
+          "until_m": 20000,
+          "file": "fine-arts-rotunda-3.glb",
+          "bytes": 95924,
+          "sha256": "497881a9427b33001913950005624d702106ec2fed256ab67cffe017aaae1b87",
+          "triangles": 3304
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -20.94,
+          0.13,
+          -56.754
+        ],
+        [
+          36.063,
+          52.59,
+          0.249
+        ]
+      ]
+    },
+    {
+      "name": "fine-arts-south",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "fine-arts-south-0.glb",
+          "bytes": 1567728,
+          "sha256": "f76b2c3940f94bd489b3ca4c6200a6bf60f138115f489a4a2cd11b4b1d284c19",
+          "triangles": 49412
+        },
+        {
+          "until_m": 235,
+          "file": "fine-arts-south-1.glb",
+          "bytes": 790268,
+          "sha256": "5a6f6f421e34c9bd4b7cb685951f319364334f26368953c8c6c9ff375d27cedf",
+          "triangles": 23724
+        },
+        {
+          "until_m": 700,
+          "file": "fine-arts-south-2.glb",
+          "bytes": 334488,
+          "sha256": "c78095d071a4e3891bcfea61fb7765def6b35cf7f85a831b7ad90d4d40171fa1",
+          "triangles": 13912
+        },
+        {
+          "until_m": 20000,
+          "file": "fine-arts-south-3.glb",
+          "bytes": 81004,
+          "sha256": "00819f97d70b8f7dc56fef1fa0a9bccaec6bdcd56e9862040c90bccd8789517b",
+          "triangles": 3072
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -3.428,
+          0.0,
+          -69.628
+        ],
+        [
+          77.41,
+          22.54,
+          -0.139
+        ]
+      ]
+    },
+    {
+      "name": "fine-arts-south-gate",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "fine-arts-south-gate-0.glb",
+          "bytes": 362584,
+          "sha256": "d9a22564d2e8fca0fce0cf088ece4727f70ce342d65be4dcc5fec5f9e5db9b19",
+          "triangles": 9836
+        },
+        {
+          "until_m": 235,
+          "file": "fine-arts-south-gate-1.glb",
+          "bytes": 189940,
+          "sha256": "7db07eec35c92d52c454a1f0befa74bb2177736443cbac16e73c91d72347b124",
+          "triangles": 4428
+        },
+        {
+          "until_m": 700,
+          "file": "fine-arts-south-gate-2.glb",
+          "bytes": 73296,
+          "sha256": "3352d3c5976edb293b7704309f98cbddcd53bddd6b3d43f88ecadd2083cd3ee9",
+          "triangles": 2692
+        },
+        {
+          "until_m": 20000,
+          "file": "fine-arts-south-gate-3.glb",
+          "bytes": 9020,
+          "sha256": "9d3626004abe2f78a48284888d73179e6925fca277d96e85c00b004eee629f9b",
+          "triangles": 192
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.883,
+          0.0,
+          -9.035
+        ],
+        [
+          6.495,
+          22.54,
+          0.854
+        ]
+      ]
+    },
+    {
+      "name": "stockton-garage",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "stockton-garage-0.glb",
+          "bytes": 1434816,
+          "sha256": "55f90b96cae4d1c7e0d5bf1e55e93312eba151263e79ef6dc00bd7504af60df9",
+          "triangles": 37996
+        },
+        {
+          "until_m": 235,
+          "file": "stockton-garage-1.glb",
+          "bytes": 441352,
+          "sha256": "b4ef1ae9a92595c4ae2dbeb0be8116817933af5a930c998f19677551e037bea9",
+          "triangles": 10348
+        },
+        {
+          "until_m": 700,
+          "file": "stockton-garage-2.glb",
+          "bytes": 77800,
+          "sha256": "ba2937393d629eba662a412deb52c0ce4f688bd536748732aa081fb6478b3485",
+          "triangles": 2704
+        },
+        {
+          "until_m": 20000,
+          "file": "stockton-garage-3.glb",
+          "bytes": 62584,
+          "sha256": "214931f129a8bc92f1b5e0b0af7df1f81bf78b4053107badd7877b181fc66e9a",
+          "triangles": 2128
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          -83.808
+        ],
+        [
+          81.648,
+          31.703,
+          0.374
+        ]
+      ]
+    },
+    {
+      "name": "stockton-link",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "stockton-link-0.glb",
+          "bytes": 49812,
+          "sha256": "9046ddc9484c45516d2e190b1fc73378a2a7792955c3f47b32c74270325d1c6e",
+          "triangles": 696
+        },
+        {
+          "until_m": 235,
+          "file": "stockton-link-1.glb",
+          "bytes": 49812,
+          "sha256": "9046ddc9484c45516d2e190b1fc73378a2a7792955c3f47b32c74270325d1c6e",
+          "triangles": 696
+        },
+        {
+          "until_m": 700,
+          "file": "stockton-link-2.glb",
+          "bytes": 9472,
+          "sha256": "e952876e2580e0e55d639b143f40a7fcd53365ea786d255037d7e167388e9595",
+          "triangles": 276
+        },
+        {
+          "until_m": 20000,
+          "file": "stockton-link-3.glb",
+          "bytes": 6268,
+          "sha256": "d99b7900769642074a5a9caa349a9e7cdb6e8b4b707a2a879345c3d0e22dc5fb",
+          "triangles": 168
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -2.38,
+          0.0,
+          -17.8
+        ],
+        [
+          3.63,
+          11.095,
+          28.9
+        ]
+      ]
     }
   ]
 }
