@@ -14562,6 +14562,55 @@
       ]
     },
     {
+      "name": "broadway-clinic",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "broadway-clinic-0.glb",
+          "bytes": 142580,
+          "sha256": "115b717dfb85ec065db70f04047451bd4ab231b1da39cbd78eb9f977a0fc0d9b",
+          "triangles": 3768
+        },
+        {
+          "until_m": 235,
+          "file": "broadway-clinic-1.glb",
+          "bytes": 138032,
+          "sha256": "5f51b4bf5ff9a935d50723c148a568d5c42cf833f9434fee5e9afa856580045e",
+          "triangles": 3624
+        },
+        {
+          "until_m": 700,
+          "file": "broadway-clinic-2.glb",
+          "bytes": 44696,
+          "sha256": "72e6c2c25ecff8577fc52a95fb68d8a5659d4d65311c410a622ab9f2460f0f6c",
+          "triangles": 2016
+        },
+        {
+          "until_m": 20000,
+          "file": "broadway-clinic-3.glb",
+          "bytes": 10752,
+          "sha256": "82bd016a6465b29a3341c85ee51481206437fefe897e5f74c264a77f33d823b1",
+          "triangles": 360
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.285,
+          0.0,
+          -46.085
+        ],
+        [
+          21.985,
+          24.38,
+          0.385
+        ]
+      ]
+    },
+    {
       "name": "fontana-deck",
       "config": {
         "family": "landmark"
