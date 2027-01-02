@@ -14619,30 +14619,30 @@
         {
           "until_m": 65,
           "file": "fontana-deck-0.glb",
-          "bytes": 227756,
-          "sha256": "f1cc9db20a86843df79b599be959b8caea65e8981a57fbe62ea558db2646a119",
-          "triangles": 5316
+          "bytes": 255732,
+          "sha256": "e5bb96b15985da176976672d57c77a7a3204256f0c0fd5a60150c864ad2c1b7d",
+          "triangles": 5804
         },
         {
           "until_m": 235,
           "file": "fontana-deck-1.glb",
-          "bytes": 184256,
-          "sha256": "02de08f49edc464328da35b23a3827c6c938b20a637a9c72cd37bfff172c9c45",
-          "triangles": 4104
+          "bytes": 205460,
+          "sha256": "89af79e8f33766196f5f705eb1dc3107d7d9289a85a883a5e4010ac2cf190f18",
+          "triangles": 4488
         },
         {
           "until_m": 700,
           "file": "fontana-deck-2.glb",
-          "bytes": 40224,
-          "sha256": "a79c9bd941842816c39df5862fcb6089707b0c83ef685a048446f1ff1bb2a92e",
-          "triangles": 1428
+          "bytes": 55740,
+          "sha256": "7514d7ed29d14b21b817c7cc7847c19193ca69fec7d5f09f67aa2727f29cba56",
+          "triangles": 1836
         },
         {
           "until_m": 20000,
           "file": "fontana-deck-3.glb",
-          "bytes": 14396,
-          "sha256": "980db721f1bb5ee4bf689fb72c246d5a459fd5a3d39ef69ca2d29390b9394aad",
-          "triangles": 456
+          "bytes": 19432,
+          "sha256": "6b09950b366b1a6eef7ba7c46e8267836b33ec1a7ed154a06970f9818543ffce",
+          "triangles": 588
         }
       ],
       "collision": [],
@@ -14852,6 +14852,104 @@
           42.235,
           11.231,
           0.077
+        ]
+      ]
+    },
+    {
+      "name": "wood-approach",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "wood-approach-0.glb",
+          "bytes": 89284,
+          "sha256": "f2114ad5dc2f55fbea5f6af9b9129dd98cebb60ebaa4940aa7223adeea49c98b",
+          "triangles": 1592
+        },
+        {
+          "until_m": 235,
+          "file": "wood-approach-1.glb",
+          "bytes": 82616,
+          "sha256": "7ff7fbe49b7bd000419c115128e1c9f0744b412fac60e5277646b0b145f9d11f",
+          "triangles": 1400
+        },
+        {
+          "until_m": 700,
+          "file": "wood-approach-2.glb",
+          "bytes": 22120,
+          "sha256": "c79ca6156c41192eeeeecb47402ae808551d8b17892c405c25f42071e8aadbdc",
+          "triangles": 728
+        },
+        {
+          "until_m": 20000,
+          "file": "wood-approach-3.glb",
+          "bytes": 8384,
+          "sha256": "5b0768a72431f5d4b1f030ffd570efeafa3216af2451fc8a625668b3bdf5807d",
+          "triangles": 236
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.03,
+          0.0,
+          -36.585
+        ],
+        [
+          8.078,
+          5.78,
+          0.03
+        ]
+      ]
+    },
+    {
+      "name": "wood-garage",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "wood-garage-0.glb",
+          "bytes": 173852,
+          "sha256": "e41b422592d84452beb7c854f1e1f0f7c12d90b975723c22127b7dcd60380ec8",
+          "triangles": 3920
+        },
+        {
+          "until_m": 235,
+          "file": "wood-garage-1.glb",
+          "bytes": 149348,
+          "sha256": "a9fc75850ee3984788221a077900005da018b50f9703fa2b232e3632bf67017a",
+          "triangles": 3224
+        },
+        {
+          "until_m": 700,
+          "file": "wood-garage-2.glb",
+          "bytes": 37340,
+          "sha256": "3b5d11ce1734abe674592f42cf3ee1b23765ab9e8898c59b89d5f4493be1bf6a",
+          "triangles": 1328
+        },
+        {
+          "until_m": 20000,
+          "file": "wood-garage-3.glb",
+          "bytes": 13668,
+          "sha256": "70d2f6e4e14fccd734d61d198a3f92b125178b6b9bd86dd4fcdc3f06d1e087bd",
+          "triangles": 428
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.298,
+          0.0,
+          -45.805
+        ],
+        [
+          37.575,
+          7.844,
+          0.03
         ]
       ]
     }
