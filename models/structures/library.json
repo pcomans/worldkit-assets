@@ -14952,6 +14952,153 @@
           0.03
         ]
       ]
+    },
+    {
+      "name": "stockton-garage",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "stockton-garage-0.glb",
+          "bytes": 1434816,
+          "sha256": "55f90b96cae4d1c7e0d5bf1e55e93312eba151263e79ef6dc00bd7504af60df9",
+          "triangles": 37996
+        },
+        {
+          "until_m": 235,
+          "file": "stockton-garage-1.glb",
+          "bytes": 441352,
+          "sha256": "b4ef1ae9a92595c4ae2dbeb0be8116817933af5a930c998f19677551e037bea9",
+          "triangles": 10348
+        },
+        {
+          "until_m": 700,
+          "file": "stockton-garage-2.glb",
+          "bytes": 77800,
+          "sha256": "ba2937393d629eba662a412deb52c0ce4f688bd536748732aa081fb6478b3485",
+          "triangles": 2704
+        },
+        {
+          "until_m": 20000,
+          "file": "stockton-garage-3.glb",
+          "bytes": 62584,
+          "sha256": "214931f129a8bc92f1b5e0b0af7df1f81bf78b4053107badd7877b181fc66e9a",
+          "triangles": 2128
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          0.0,
+          0.0,
+          -83.808
+        ],
+        [
+          81.648,
+          31.703,
+          0.374
+        ]
+      ]
+    },
+    {
+      "name": "stockton-link",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "stockton-link-0.glb",
+          "bytes": 49812,
+          "sha256": "9046ddc9484c45516d2e190b1fc73378a2a7792955c3f47b32c74270325d1c6e",
+          "triangles": 696
+        },
+        {
+          "until_m": 235,
+          "file": "stockton-link-1.glb",
+          "bytes": 49812,
+          "sha256": "9046ddc9484c45516d2e190b1fc73378a2a7792955c3f47b32c74270325d1c6e",
+          "triangles": 696
+        },
+        {
+          "until_m": 700,
+          "file": "stockton-link-2.glb",
+          "bytes": 9472,
+          "sha256": "e952876e2580e0e55d639b143f40a7fcd53365ea786d255037d7e167388e9595",
+          "triangles": 276
+        },
+        {
+          "until_m": 20000,
+          "file": "stockton-link-3.glb",
+          "bytes": 6268,
+          "sha256": "d99b7900769642074a5a9caa349a9e7cdb6e8b4b707a2a879345c3d0e22dc5fb",
+          "triangles": 168
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -2.38,
+          0.0,
+          -17.8
+        ],
+        [
+          3.63,
+          11.095,
+          28.9
+        ]
+      ]
+    },
+    {
+      "name": "bush-loop",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "bush-loop-0.glb",
+          "bytes": 283480,
+          "sha256": "6ea8803182c747d3cbc62146437926a05a79a78ad1053240abee0bf59d66f514",
+          "triangles": 6108
+        },
+        {
+          "until_m": 235,
+          "file": "bush-loop-1.glb",
+          "bytes": 283480,
+          "sha256": "6ea8803182c747d3cbc62146437926a05a79a78ad1053240abee0bf59d66f514",
+          "triangles": 6108
+        },
+        {
+          "until_m": 700,
+          "file": "bush-loop-2.glb",
+          "bytes": 97596,
+          "sha256": "9df29e4443ec5e4d59bde5479f3bbb9e006c607cfefb8fff99cbf50098e0ff2f",
+          "triangles": 3348
+        },
+        {
+          "until_m": 20000,
+          "file": "bush-loop-3.glb",
+          "bytes": 61732,
+          "sha256": "e4888868dcd5e85fe0c300ebb1be7ffa458b3cdb740eedd72d464cc80963517e",
+          "triangles": 2088
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -17.66,
+          0.06,
+          -22.0
+        ],
+        [
+          33.302,
+          7.665,
+          27.0
+        ]
+      ]
     }
   ]
 }
