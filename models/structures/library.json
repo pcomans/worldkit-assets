@@ -14854,6 +14854,55 @@
           0.374
         ]
       ]
+    },
+    {
+      "name": "stockton-link",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "stockton-link-0.glb",
+          "bytes": 51976,
+          "sha256": "0a0378d2e358edf3a2be5b48e10a9eb191c17c6c35a5eeec75bf1dd22b466e03",
+          "triangles": 768
+        },
+        {
+          "until_m": 235,
+          "file": "stockton-link-1.glb",
+          "bytes": 51976,
+          "sha256": "0a0378d2e358edf3a2be5b48e10a9eb191c17c6c35a5eeec75bf1dd22b466e03",
+          "triangles": 768
+        },
+        {
+          "until_m": 700,
+          "file": "stockton-link-2.glb",
+          "bytes": 9708,
+          "sha256": "c6b1197c92e6ac46b230971c28c91140e409f2df92dffcc25f67dd0569c15006",
+          "triangles": 288
+        },
+        {
+          "until_m": 20000,
+          "file": "stockton-link-3.glb",
+          "bytes": 6460,
+          "sha256": "02f01ed0c2af12c56058eb96586bf6d14ed52357aad274972384447840b024e8",
+          "triangles": 180
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -2.38,
+          0.0,
+          -31.0
+        ],
+        [
+          3.63,
+          11.095,
+          28.9
+        ]
+      ]
     }
   ]
 }
