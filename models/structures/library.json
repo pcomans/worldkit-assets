@@ -14570,30 +14570,30 @@
         {
           "until_m": 65,
           "file": "fontana-deck-0.glb",
-          "bytes": 227756,
-          "sha256": "f1cc9db20a86843df79b599be959b8caea65e8981a57fbe62ea558db2646a119",
-          "triangles": 5316
+          "bytes": 254412,
+          "sha256": "0796b5e6d7273a040a836a2e1a1a137cd949ab3442c2f46be7d4a3a55d98b7b3",
+          "triangles": 5804
         },
         {
           "until_m": 235,
           "file": "fontana-deck-1.glb",
-          "bytes": 184256,
-          "sha256": "02de08f49edc464328da35b23a3827c6c938b20a637a9c72cd37bfff172c9c45",
-          "triangles": 4104
+          "bytes": 204868,
+          "sha256": "c84b30506ffcd84d6d9df89773df14521e0df6601c4ec841ff9cc61a2ade5a36",
+          "triangles": 4488
         },
         {
           "until_m": 700,
           "file": "fontana-deck-2.glb",
-          "bytes": 40224,
-          "sha256": "a79c9bd941842816c39df5862fcb6089707b0c83ef685a048446f1ff1bb2a92e",
-          "triangles": 1428
+          "bytes": 55348,
+          "sha256": "d087a9865d2a93b504d53a62743960ac97ce2c03659c9a9085ec2070dcccfae2",
+          "triangles": 1836
         },
         {
           "until_m": 20000,
           "file": "fontana-deck-3.glb",
-          "bytes": 14396,
-          "sha256": "980db721f1bb5ee4bf689fb72c246d5a459fd5a3d39ef69ca2d29390b9394aad",
-          "triangles": 456
+          "bytes": 18968,
+          "sha256": "0247d323d8ff6b677aa93aa4cedbad9719e5e8099957952705cb2233d9477276",
+          "triangles": 588
         }
       ],
       "collision": [],
