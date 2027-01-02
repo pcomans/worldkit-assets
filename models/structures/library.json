@@ -14560,6 +14560,104 @@
           1.474
         ]
       ]
+    },
+    {
+      "name": "wood-approach",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "wood-approach-0.glb",
+          "bytes": 89284,
+          "sha256": "f2114ad5dc2f55fbea5f6af9b9129dd98cebb60ebaa4940aa7223adeea49c98b",
+          "triangles": 1592
+        },
+        {
+          "until_m": 235,
+          "file": "wood-approach-1.glb",
+          "bytes": 82616,
+          "sha256": "7ff7fbe49b7bd000419c115128e1c9f0744b412fac60e5277646b0b145f9d11f",
+          "triangles": 1400
+        },
+        {
+          "until_m": 700,
+          "file": "wood-approach-2.glb",
+          "bytes": 22120,
+          "sha256": "c79ca6156c41192eeeeecb47402ae808551d8b17892c405c25f42071e8aadbdc",
+          "triangles": 728
+        },
+        {
+          "until_m": 20000,
+          "file": "wood-approach-3.glb",
+          "bytes": 8384,
+          "sha256": "5b0768a72431f5d4b1f030ffd570efeafa3216af2451fc8a625668b3bdf5807d",
+          "triangles": 236
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.03,
+          0.0,
+          -36.585
+        ],
+        [
+          8.078,
+          5.78,
+          0.03
+        ]
+      ]
+    },
+    {
+      "name": "wood-garage",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "wood-garage-0.glb",
+          "bytes": 173852,
+          "sha256": "e41b422592d84452beb7c854f1e1f0f7c12d90b975723c22127b7dcd60380ec8",
+          "triangles": 3920
+        },
+        {
+          "until_m": 235,
+          "file": "wood-garage-1.glb",
+          "bytes": 149348,
+          "sha256": "a9fc75850ee3984788221a077900005da018b50f9703fa2b232e3632bf67017a",
+          "triangles": 3224
+        },
+        {
+          "until_m": 700,
+          "file": "wood-garage-2.glb",
+          "bytes": 37340,
+          "sha256": "3b5d11ce1734abe674592f42cf3ee1b23765ab9e8898c59b89d5f4493be1bf6a",
+          "triangles": 1328
+        },
+        {
+          "until_m": 20000,
+          "file": "wood-garage-3.glb",
+          "bytes": 13668,
+          "sha256": "70d2f6e4e14fccd734d61d198a3f92b125178b6b9bd86dd4fcdc3f06d1e087bd",
+          "triangles": 428
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.298,
+          0.0,
+          -45.805
+        ],
+        [
+          37.575,
+          7.844,
+          0.03
+        ]
+      ]
     }
   ]
 }
