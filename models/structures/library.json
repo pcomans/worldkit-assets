@@ -14805,6 +14805,55 @@
           0.854
         ]
       ]
+    },
+    {
+      "name": "isle-garage",
+      "config": {
+        "family": "landmark"
+      },
+      "lods": [
+        {
+          "until_m": 65,
+          "file": "isle-garage-0.glb",
+          "bytes": 419040,
+          "sha256": "025506752aab988099041a8f91b9e21a111ccd0dd318fa0b20bf9a7253bde216",
+          "triangles": 10160
+        },
+        {
+          "until_m": 235,
+          "file": "isle-garage-1.glb",
+          "bytes": 419040,
+          "sha256": "025506752aab988099041a8f91b9e21a111ccd0dd318fa0b20bf9a7253bde216",
+          "triangles": 10160
+        },
+        {
+          "until_m": 700,
+          "file": "isle-garage-2.glb",
+          "bytes": 77608,
+          "sha256": "7d4f5b6fcef6dcdf0b0616987afa7883e96f7fb59725b6c46b9cfec7495f0ad0",
+          "triangles": 2768
+        },
+        {
+          "until_m": 20000,
+          "file": "isle-garage-3.glb",
+          "bytes": 49608,
+          "sha256": "6c68ed9d226c5a8f21390435ef876951370a9d6a1179bd5965b775f1d9843599",
+          "triangles": 1724
+        }
+      ],
+      "collision": [],
+      "bounds_m": [
+        [
+          -0.042,
+          0.0,
+          -76.791
+        ],
+        [
+          51.964,
+          10.62,
+          5.655
+        ]
+      ]
     }
   ]
 }
