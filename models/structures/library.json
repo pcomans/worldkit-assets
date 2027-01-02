@@ -14815,29 +14815,29 @@
         {
           "until_m": 65,
           "file": "isle-garage-0.glb",
-          "bytes": 419040,
-          "sha256": "025506752aab988099041a8f91b9e21a111ccd0dd318fa0b20bf9a7253bde216",
-          "triangles": 10160
+          "bytes": 416664,
+          "sha256": "00c1c53f3de0a51573de4dd82bb85ab7923a7db4c2d300b6d9e33d43ae3ecb69",
+          "triangles": 10064
         },
         {
           "until_m": 235,
           "file": "isle-garage-1.glb",
-          "bytes": 419040,
-          "sha256": "025506752aab988099041a8f91b9e21a111ccd0dd318fa0b20bf9a7253bde216",
-          "triangles": 10160
+          "bytes": 416664,
+          "sha256": "00c1c53f3de0a51573de4dd82bb85ab7923a7db4c2d300b6d9e33d43ae3ecb69",
+          "triangles": 10064
         },
         {
           "until_m": 700,
           "file": "isle-garage-2.glb",
           "bytes": 77608,
-          "sha256": "7d4f5b6fcef6dcdf0b0616987afa7883e96f7fb59725b6c46b9cfec7495f0ad0",
+          "sha256": "2c4fdadb4be26066e4a8db4dc51699fdcc454b1d429f9d86b44f31f4c9ebaa40",
           "triangles": 2768
         },
         {
           "until_m": 20000,
           "file": "isle-garage-3.glb",
-          "bytes": 49608,
-          "sha256": "6c68ed9d226c5a8f21390435ef876951370a9d6a1179bd5965b775f1d9843599",
+          "bytes": 49592,
+          "sha256": "4f7bc0ed3cab2eb400bbd0b76ab03fc6fd470742c4f8ab5ac14ebe4a95c35a97",
           "triangles": 1724
         }
       ],
